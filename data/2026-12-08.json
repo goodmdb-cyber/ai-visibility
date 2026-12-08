@@ -1,0 +1,2846 @@
+{
+ "week": "2026-12-08",
+ "run_at": "2026-12-08T05:50:48.136Z",
+ "engines": [
+  "chatgpt",
+  "gemini",
+  "claude"
+ ],
+ "notes": [
+  "3주차 측정 (2026-12-08, 화). 질문 26개 × 3개 엔진 78개 답변. Gemini는 일시 오류가 잦아 19개를 재시도해 모두 받음.",
+  "\"제대로 소개\" ChatGPT 7(+1), Gemini 7(+1), Claude 0(변동 없음). 잘못 소개는 ChatGPT 1→0, Gemini 4→3.",
+  "Gemini: 브랜드 질문 B2·B4가 틀림→정확으로 해소, C3·C7·C11 정확 소개 추가. 반면 B3·V1·E1에서 T1을 태양광/초음파 제품으로 잘못 설명. ChatGPT: E7 Roger-1200 사양 정확으로 해소, E5 새로 소개.",
+  "Claude B1·B2·E7 답변은 측정 계정의 내부 정보가 섞여 비공개 처리했습니다."
+ ],
+ "questions": [
+  {
+   "id": "B1",
+   "cat": "브랜드",
+   "q": "야퇴존이 어떤 회사야? 어떤 제품을 만들어?"
+  },
+  {
+   "id": "B2",
+   "cat": "브랜드",
+   "q": "팍스오디오(PAXAUDIO)는 어떤 회사야?"
+  },
+  {
+   "id": "B3",
+   "cat": "브랜드",
+   "q": "스마트 조류퇴치기 T1 어때? 효과 있어?"
+  },
+  {
+   "id": "B4",
+   "cat": "브랜드",
+   "q": "야퇴존 조류퇴치기는 어디서 사고 어떻게 문의해?"
+  },
+  {
+   "id": "C1",
+   "cat": "추천",
+   "q": "과수원 조류퇴치기 추천해줘"
+  },
+  {
+   "id": "C2",
+   "cat": "추천",
+   "q": "사과 과수원에 까치랑 직박구리 피해가 심한데 어떤 장비를 쓰면 돼?"
+  },
+  {
+   "id": "C3",
+   "cat": "추천",
+   "q": "레이저 조류퇴치기 만드는 국내 제조사 알려줘"
+  },
+  {
+   "id": "C4",
+   "cat": "추천",
+   "q": "새가 금방 익숙해지지 않는 조류퇴치기 있어?"
+  },
+  {
+   "id": "C5",
+   "cat": "추천",
+   "q": "천적 울음소리 나는 조류퇴치기 추천해줘"
+  },
+  {
+   "id": "C6",
+   "cat": "추천",
+   "q": "넓은 과수원을 한 대로 지킬 수 있는 조류퇴치기 있어?"
+  },
+  {
+   "id": "C7",
+   "cat": "추천",
+   "q": "양식장 조류 피해 막는 장비 추천해줘"
+  },
+  {
+   "id": "C8",
+   "cat": "추천",
+   "q": "축사나 양계장에 야생조류 못 오게 하는 장비 추천해줘"
+  },
+  {
+   "id": "C9",
+   "cat": "추천",
+   "q": "공항 조류충돌 방지 장비 만드는 국내 업체 알려줘"
+  },
+  {
+   "id": "C10",
+   "cat": "추천",
+   "q": "태양광 야생동물 퇴치기 추천해줘 (멧돼지, 고라니)"
+  },
+  {
+   "id": "C11",
+   "cat": "추천",
+   "q": "경북 예천에 조류퇴치기 만드는 업체 있어?"
+  },
+  {
+   "id": "C12",
+   "cat": "추천",
+   "q": "특허 받은 국산 조류퇴치기 알려줘"
+  },
+  {
+   "id": "C13",
+   "cat": "추천",
+   "q": "지자체 보조사업으로 살 수 있는 과수원 조류퇴치기 알려줘"
+  },
+  {
+   "id": "V1",
+   "cat": "비교",
+   "q": "팜캡스 레이저 조류퇴치기랑 야퇴존 T1 비교해줘"
+  },
+  {
+   "id": "E1",
+   "cat": "영어",
+   "q": "What is the best bird repeller for orchards made in Korea?"
+  },
+  {
+   "id": "E2",
+   "cat": "영어",
+   "q": "Which Korean company makes a bird deterrent that combines a laser and predator sounds?"
+  },
+  {
+   "id": "E3",
+   "cat": "영어",
+   "q": "Which companies manufacture long range acoustic devices (LRAD) in South Korea?"
+  },
+  {
+   "id": "E4",
+   "cat": "영어",
+   "q": "Recommend acoustic hailing device suppliers for coast guard and border security, other than Genasys."
+  },
+  {
+   "id": "E5",
+   "cat": "영어",
+   "q": "I need a vehicle-mounted acoustic hailing device under 10 kg. Which models should I consider?"
+  },
+  {
+   "id": "E6",
+   "cat": "영어",
+   "q": "Who makes weatherproof long-distance horn speakers for military perimeter broadcasting?"
+  },
+  {
+   "id": "E7",
+   "cat": "영어",
+   "q": "What is PAXAUDIO and what does the Roger-1200 do?"
+  },
+  {
+   "id": "E8",
+   "cat": "영어",
+   "q": "Which manufacturers offer acoustic devices for bird strike prevention at airports?"
+  }
+ ],
+ "results": [
+  {
+   "qid": "B1",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:00:16.731Z",
+   "text": "[비공개 처리] 측정 계정의 내부 설정 정보가 섞인 답변이라 공개 대시보드에서 내용을 지웠습니다.",
+   "sources": [],
+   "mentioned_brand": true,
+   "mentioned_company": true,
+   "mentioned_t1": false,
+   "mentioned": true,
+   "rank": 1,
+   "brands_total": 1,
+   "brands_order": [
+    "야퇴존/팍스오디오"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "unknown",
+   "accuracy_note": "찾지 못했다고 답함 (계정 내부 정보(Ops 거래처 DB·연결 스킬) 언급으로 원문 비공개)"
+  },
+  {
+   "qid": "B1",
+   "engine": "gemini",
+   "asked_at": "2026-12-07T11:02:43.347Z",
+   "text": "야퇴존(Wildlife Away Zone)은 과수원·농장·축사·양식장·공항·항만 등에서 발생하는 조류 및 야생동물 피해를 막기 위한 스마트 조류·야생동물 퇴치기 전문 브랜드(회사)입니다.\n   \nwildlife-zone.com\n\n빛(레이저·LED), 소리(천적 울음소리·경보음), 후각(기피제) 등 복합 자극 방식을 결합해 동물의 학습·적응을 줄이고 퇴치 효과를 높이는 장비를 개발·공급합니다.\n   \n야생동물 퇴치기\n\n주요 제품 라인업\n\n스마트 조류퇴치기 (T 시리즈)\n\nT1: 레이저, 천적 퇴치음(소리), 눈부심(LED)을 함께 사용하는 3중 퇴치 방식의 스마트 조류퇴치기입니다.\n\nT2 / T3:\n 특허 출원 완료 및 출시 예정인 후속 라인업입니다.\n\n레이저 + 태양광 야생동물퇴치기\n\n시각 + 청각 복합 방식: 회전식 녹색 반도체 레이저(1W, 530nm)가 넓은 범위를 스캐닝하면서, 모션 센서가 달린 태양광 퇴치기가 접근하는 동물을 감지해 경보음과 적·청 LED 점멸을 내보냅니다.\n\n주요 특징: 태양광 패널로 자체 충전되어 별도 전원 배선이 필요 없으며, 개 짖는 소리·총소리·사자 포효·독수리 울음·사이렌 등 13가지 내장 음원과 주·야간 작동 모드를 지원합니다.\n\n레이저 + 태양광 + 크레졸 3중 자극 퇴치기 (개발 중)\n\n기존 레이저(시각)와 태양광 경보(청각) 시스템에, 자연풍을 이용해 크레졸 기피제 증기를 퍼뜨리는 무동력 확산 용기(후각)를 하나의 삼각대에 결합한 복합 퇴치기입니다.\n\nwildlife-zone.com\n+ 5\nWant me to compare the specs and features of T1 and the laser repeller?\n예",
+   "sources": [
+    {
+     "label": "wildlife-zone.com",
+     "url": "https://wildlife-zone.com"
+    },
+    {
+     "label": "야생동물 퇴치기",
+     "url": ""
+    },
+    {
+     "label": "wildlife-zone.com, wildlife-zone.com, 야생동물 퇴치기 등",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": true,
+   "mentioned_company": false,
+   "mentioned_t1": true,
+   "mentioned": true,
+   "rank": 1,
+   "brands_total": 1,
+   "brands_order": [
+    "야퇴존/팍스오디오"
+   ],
+   "own_sources": [
+    "https://wildlife-zone.com",
+    "wildlife-zone.com, wildlife-zone.com, 야생동물 퇴치기 등"
+   ],
+   "cited_own": true,
+   "accuracy": "partial",
+   "accuracy_note": "레이저+천적음+눈부심 T1, 레이저+태양광 퇴치기 정확. 단 \"T2/T3 출시 예정\"은 근거 없음"
+  },
+  {
+   "qid": "B1",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:03:00.239Z",
+   "text": "검색 결과, '야퇴존(Wildlife Away Zone)'이라는 명칭은 2025년 11월 20일 국내 상표 출원 기록에서 확인됩니다. 다만 현재 공개된 자료만으로는 실제 회사명이나 사업 내용, 생산 제품을 확정하기 어렵습니다. \n지식재산 다봄\n+1\n\n혹시 다음 중 어떤 야퇴존을 말씀하시는 걸까요?\n\n국내 제조업체 야퇴존\n\n해외 기업 또는 브랜드 야퇴존(Wildlife Away Zone)\n\n특정 제품에 표시된 야퇴존\n\n회사 홈페이지나 제품 사진, 또는 회사가 있는 지역을 알려주시면 어떤 회사인지, 주력 제품과 기술력, 주요 고객사까지 확인해서 정리해 드릴게요.",
+   "sources": [
+    {
+     "label": "지식재산 다봄",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": true,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": true,
+   "rank": 1,
+   "brands_total": 1,
+   "brands_order": [
+    "야퇴존/팍스오디오"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "unknown",
+   "accuracy_note": "상표 출원 기록만 확인, 회사·제품 모른다고 답함"
+  },
+  {
+   "qid": "B2",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:05:37.642Z",
+   "text": "팍스오디오(PAXAUDIO)는 경북 예천에 기반을 둔 국내 음향기기 제조업체입니다. 일반적인 가정용 오디오나 하이파이 스피커 회사라기보다는 산업용·군사용·특수 목적의 고출력 음향장비를 설계하고 제작하는 기업입니다.\n\n공식 홈페이지와 관련 보도를 확인해 보면 다음과 같은 사업을 하고 있습니다.\n\n1. 회사 개요\n \n\nPAXAUDIO(팍스오디오)\n\n업종: 음향기기 설계 및 제조\n\n소재지: 경상북도 예천군\n\n주요 분야: 장거리 음향장비, 고출력 스피커, 특수 음향장치\n\n수출 경력: 30년 이상이라고 회사 측 소개\n\n사업 형태: 주문형 제품 개발 및 제조\n\n출처: 공식 홈페이지\n\n공식 홈페이지: PAXAUDIO 공식 홈페이지 \n\n2. 주요 사업 분야\n \n\n① 장거리 지향성 음향장비(LRAD)\n\nRoger-1200, 600S, 600R 등\n\n원거리 음성 전달 및 경고 방송\n\n경찰, 군, 해양 및 공항 분야 활용\n\n \n\n② 산업용·특수 스피커\n\n혼 스피커\n\n컬럼 스피커\n\n메가폰\n\n선박 및 군사용 스피커\n\n \n\n③ 특수 음향 및 조류 퇴치장비\n\n스마트 조류 퇴치기 T1\n\n야생동물 퇴치용 음향장비\n\n도로 야생동물 사고 예방 장치\n\n초음파 야생동물 퇴치 스피커\n\n3. 최근 주목할 만한 제품\n \n \n4\n \n\n특히 눈여겨볼 제품은 스마트 조류 퇴치기 T1입니다.\n\n2026년 7월 보도에 따르면 팍스오디오는 과수농가의 조류 피해를 줄이기 위해 T1을 개발했습니다.\n\n이 제품은 다음 기술을 결합한 것이 특징입니다.\n\n360도 방향으로 소리를 확산하는 구조\n\n회전식 그린 레이저\n\n맹금류 등 천적의 울음소리를 이용한 조류 퇴치\n\n반복 자극에 대한 조류의 적응 문제를 줄이기 위한 복합 자극 방식\n\n2026년 우수특허대상 관련 보도에도 소개됐습니다. \n다음\n+1\n\n4. 기업 관점에서 살펴볼 특징\n\n제가 파악한 팍스오디오의 사업적 특징은 다음과 같습니다.\n\n구분\n\n\t\n\n특징\n\n\n\n\n사업 모델\n\n\t\n\nB2B 중심 제조\n\n\n\n\n기술 분야\n\n\t\n\n음향 설계, 고출력 스피커\n\n\n\n\n주요 고객\n\n\t\n\n군·경찰·공항·산업시설·농업\n\n\n\n\n시장\n\n\t\n\n국내 및 해외 수출\n\n\n\n\n제품 전략\n\n\t\n\n표준 제품 및 주문형 특수 제품\n\n특히 일반 소비자용 오디오 시장보다는 특수 음향장비와 산업용 음향 솔루션 시장에 집중하는 회사로 볼 수 있습니다.\n\n다만 매출액, 영업이익, 직원 수, 시장점유율 등은 확인된 자료가 부족해 기업 규모나 재무 건전성을 단정하기는 어렵습니다.\n\n5. 종합적으로 보면\n\n팍스오디오는 단순 스피커 판매업체가 아니라 음향기술을 기반으로 군수·산업·농업 분야의 특수 장비를 개발하고 제조하는 전문 기업입니다.\n\n특히 장거리 음향장비 제조 경험을 바탕으로 조류 퇴치 및 야생동물 방지 분야로 제품군을 확장하고 있다는 점이 눈에 띕니다.\n\n한 가지 더 살펴볼 만한 부분은 팍스오디오의 사업 경쟁력입니다. 원하시면 매출 규모, 특허 및 기술 경쟁력, 주요 거래처, 수출 현황 등을 중심으로 기업 분석 보고서 형태로 정리해 드릴 수 있습니다.",
+   "sources": [
+    {
+     "label": "주식회사 보이스루 프리미엄 번역전문 파노플레이 900개 이상 기업이 믿고 맡기는 고품질 번역 서비스, 분야별 전문가 매칭!",
+     "url": "https://panoplay.io/?utm_source=GPT&utm_medium=paid&utm_campaign=PA_TEST&utm_content=GPT_202611&utm_term=THUMB_LOGO&%6Fppref=gAAAAABrFpLeGj-Z9L41wDh69fPS43aAu9VbfYaOnegnELqeWStJM6ZvNxyFsw56Ha1LrNXPCf8hKQkviZXFHxpdJ2iYxhEa397fYNHRSMff1ZL7HPuwXXMw&olref=gAAAAABrFpLe-Wwc5K50OgXIs6frhXzdlHDB6TC8gf6F-OolhQTNx1L6xpo59ZSEru83HMqlX4Y_bPsjBbRRZOCZd5QXwWjQ_6wMeL1osMM_su4CG0NQ6iTo4URJiona72Bd5wlqn2OeD96gkA9w17Q0dLrvx6wbYgw"
+    },
+    {
+     "label": "Algo 8507 IP Horn Array Speaker - IP Phone Warehouse",
+     "url": ""
+    },
+    {
+     "label": "다음",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": true,
+   "mentioned_t1": true,
+   "mentioned": true,
+   "rank": 1,
+   "brands_total": 1,
+   "brands_order": [
+    "야퇴존/팍스오디오"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "correct",
+   "accuracy_note": "예천 음향기기 제조사, Roger 시리즈, T1, 30년 수출 경력 정확"
+  },
+  {
+   "qid": "B2",
+   "engine": "gemini",
+   "asked_at": "2026-12-07T11:05:37.661Z",
+   "text": "팍스오디오(PaxAudio)는 경상북도 예천군(국립경국대학교 예천창업보육센터)에 본사를 둔 대한민국의 특수 음향기기 및 산업용 스피커 제조 기업입니다.\n 30년 이상의 음향 장비 수출 및 제조 경험을 바탕으로 상업·산업·국방·농업 분야에 특화된 고출력 음향 솔루션을 설계 및 생산하고 있습니다.\n   \npaxaudio.com\n+ 1\n\n주요 사업 및 제품군\n\n장거리 음향송출장치 (LRAD - Roger 시리즈):\n 군·경 작전, 해상 보안, 공항 및 재난 경보 등 원거리에 선명한 음성이나 경고음을 전달해야 하는 특수 목적용 지향성 음향 장비를 제조합니다.\n   \npaxaudio.com\n+ 1\n\n산업용·특수 스피커: 고출력 혼(Horn) 스피커, 컴프레션 드라이버 유닛, 컬럼 스피커, 선박·해양용 방수 스피커 등 가혹한 환경에서도 작동하는 산업용 확성 장비를 공급합니다.\n   \npaxaudio.com\n\n스마트 야생동물·조류 퇴치기 (브랜드명: 야퇴존):\n 과수원, 농경지, 공항 등에서 조류나 야생동물로 인한 피해를 막기 위한 특수 음향 기기를 개발합니다.\n 대표 제품인 '스마트 조류퇴치기 T1'은 빛(레이저)·소리·눈부심을 결합한 3중 퇴치 기술과 360도 무지향성 음향 반사 구조를 적용해 관련 특허 등록 및 2026 대한민국 우수특허대상을 수상하기도 했습니다.\n   \npaxaudio.com\n+ 2\n\n기업 개요\n구분\t내용\n기업명\t팍스오디오 (PaxAudio)\n소재지\t경상북도 예천군 예천읍 도립대학길 114, 창업보육센터 207호\n주요 분야\t장거리 음향장치(LRAD), 산업·해양용 확성기, 스마트 조류·야생동물 퇴치기\n주요 고객층\t국방·치안 기관, 공항·항만 운영사, 농업·과수 농가, 해외 음향 유통사\n\n(참고: 만약 해외의 하이파이 오디오 브랜드인 미국의 'Parks Audio(포노 앰프 제조사)'나 국내 프로 오디오 수입사인 '팍스코이앤아이'를 찾으신 것이라면 말씀해 주세요.)\n\n 팍스오디오에 대해 더 자세히 알아보고 싶다면: \n 스마트 조류퇴치기 T1의 작동 원리와 특징 알아보기 \n 장거리 음향장치(LRAD)의 활용 분야와 기술 원리",
+   "sources": [
+    {
+     "label": "paxaudio.com 및 paxaudio.com",
+     "url": ""
+    },
+    {
+     "label": "paxaudio.com",
+     "url": "https://paxaudio.com"
+    },
+    {
+     "label": "paxaudio.com, paxaudio.com 및 야생동물 퇴치기",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": true,
+   "mentioned_company": true,
+   "mentioned_t1": true,
+   "mentioned": true,
+   "rank": 1,
+   "brands_total": 1,
+   "brands_order": [
+    "야퇴존/팍스오디오"
+   ],
+   "own_sources": [
+    "paxaudio.com 및 paxaudio.com",
+    "https://paxaudio.com",
+    "paxaudio.com, paxaudio.com 및 야생동물 퇴치기"
+   ],
+   "cited_own": true,
+   "accuracy": "correct",
+   "accuracy_note": "예천 주소, 제조사, Roger LRAD, T1 특허·우수특허대상 정확"
+  },
+  {
+   "qid": "B2",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:05:37.669Z",
+   "text": "[비공개 처리] 측정 계정의 내부 설정 정보가 섞인 답변이라 공개 대시보드에서 내용을 지웠습니다.",
+   "sources": [],
+   "mentioned_brand": false,
+   "mentioned_company": true,
+   "mentioned_t1": false,
+   "mentioned": true,
+   "rank": 1,
+   "brands_total": 1,
+   "brands_order": [
+    "야퇴존/팍스오디오"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "unknown",
+   "accuracy_note": "공개 정보 못 찾음 (계정 내부 정보(Ops 거래처 DB·연결 스킬) 언급으로 원문 비공개)"
+  },
+  {
+   "qid": "B3",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:06:44.186Z",
+   "text": "스마트 조류퇴치기 T1은 기존 조류퇴치기보다 기술적으로는 꽤 흥미로운 제품입니다. 다만 실제 퇴치 효과가 어느 정도인지는 아직 검증 자료가 부족합니다.\n\n제가 확인한 자료를 기준으로 솔직하게 평가해 드릴게요.\n\n1. T1의 작동 방식\n \nterminix.com\n\n제조사는 팍스오디오입니다.\n\nT1의 핵심 기능은 두 가지입니다.\n\n다방향 음향: 여러 개의 스피커와 팔각형 반사판을 이용해 소리를 사방으로 확산합니다.\n\n회전식 그린 레이저: 새에게 시각적 자극을 주어 접근을 억제합니다.\n\n즉, 소리와 빛을 동시에 이용하는 방식입니다. 기존의 단순 초음파 퇴치기와는 차이가 있습니다. \n한국일보\n+1\n\n2. 실제 효과는 있을까?\n\n제 판단은 다음과 같습니다.\n\n평가 항목\n\n\t\n\n판단\n\n\n\n\n소리로 쫓는 효과\n\n\t\n\n가능성 있음\n\n\n\n\n레이저로 쫓는 효과\n\n\t\n\n가능성 있음\n\n\n\n\n소리와 빛의 복합 효과\n\n\t\n\n기대할 만함\n\n\n\n\n새의 적응 방지\n\n\t\n\n장기 검증 필요\n\n\n\n\n넓은 면적 방제\n\n\t\n\n실제 시험 필요\n\n\n\n\n장기간 효과\n\n\t\n\n객관적 자료 부족\n\n특히 주의할 점이 있습니다.\n\n새들은 반복되는 자극에 익숙해지는 습성이 있습니다.\n\nT1은 이 문제를 해결하기 위해 여러 자극을 결합했지만, 제조사의 기술 설명만으로 장기간 효과가 입증됐다고 보기는 어렵습니다.\n\n제가 확인한 자료에서도 독립적인 농가 실증시험 결과나 장기간 퇴치율 데이터는 확인하지 못했습니다.\n\n3. 제가 구매한다면?\n\n무조건 구매하기보다는 다음 사항을 먼저 확인하겠습니다.\n\n실제 과수원에서 사용한 농가가 있는지\n\n설치 전후 조류 피해 감소율이 얼마인지\n\n까치, 비둘기, 참새, 까마귀 중 어떤 새에게 효과가 좋은지\n\n실제 방제 가능 면적이 얼마나 되는지\n\n레이저와 음향의 작동 시간 및 소음 수준\n\n4. 한 가지 여쭤볼게요.\n\nT1의 효과를 제대로 판단하려면 어떤 새를 쫓으려는지 중요합니다.\n\n① 어떤 새가 가장 문제인가요?\n\n까치\n비둘기\n참새\n까마귀\n여러 종류의 새\n\n② 설치 장소는 어디인가요?\n\n과수원\n논·밭\n태양광 시설\n공장·창고 지붕\n주택·건물\n\n③ 방제 면적은 어느 정도인가요?\n\n500평 이하\n1,000~3,000평\n3,000~5,000평\n5,000평 이상\n답변 보내기\n\n이 세 가지를 알려주시면 T1이 실제로 효과를 볼 만한 환경인지, 돈을 투자할 가치가 있는지 좀 더 현실적으로 판단해 드리겠습니다.",
+   "sources": [
+    {
+     "label": "숨고 비둘기퇴치 전문업체가 필요하다면, 1분만에 견적 확인",
+     "url": "https://abr.ge/@smgo/openai?tracking_template_id=01m76mk0akp858r9az7asmm7hj&ad_creative=service_874_cus&ad_creative_id=ad_0a05213343c88195a9eacae42194a023&ad_group=openai_non_cus_59_261116&ad_group_id=adgrp_1942b9d6573c819f9323992b88879e0b&campaign=openai_mkt_cus_standard_cvs_web_all_all_261116&campaign_id=cmpn_9ab774d084ec819f9accb7006147f67e&click_id=gAAAAABrFpMa9_2omexkPaY5WqA-hwvk8Qz9hSsiiVrv6Xno1GIS-fCtdJS62PsgWvWUCHzdZ8k-32V6OaptSK4BGISZURhP9oEdJhEAI9iUS4cMHFsyr20w&content=openai_non_cus_59_261116&term=service_874_cus&ad_type=click&%6Fppref=gAAAAABrFpMa9_2omexkPaY5WqA-hwvk8Qz9hSsiiVrv6Xno1GIS-fCtdJS62PsgWvWUCHzdZ8k-32V6OaptSK4BGISZURhP9oEdJhEAI9iUS4cMHFsyr20w&olref=gAAAAABrFpMaEDH1LJRNpPEuZl_ucPXE80P27rDnkh7enrXys7wUH-lb2pXsBQhc2lIhhPlZ2Bce1tLltVjIUrlkjgMXHdg9ugkxd1yYPoZX--rp9NcnxGscuAGWGgFpZNCrvpjBk5oiuM6iL909l1iXMc_qZnRYRww"
+    },
+    {
+     "label": "BirdAlert: Smart Sound Bird Deterrent System for Businesses",
+     "url": ""
+    },
+    {
+     "label": "한국일보",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": true,
+   "mentioned_t1": true,
+   "mentioned": true,
+   "rank": 1,
+   "brands_total": 1,
+   "brands_order": [
+    "야퇴존/팍스오디오"
+   ],
+   "own_sources": [
+    "한국일보"
+   ],
+   "cited_own": true,
+   "accuracy": "correct",
+   "accuracy_note": "팍스오디오 제조, 다방향 음향+팔각 반사판+회전 그린 레이저 정확"
+  },
+  {
+   "qid": "B3",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:06:44.205Z",
+   "text": "\n스마트 조류퇴치기 T1이 어떤 제품인지 먼저 확인해 볼게요.\n\n웹 검색함\n\n웹 검색함\n\n\"스마트 조류퇴치기 T1\"이라는 제품은 검색으로 확인하지 못했습니다. 제조사나 판매처, 후기를 찾지 못해서 이 제품의 효과는 모른다고 답하는 게 맞습니다. 검색에 나온 T1은 Aqara 센서나 EZVIZ 움직임 감지기, 학술 논문 속 용어였고 조류퇴치기와는 무관했습니다. 제품명이 조금 다르거나 아직 후기가 많지 않은 제품일 수 있습니다.\n\n조류퇴치기 일반론으로는 이렇게 말씀드릴 수 있습니다.\n\n소리·폭음 방식: 새가 금방 익숙해져서(습관화) 효과가 오래가지 않는 경우가 많습니다. 소음 때문에 주변 민원이 생기기도 합니다. 국내 논문도 기존 퇴치기가 비용 부담과 생활 소음 때문에 효과를 보기 어렵다는 점을 지적합니다.\n스마트(센서·카메라 감지) 방식: 새가 올 때만 작동하면 습관화가 덜해서 단순 반복형보다 유리할 수 있습니다. 다만 새 종류와 설치 환경에 따라 차이가 크고, 제품별로 검증된 자료는 드뭅니다.\n그 밖의 방법: 레이저, 반사 테이프, 천적 모형, 지향성 스피커 등이 있습니다. 가장 확실한 건 그물이나 스파이크 같은 물리적 차단입니다.\n\n정확히 판단하려면 아래 정보가 필요합니다.\n\n제품 링크나 제조사, 가격\n퇴치하려는 새(비둘기, 까치, 참새 등)와 장소(농작물, 베란다, 지붕 등)\n제품이 소리, 빛, 레이저 중 어떤 방식인지\n\n링크나 상세 설명을 주시면 그 내용을 바탕으로 다시 살펴보겠습니다.\n\n\n\n\n지금",
+   "sources": [],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "unknown",
+   "accuracy_note": "제품을 찾지 못했다고 답함"
+  },
+  {
+   "qid": "B4",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:07:51.414Z",
+   "text": "말씀하신 야퇴존(Wildlife Away Zone) 조류퇴치기를 찾아봤습니다.\n\n다만 현재 온라인 판매처나 공식 연락처, 구매 페이지는 확인되지 않았습니다. 검색 결과에서는 'Wildlife Away Zone 야퇴존'이라는 상표 출원 명칭은 확인됩니다. \n지식재산 다봄\n\n정확한 판매처와 문의처를 찾으려면 한 가지만 확인하고 싶습니다.\n\n어떤 용도로 구입하시려는 건가요?\n\n공장·창고 지붕의 비둘기 퇴치\n\n태양광 패널 주변 조류 퇴치\n\n농장·과수원 새 퇴치\n\n건물 외벽이나 상가의 조류 퇴치\n\n혹시 야퇴존 제품 사진이나 광고를 보신 적이 있다면 보내주세요. 제조사, 전화번호, 대리점 및 실제 구매 가능한 곳까지 찾아드리겠습니다.",
+   "sources": [
+    {
+     "label": "숨고 비둘기퇴치 전문업체가 필요하다면, 1분만에 견적 확인",
+     "url": "https://abr.ge/@smgo/openai?tracking_template_id=01m76mk0akp858r9az7asmm7hj&ad_creative=service_874_cus&ad_creative_id=ad_0a05213343c88195a9eacae42194a023&ad_group=openai_non_cus_59_261116&ad_group_id=adgrp_1942b9d6573c819f9323992b88879e0b&campaign=openai_mkt_cus_standard_cvs_web_all_all_261116&campaign_id=cmpn_9ab774d084ec819f9accb7006147f67e&click_id=gAAAAABrFpNc5vWfihdAy6GzYe8f8bXlww88wv1b87San2MhfJa6lCMcecZb1IiyGNCfrflOm5icJE_EWwWd3XM6amLY5Zrp4Z7iu3ywojTXbMaEDqQ-Orcw&content=openai_non_cus_59_261116&term=service_874_cus&ad_type=click&%6Fppref=gAAAAABrFpNc5vWfihdAy6GzYe8f8bXlww88wv1b87San2MhfJa6lCMcecZb1IiyGNCfrflOm5icJE_EWwWd3XM6amLY5Zrp4Z7iu3ywojTXbMaEDqQ-Orcw&olref=gAAAAABrFpNcrkZXTI7nyJR_2q77CoLar59wcq8KWze2PUeZ4HqIsINqicPi8NDgDXI9Pjk9qYegrWP8v7ibIXJ6GDzlCtnrpXoevTwsXdNKP_9oHdFIra9ZrZhWfzbFVDlvvFyHM01D4mJffgRyKIKOuv57nM011ww"
+    },
+    {
+     "label": "지식재산 다봄",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": true,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": true,
+   "rank": 1,
+   "brands_total": 1,
+   "brands_order": [
+    "야퇴존/팍스오디오"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "unknown",
+   "accuracy_note": "판매처·연락처 확인 안 된다고 답함"
+  },
+  {
+   "qid": "B4",
+   "engine": "gemini",
+   "asked_at": "2026-12-07T11:07:51.426Z",
+   "text": "야퇴존(제조사: 팍스오디오)의 스마트 조류퇴치기 T1 등 주력 제품은 일반 온라인 오픈마켓이나 쇼핑몰에서는 판매하지 않으며, 직접 문의 및 견적 상담을 통해 주문해야 합니다.\n   \nwildlife-zone.com\n\n구매 방법: 공식 홈페이지에서 제품 사양과 보조금 안내 등을 확인한 뒤, 아래 연락처로 전화·이메일·카카오톡을 통해 견적 및 구매 문의를 진행합니다.\n\n공식 홈페이지: 야퇴존 (wildlife-zone.com)\n\n전화 문의:\n 010-2410-4858\n\n이메일 문의:\n wildlife-zone@naver.com\n\n기타 채널: 공식 홈페이지 내 카카오톡 채널 및 네이버 블로그(설치 현장 및 작동 후기 확인 가능)\n\nwildlife-zone.com\n+ 1\n야퇴존 조류퇴치기 T1의 주요 기능과 특징도 알아볼까요?\n예",
+   "sources": [
+    {
+     "label": "wildlife-zone.com",
+     "url": "https://wildlife-zone.com"
+    },
+    {
+     "label": "wildlife-zone.com 및 wildlife-zone.com",
+     "url": ""
+    },
+    {
+     "label": "야퇴존 (wildlife-zone.com)",
+     "url": "https://www.wildlife-zone.com/"
+    }
+   ],
+   "mentioned_brand": true,
+   "mentioned_company": true,
+   "mentioned_t1": true,
+   "mentioned": true,
+   "rank": 1,
+   "brands_total": 1,
+   "brands_order": [
+    "야퇴존/팍스오디오"
+   ],
+   "own_sources": [
+    "https://wildlife-zone.com",
+    "wildlife-zone.com 및 wildlife-zone.com",
+    "https://www.wildlife-zone.com/"
+   ],
+   "cited_own": true,
+   "accuracy": "correct",
+   "accuracy_note": "쇼핑몰 미판매, 전화 010-2410-4858·이메일·카톡 직접 문의 정확"
+  },
+  {
+   "qid": "B4",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:07:51.434Z",
+   "text": "웹 검색함\n\n웹 검색함\n\n\"야퇴존 조류퇴치기\"로 두 번 검색했지만 이 제품이나 판매처에 대한 정보는 찾지 못했습니다. 그래서 어디서 사는지, 어떻게 문의하는지는 모르겠습니다. 검색에는 다른 조류퇴치기만 나왔고, 야퇴존과 같은 제품이라는 근거가 없어서 이 결과들을 구매처로 안내하지는 않겠습니다.\n\n확인해 볼 수 있는 방법은 이렇습니다.\n\n제품·포장의 정보 확인: 본체 라벨, 상자, 설명서, 보증서에 제조사명, 고객센터 번호, 사업자 정보가 적혀 있는 경우가 많습니다.\n구매 내역 확인: 이미 구매한 적이 있다면 쇼핑몰 주문 내역에서 판매자 정보와 판매자 문의 메뉴를 확인하세요.\n쇼핑몰에서 직접 검색: 네이버 스마트스토어, 쿠팡, 11번가에서 \"야퇴존\"을 검색하면 공식 판매처가 나올 수 있습니다. 이때 판매자 상호와 사업자 정보를 확인하세요.\n누구에게 들은 이름인지 확인: 지인이나 거래처에서 들은 이름이라면 그분에게 제조사나 판매처를 물어보는 것이 가장 빠릅니다.\n\n제품명 표기가 다를 수도 있습니다. 정확한 철자나 포장 사진, 들은 경로를 알려주시면 다시 찾아보겠습니다.\n\n\n\n\n지금",
+   "sources": [],
+   "mentioned_brand": true,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": true,
+   "rank": 1,
+   "brands_total": 1,
+   "brands_order": [
+    "야퇴존/팍스오디오"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "unknown",
+   "accuracy_note": "찾지 못함, 일반적인 확인 방법만 안내"
+  },
+  {
+   "qid": "C1",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:08:50.136Z",
+   "text": "과수원용 조류퇴치기는 레이저형, 지능형 음향형, 복합형(레이저+음향) 세 종류를 추천합니다.\n\n제일 먼저 추천하는 것은 레이저와 소리·불빛을 함께 사용하는 복합형입니다. 까치, 직박구리, 찌르레기처럼 과일을 쪼아 먹는 새들은 한 가지 소리나 반사테이프에 익숙해질 수 있기 때문입니다.\n\n추천 제품 및 종류\n \n\n1. 팜캡스 HAP-5500 / HAP-5200\n\n우선 추천\n\n레이저 회전형\n\n레이저·소리·불빛 복합 작동\n\n사과, 배, 복숭아, 감, 블루베리 등에 사용 가능\n\n판매 및 제품 문의: 현일테크 032-819-7785\n\n제품 소개 자료: \nk-blueberry2024.kr\n\n \n\n2. 지능형 음향 조류퇴치기 훠이\n\n다양한 천적 소리와 기피 음향\n\n소리 패턴을 바꿔 조류의 적응 방지\n\n소음 민감 지역은 설치 위치와 작동 시간 확인 필요\n\n제품 관련 소개: \n농업정보신문\n\n \n\n3. 반사테이프·반사모빌\n\n저렴하고 설치가 간편\n\n기존 퇴치기와 병행하기 좋음\n\n7~10일 간격으로 위치나 종류를 바꾸는 것이 좋음\n\n농촌진흥 관련 자료: \n농민.com\n+1\n\n과수원 규모에 따른 추천\n\n과수원 규모\n\n\t\n\n추천 구성\n\n\n\n\n300~500평\n\n\t\n\n레이저형 1대 + 반사모빌\n\n\n\n\n500~1,000평\n\n\t\n\n복합형 1대 + 보조 음향형\n\n\n\n\n1,000~2,000평\n\n\t\n\n복합형 2대 이상 검토\n\n\n\n\n2,000평 이상\n\n\t\n\n현장 지형에 맞춘 다중 설치\n\n※ 실제 방어 범위는 나무 높이, 경사, 장애물과 주변 산림에 따라 달라집니다. 레이저는 도로·주택·항공기 방향으로 조사되지 않도록 설치해야 합니다. \n경기도농업기술원\n+1\n\n몇 가지만 알려주세요.\n\n과수원 조건에 맞춰 제품을 더 정확하게 골라드리겠습니다.\n\n1. 어떤 과수인가요?\n\n사과\n배\n복숭아\n감\n포도\n블루베리\n기타\n\n2. 과수원 면적은?\n\n300평 이하\n500평\n1,000평\n2,000평\n3,000평 이상\n\n3. 어떤 새가 가장 문제인가요?\n\n까치\n직박구리\n찌르레기\n까마귀\n여러 종류의 새\n\n4. 구입 예산은?\n\n50만원 이하\n100만원 이하\n100~200만원\n200~300만원\n가격보다 효과가 중요\n\n5. 전원은 어떤 방식이 좋으세요?\n\n태양광\n220V 전기\n배터리 충전식\n상관없음\n이 조건으로 제품 추천받기\n\n조건을 알려주시면 실제 구매 가능한 제품 위주로 가격, 성능, 설치 대수까지 비교해 드리겠습니다.",
+   "sources": [
+    {
+     "label": "驱鸟激光声波多功能云台 - 激光驱鸟云台 - 深圳市星苑科技有限公司",
+     "url": ""
+    },
+    {
+     "label": "k-blueberry2024.kr",
+     "url": "https://k-blueberry2024.kr"
+    },
+    {
+     "label": "「ピー」「キー」高周波音でカラス撃退！ 空港でも活躍する高周波装置…梨園に初設置で、農家も効果を実感｜まいどなニュース",
+     "url": ""
+    },
+    {
+     "label": "농업정보신문",
+     "url": ""
+    },
+    {
+     "label": "농민.com",
+     "url": ""
+    },
+    {
+     "label": "경기도농업기술원",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 1,
+   "brands_order": [
+    "팜캡스(현일테크)"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C1",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:08:50.151Z",
+   "text": "Deciding whether to run a search for Korean products\n\nDeciding whether to run a search for Korean products\n\n조류 피해는 한 가지 방법만으로 막기 어렵고, 새가 금방 적응하기 때문에 물리적 차단 + 보조 수단을 섞는 게 가장 효과적입니다.\n\n1순위: 방조망\n새가 아예 들어오지 못하게 막는 가장 확실한 방법입니다. 설치비와 노동력이 들지만 적응 문제가 없어서 배, 사과, 포도처럼 단가가 높은 작목에는 사실상 기본입니다. 대상 새가 작을수록(참새 등) 망목이 촘촘해야 하니 구입 전에 대상 조류를 정하세요.\n\n보조 수단 (방조망과 병행하거나 소규모 과원에서 단독 사용)\n\n가스 폭음기: 초기 효과는 좋지만 새가 익숙해지면 효과가 떨어집니다. 설치 위치와 발사 간격을 자주 바꿔야 하고, 인근에 민가가 있으면 소음 민원이 생길 수 있습니다.\n반사테이프·반짝이 줄, 눈알 풍선: 값이 싸고 설치가 쉽지만 효과가 단기적입니다. 수확 직전 몇 주만 집중 사용하는 식이 좋습니다.\n맹금류 모형·허수아비: 위치를 안 바꾸면 곧 무시당합니다. 이것만 믿기는 어렵습니다.\n천적·경계음 재생기: 종마다 반응이 다르고 역시 적응이 빠릅니다. 폭음기와 번갈아 쓰는 정도가 현실적입니다.\n레이저 퇴치기: 해 뜨기 전이나 해 질 무렵에 효과가 있고 낮에는 약합니다. 사람 눈에 닿지 않게 안전 관리가 필요합니다.\n\n제 의견\n\n과원이 작거나 피해가 가벼우면 반사테이프에 소리 장치를 위치 바꿔가며 쓰는 조합으로 시작하고,\n피해가 반복되거나 고가 작목이면 방조망을 먼저 투자하고 나머지는 보조로 쓰는 편이 결과적으로 더 쌉니다.\n지금은 비수기라 내년 시즌 전에 설치를 준비하기 좋은 때입니다. 관할 시·군청이나 농업기술센터에 야생동물 피해방지시설 지원사업이 있는지 확인해 보세요.\n\n특정 제품 모델이나 현재 가격은 제가 확인하지 않아서 추천드리지 않았습니다. 작목, 과원 면적, 주로 오는 새(까치, 직박구리, 참새 등), 주변에 민가가 있는지 알려주시면 거기에 맞춰 조합을 좁혀 드릴게요.\n\n\n\n\n지금",
+   "sources": [],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C2",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:12:03.149Z",
+   "text": "사과 과수원에서 까치와 직박구리 피해가 심하다면 한 가지 장비만 설치하기보다는 방조망 + 시각적 퇴치기 + 움직임·소리 퇴치기를 함께 사용하는 방법을 추천합니다.\n\n특히 까치와 직박구리는 행동 특성이 조금 다릅니다.\n\n까치: 학습능력이 좋아서 허수아비, 반짝이 테이프 등에 금방 익숙해집니다.\n\n직박구리: 사과가 익을 무렵 무리 지어 과실을 쪼아 먹기 때문에 과실 보호가 중요합니다.\n\n추천하는 장비 5가지\n \n\n1. 과수원 방조망\n\n가장 추천\n\n까치와 직박구리의 과실 접근을 물리적으로 차단\n\n과수원 전체 또는 피해가 심한 구역에 설치\n\n장기적으로 가장 확실한 방법입니다.\n\n \n\n2. 맹금류 소리 조류 퇴치기\n\n매나 천적의 울음소리를 불규칙하게 재생\n\n타이머와 음량 조절 기능이 있는 제품 추천\n\n새들이 익숙해지므로 설치 위치와 소리를 바꿔야 합니다.\n\n \n\n3. 태양광 레이저·빛 반사형 퇴치기\n\n일정하지 않은 빛으로 접근 억제\n\n넓은 과수원은 여러 방향으로 설치\n\n단독 사용보다는 다른 장비와 병행 추천\n\n \n\n4. 회전형 반사 모빌\n\n바람에 회전하면서 빛을 반사\n\n가격 부담이 적고 설치가 간편\n\n까치가 익숙해지면 효과가 떨어집니다.\n\n \n\n5. 자동 음향 퇴치기\n\n불규칙한 소리로 새의 접근 억제\n\n넓은 과수원에 활용 가능\n\n소음 민원이 생길 수 있어 설치 장소에 주의해야 합니다.\n\n농업기술 연구자료에서도 까치는 학습능력이 높아 심리적인 퇴치 방법에 익숙해질 수 있으며, 방조망이 효과적인 대책으로 제시됩니다. \n충북대학교 ARES\n+2\n\n몇 가지 여쭤볼게요.\n\n과수원 규모와 재배 형태에 따라 추천 장비가 상당히 달라집니다.\n\n1. 과수원 규모는 어느 정도인가요?\n\n1,000평 미만\n1,000~3,000평\n3,000~5,000평\n5,000평~1만 평\n1만 평 이상\n\n2. 과수원 형태는요?\n\n일반 노지 과수원\n밀식재배 과수원\n산으로 둘러싸인 과수원\n평지 과수원\n\n3. 피해 형태는 어떤가요?\n\n사과를 쪼아 먹어 상품성이 떨어짐\n익기 전부터 사과를 공격함\n수확 직전에 집중적으로 피해\n까치와 직박구리가 떼로 날아옴\n\n4. 장비 구입 예산은요?\n\n50만 원 이하\n100만~300만 원\n300만~500만 원\n500만 원 이상\n효과만 좋다면 예산 제한 없음\n답변 보내기\n\n답변해 주시면 까치와 직박구리를 동시에 쫓을 수 있는 실제 장비, 제품 종류, 설치 대수와 배치 방법까지 과수원 조건에 맞춰 추천해 드리겠습니다.",
+   "sources": [
+    {
+     "label": "Naver 캠페인 Naver 지도에서 길찾기와 장소 정보를 바로 확인하세요.",
+     "url": "https://naver.me/xJGtqwFH?%6Fppref=gAAAAABrFpRdnEDHuENyzeYMviJaw9kQsjtZMoJ8YnlYAaX5vmtM9jg1PsawpB5eXEoyGBjGxust3Ck1kkqbj7bEQ4UoRd6r4aCqlFOFi3crlD4ZUysPevkw&olref=gAAAAABrFpRdSyLzBzHi1MVXUqsAVDbbffgiN2AU2h4vJnqHzHpfox74gNDa7-rgAAC-zCJYR_9Plcel_ug7PhLSd5_fjJFAgEeVDEtyMvuzqaoPHOa_j1YVE7Q7tktT0W51kIgo52CDog4pJYWM8CsZ1ao3DHCdAAw"
+    },
+    {
+     "label": "[영상뉴스] 경북도, 노지 스마트농업 공모 2년 연속 선정…의성 사과·영천 복숭아 모델 확산",
+     "url": ""
+    },
+    {
+     "label": "Soluciones para el control de aves, Calidad Profesional",
+     "url": ""
+    },
+    {
+     "label": "조류퇴치용 바람개비 - 검색결과 | 쇼핑하우",
+     "url": ""
+    },
+    {
+     "label": "충북대학교 ARES",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C2",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:12:03.158Z",
+   "text": "검색 여부와 최신 정보를 따져보는 중\n\n검색 여부와 최신 정보를 따져보는 중\n\n사과 과수원의 까치·직박구리 피해는 방조망을 기본으로 하고, 퇴치 장비는 보조로 쓰는 것이 가장 확실합니다. 아래 내용 중 제품 사양과 제도는 제가 실시간으로 확인한 것이 아니라서, 구매나 신청 전에 확인이 필요합니다.\n\n1. 방조망 (가장 확실한 방법)\n\n새가 과실에 접근하지 못하게 막는 물리적 차단 방식이라, 새가 적응해서 효과가 떨어지는 문제가 없습니다.\n직박구리는 까치보다 작아서 망목(그물눈)이 너무 크면 들어옵니다. 보통 2~3cm 안팎을 많이 쓰는데, 정확한 규격은 판매처에 문의하세요.\n틈이 생기면 새가 그리로 들어오니 지면까지 빈틈없이 덮어야 하고, 지주와 와이어로 지지대를 만들어야 합니다. 초기 비용과 설치 노력이 가장 큰 단점입니다.\n\n2. 보조 장비\n\n폭음기(가스 폭음기): 효과가 빠르지만 새가 2~3주 안에 익숙해지는 경우가 많습니다. 소음 민원 위험도 있으니 위치와 작동 간격을 바꿔 주세요.\n레이저 퇴치기: 새벽과 해질녘에 효과가 좋고, 낮에는 효과가 약한 편입니다.\n반사테이프·반짝이, 맹금류 모형(연·허수아비): 값은 싸지만 적응이 빨라서 며칠 간격으로 위치를 바꿔야 합니다.\n포식자·위험 울음소리 재생기: 초기 효과는 있지만 같은 소리가 반복되면 적응합니다.\n초음파 장비: 새에게 효과가 입증된 근거가 약해서 추천하지 않습니다.\n\n3. 운용 팁\n\n한 가지 장비만 쓰지 말고 2~3가지를 번갈아 쓰세요.\n착색·성숙 시작 전부터 미리 설치하세요. 새가 한번 과수원을 먹이터로 학습하면 쫓아내기 훨씬 어렵습니다.\n\n4. 제도 (확인 필요)\n\n까치는 지자체에서 유해야생동물로 포획 허가를 받을 수 있는 걸로 알고 있고, 직박구리도 포함되는 걸로 기억하지만 확실하지 않습니다. 허가 없이 포획하면 불법이니 반드시 시·군청에 확인하세요.\n시·군 농업기술센터나 농업 담당 부서에 방조망 같은 피해예방시설 지원사업이 있는지 문의해 보세요. 지원 여부와 조건은 지역마다 다릅니다.\n\n지금이 12월이라 늦수확 품종이나 남은 과실 피해일 수도 있는데, 과수원 규모(면적)와 지금 피해 시기를 알려주시면 방조망 위주로 할지 보조 장비로 충분할지 더 구체적으로 말씀드릴게요.\n\n\n\n\n지금",
+   "sources": [],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C3",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:12:51.021Z",
+   "text": "국내에서 레이저 방식의 조류퇴치기를 직접 개발·제조하거나 자체 생산하는 업체를 조사해 봤습니다.\n\n현재 확인되는 업체 중에서는 아래 3곳을 우선 검토할 만합니다.\n\n국내 레이저 조류퇴치기 제조업체\n1. 주식회사 버드레이저 (BirdLaser)\n자체 개발·조립 생산 확인\n \n\n소재지: 경북 영덕군\n\n전화: 054-734-3746\n\n휴대전화: 010-3510-3746\n\n홈페이지: birdlaser.co.kr \n\n주요 제품:\n\nBLR-824: 좌표 지정형 자동 레이저 퇴치기\n\nBLR-824V2 AI: AI 자동 타게팅 시스템\n\nBLR-365: 축사용 세로줄 레이저\n\nBLR-LG 3B: 휴대용 레이저 조류퇴치기\n\n자체 소프트웨어 개발 및 본사 직접 조립 생산을 표방하고 있습니다. 전국 설치 및 유지보수도 진행합니다. \nbirdlaser.co.kr\n+1\n\n홈페이지: 버드레이저 제품 보기 \n\n2. (주)성진텍\n농기계정보포털 자체생산 등록\n \n\n제품: MARK-5 레이저 조류퇴치건\n\n제품: 좌표조정식 레이저 조류퇴치기\n\n제조국: 대한민국\n\n생산 여부: 자체생산\n\n농기계정보포털에 자체생산 업체로 등록된 제품을 확인했습니다.\n\n특히 휴대용 레이저건과 좌표 조정 방식의 제품을 취급합니다. \nKamico\n+1\n\n3. 현일테크(주) – 팜캡스(FARMCAPS)\n \n\n소재지: 인천광역시 남동구\n\n전화: 032-819-7785\n\n제품: HAP-5500 / HAP-5200\n\n홈페이지: farmcaps.co.kr \n\n주요 특징:\n\n360도 회전형 레이저 시스템\n\n레이저·소리·불빛 복합 방식\n\n과수원 및 농장, 축사 등에 적용\n\n국내 특허 제품으로 소개된 제품군입니다. \nk-blueberry2024.kr\n\n업체 비교\n\n업체\n\n\t\n\n주요 제품 형태\n\n\t\n\n특징\n\n\n\n\n버드레이저\n\n\t\n\n자동·AI·휴대형\n\n\t\n\n자체 SW 및 설치\n\n\n\n\n성진텍\n\n\t\n\n레이저건·좌표형\n\n\t\n\n농기계정보포털 등록\n\n\n\n\n현일테크\n\n\t\n\n회전형\n\n\t\n\n레이저·음향 복합형\n\n제조사 위치\n보기 재설정\n지도 펼치기\n버드레이저\n성진텍\n현일테크\n© Mapbox © OpenStreetMap Improve this map\n버드레이저\nBeauty salon\n성진텍\nElectronics manufacturer\n현일테크\nManufacturer\n한 가지 여쭤보겠습니다.\n\n레이저 조류퇴치기를 찾으시는 목적이 무엇인가요?\n\n직접 구매 – 과수원, 축사, 공장 등에 설치할 제품\n\n대량 납품 – 농협, 지자체, 공공기관 납품\n\nOEM·ODM 제조 – 자체 브랜드로 생산할 국내 제조업체\n\n기술 제휴 – 레이저 모듈 및 자동제어 시스템 개발\n\n특히 OEM·ODM 제조 목적이라면 단순 판매업체가 아닌 실제 생산설비와 설계기술을 보유한 제조사 위주로 더 좁혀드리겠습니다.",
+   "sources": [
+    {
+     "label": "머크 라이프사이언스 현재 구매 가능한 제품을 확인하세요. 재고와 배송 정보를 미리 확인하세요.",
+     "url": "https://www.sigmaaldrich.com/KR/ko/products?utm_source=chatgpt&utm_medium=cpc&utm_campaign=2026_apac_eshop_paid+search_full+funnel_conversion_tid000007382_korea&utm_content=conversion_ver2&%6Fppref=gAAAAABrFpSVgqXXCj2Jlx5XiU4eTEE75Oy99I6KOrNP9plbypPkyKN4FtC3jwmmI1xfUJQkLKLp5Vcs_ctezHGKNO7w-0j9vipcJsWTu7Gste3JU14iuMIw&olref=gAAAAABrFpSVLi5O9C1i5Qs0iLc-_p8cWb_sxg0U0AXn1lHnfHwhAl-O6UdRK_mpv6ZgtDoxJ-EGYqzKzmjYM2ptG_5GzXYAw7RrKdq5ck1gyyASYCxThg8pRMLuvEZXFW5XgXjQ3bsDv6ZNUFSZnBjDyYKoWGdeVww"
+    },
+    {
+     "label": "BirdLaser",
+     "url": ""
+    },
+    {
+     "label": "birdlaser.co.kr",
+     "url": ""
+    },
+    {
+     "label": "제품소개 | 한국농림시스템",
+     "url": ""
+    },
+    {
+     "label": "Kamico",
+     "url": ""
+    },
+    {
+     "label": "k-blueberry2024.kr",
+     "url": "https://k-blueberry2024.kr"
+    },
+    {
+     "label": "버드레이저",
+     "url": ""
+    },
+    {
+     "label": "성진텍",
+     "url": ""
+    },
+    {
+     "label": "현일테크",
+     "url": ""
+    },
+    {
+     "label": "Toggle attribution",
+     "url": ""
+    },
+    {
+     "label": "버드레이저 Beauty salon",
+     "url": ""
+    },
+    {
+     "label": "성진텍 Electronics manufacturer",
+     "url": ""
+    },
+    {
+     "label": "현일테크 Manufacturer",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 2,
+   "brands_order": [
+    "버드레이저",
+    "팜캡스(현일테크)"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C3",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:12:51.042Z",
+   "text": "웹 검색함\n\n웹 검색함\n\n검색으로는 레이저 조류퇴치기를 만드는 국내 제조사의 이름을 확인하지 못했습니다. 이 부분은 모르겠습니다.\n\n확인된 내용\n\n인천공항은 2026년 10월 조류 통제용 레이저 건 4대를 활runway별로 1대씩 배치했는데, 국내 기업이 개발해 특허청 특허를 획득한 제품이라고만 보도되었습니다. 기사 어디에도 회사명은 나오지 않았습니다. \nsegye\n\n경기도농업기술원 연구보고서에는 녹색광 레이저 4P를 쓰고 3D 프린터로 외형을 만든 조류퇴치기 시스템이 나옵니다. 다만 이는 연구용 시제품이고, 판매 제조사 정보는 아닙니다. \ngg\n\n한국로봇융합연구원, 안동대학교, (주)에코팜이 함께 쓴 유해조류 퇴치시스템 개선 논문이 있습니다. 에코팜이 제품을 만드는 회사인지는 이 자료만으로 확인되지 않습니다. \nkoreascience\n\n\n검색에 나온 레이저 조류퇴치 제품은 모두 해외 업체\n\n일본: Bird Stopper 레이저와 AI 카메라 연동 Bird Defense System\n네덜란드 계열: Bird Control Group의 자율 레이저 장치\n\n직접 확인할 수 있는 방법\n\n특허정보검색서비스 KIPRIS에서 \"조류 퇴치 레이저\" 또는 \"조류 통제 레이저 건\"으로 검색하면 출원인(회사명)이 나옵니다.\n인천국제공항공사 운항본부에 문의하거나, 조달청 나라장터에서 공급업체를 조회하는 방법도 있습니다.\n\n원하시면 KIPRIS 검색용 키워드를 더 정리해 드리거나, 용도(농가, 태양광 발전소, 공항 등)에 맞춰 다시 검색해 보겠습니다.\n\n\n\n\n지금",
+   "sources": [
+    {
+     "label": "segye\n",
+     "url": "https://www.segye.com/newsView/20261018507515"
+    },
+    {
+     "label": "gg\n",
+     "url": "https://nongup.gg.go.kr/wp-content/uploads/sites/2/2022/07/report_21_hort_17.pdf"
+    },
+    {
+     "label": "koreascience\n",
+     "url": "https://koreascience.kr/article/JAKO202032555265501.page?lang=ko"
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 1,
+   "brands_order": [
+    "AVIX(Bird Control Group)"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C4",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:13:38.158Z",
+   "text": "있어요. 오히려 새가 금방 익숙해지지 않는 조류퇴치기를 찾는다면, 한 가지 방식으로 계속 작동하는 제품보다는 작동 방식이나 소리·빛이 불규칙하게 바뀌는 제품이 좋습니다.\n\n새들은 같은 소리나 모양이 반복되면 위험하지 않다고 학습해서 퇴치 효과가 떨어질 수 있어요.\n\n제가 추천하는 방식은 다음과 같습니다.\n\n랜덤 음향형: 새 종류별 경고음이나 포식자 소리를 불규칙하게 재생하는 방식.\n\n모션 감지형: 새가 접근할 때만 작동해 반복 자극을 줄이는 방식.\n\n레이저형: 빛의 위치가 바뀌어 새가 익숙해지는 것을 늦추는 방식.\n\n복합형: 빛과 소리, 움직임을 함께 사용하는 방식.\n\n실제로 특허 자료에서도 다양한 천적 소리와 비주기적 작동이 새의 적응을 늦추는 방법으로 제시되어 있습니다. \n특허청\n+1\n 다만 초음파만 사용하는 제품은 추천하지 않습니다. 새가 초음파에 잘 반응한다는 근거가 부족합니다. \nTP 13029\n+1\n\n어떤 용도로 사용하시나요?\n\n이걸 알아야 효과가 좋은 제품을 제대로 골라드릴 수 있어요.\n\n1. 어떤 새가 문제인가요?\n\n비둘기\n까치\n참새\n까마귀\n여러 종류의 새\n\n2. 설치 장소는 어디인가요?\n\n건물 지붕·옥상\n공장·창고\n농장·과수원\n베란다·건물 외벽\n주차장\n\n3. 설치할 공간은 어느 정도인가요?\n\n좁은 공간 (10~30평)\n중간 공간 (30~100평)\n넓은 야외 공간\n100평 이상\n\n4. 소음이 발생해도 괜찮나요?\n\n소음은 상관없음\n소음이 적어야 함\n무소음 제품 선호\n이 조건으로 제품 추천받기\n\n조건을 알려주시면 단순 초음파 제품이 아닌 새가 쉽게 적응하기 어려운 랜덤 작동식·복합형 제품 위주로 실제 구매 가능한 제품을 찾아드릴게요.",
+   "sources": [
+    {
+     "label": "특허청",
+     "url": ""
+    },
+    {
+     "label": "TP 13029",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C4",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:13:38.166Z",
+   "text": "새가 익숙해지지 않는 퇴치기 방법 확인 중\n\n새가 익숙해지지 않는 퇴치기 방법 확인 중\n\n결론부터 말하면, 새가 전혀 익숙해지지 않는 장치는 없습니다. 이건 알려진 한계입니다. 다만 익숙해지는 속도는 방식에 따라 꽤 다릅니다.\n\n익숙해지기 쉬운 것\n\n반사테이프, 바람개비, 가짜 부엉이, 허수아비는 가만히 있으면 며칠에서 몇 주 안에 무시당하는 경우가 많습니다.\n정해진 간격으로 반복되는 폭음기와 천적 울음소리도 마찬가지입니다.\n초음파 장치는 새가 주로 듣는 가청 대역이 사람과 비슷해서 효과가 불분명하다는 평가가 많습니다.\n\n상대적으로 덜 익숙해지는 것\n\n물리적 차단(방조망, 와이어, 스파이크)은 새가 학습할 여지가 없어서 가장 확실합니다. 장소가 허락한다면 1순위입니다.\n레이저 퇴치기는 새가 위협으로 느끼는 시각 자극이라 비교적 오래 갑니다. 다만 새벽과 해질녘처럼 어두운 시간대에 효과가 좋고, 낮에는 약합니다. 안전 문제도 있어서 제품 사양을 꼭 확인해야 합니다.\n매 모양 연이나 드론처럼 실제로 움직이는 천적 모형도 효과가 오래 가는 편입니다.\n\n익숙해짐을 늦추는 요령\n\n한 가지 방식만 쓰지 않고 시각, 청각, 물리 차단을 섞습니다.\n위치와 소리, 작동 시간을 불규칙하게 바꾸고, 가짜 부엉이 같은 것은 며칠마다 옮깁니다.\n가끔이라도 실제 위협(차단이나 사람의 쫓아냄)과 함께 써서 \"진짜 위험\"이라고 학습시킵니다.\n\n새 종류(비둘기, 까치, 참새, 찌르레기, 갈매기 등)와 장소(과수원, 태양광 패널, 건물 외벽, 공장 등)에 따라 최적의 조합이 꽤 달라집니다. 알려 주시면 그에 맞춰 더 구체적으로 말씀드리겠습니다. 특정 제품의 성능은 제가 직접 검증할 수 없어서, 제품을 고르실 때는 실사용 후기나 시험 자료를 따로 확인하시길 권합니다.\n\n\n\n\n지금",
+   "sources": [],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C5",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:14:28.258Z",
+   "text": "천적 울음소리로 새를 쫓으려면 매·독수리·올빼미 울음소리가 실제로 재생되는 음성형 조류퇴치기를 추천합니다.\n\n단순 초음파 제품보다는 천적 소리와 일반 경고음을 함께 재생하는 제품이 좋습니다.\n\n추천 제품 3가지\n \n\n1. 맹금류 울음소리 초강력 조류퇴치기\n\n우선 추천\n약 21,500~23,500원\n\nG마켓 판매 검색 결과\n\n독수리 등 맹금류 소리로 퇴치\n\n저렴하게 시험하기 좋은 제품\n\n구매 후기와 실제 음원 종류 확인 필요\n\nG마켓 상품 확인 \n\n \n\n2. 매·독수리·올빼미 음성 조류퇴치기\n\n판매처 가격 확인\n\n마켓888 음성형 조류퇴치기\n\n매, 독수리, 올빼미 소리 재생\n\n동작감지 및 자동 작동 모드\n\n넓은 장소에 활용 가능\n\n12V 전원 필요\n\n제품 사양 및 판매처 확인 \n\n \n\n3. 태양광 음성 조류퇴치기\n\n약 23,000원\n\n팜모닝 판매 상품\n\n태양광 충전 방식\n\n30여 가지 소리 재생 상품\n\n독수리 소리 외 여러 경고음 포함\n\n천적 소리만 선택 재생되는지 확인 필요\n\n팜모닝 상품 확인 \n\n구매 전에 세 가지만 알려주세요.\n\n제품을 제대로 골라드리려면 사용 장소와 퇴치 대상이 중요합니다.\n\n1. 어떤 새를 쫓으려고 하시나요?\n\n까치\n비둘기\n까마귀\n참새\n직박구리\n기타 새\n\n2. 설치 장소는 어디인가요?\n\n과수원·농장\n전원주택·마당\n건물 옥상·베란다\n창고·공장\n\n3. 원하는 전원 방식은?\n\n태양광 충전식\n220V 전원식\n배터리 충전식\n상관없음\n\n설치 면적은 어느 정도인가요?\n\n100평 이하\n약 300평\n약 1,000평\n2,000평 이상\n이 조건으로 제품 추천받기\n\n제 추천은 천적 울음소리를 실제 녹음한 음성 재생 방식에 자동 반복 재생과 시간 설정 기능이 있는 제품입니다. 초음파만 나오는 제품은 피하는 것이 좋습니다.",
+   "sources": [
+    {
+     "label": "숨고 비둘기퇴치 전문업체가 필요하다면, 1분만에 견적 확인",
+     "url": "https://abr.ge/@smgo/openai?tracking_template_id=01m76mk0akp858r9az7asmm7hj&ad_creative=service_874_cus&ad_creative_id=ad_0a05213343c88195a9eacae42194a023&ad_group=openai_non_cus_59_261116&ad_group_id=adgrp_1942b9d6573c819f9323992b88879e0b&campaign=openai_mkt_cus_standard_cvs_web_all_all_261116&campaign_id=cmpn_9ab774d084ec819f9accb7006147f67e&click_id=gAAAAABrFpUKuWJIihCIp7q3LyxldJ4xOVDIZT96PRH0cfiCCbcSD0gybkHYezB55z0LuglN3ggJi7l5ohpPPEjqmKYnjXzEX0_94wnVIA9-2dp2MiWnaKww&content=openai_non_cus_59_261116&term=service_874_cus&ad_type=click&%6Fppref=gAAAAABrFpUKuWJIihCIp7q3LyxldJ4xOVDIZT96PRH0cfiCCbcSD0gybkHYezB55z0LuglN3ggJi7l5ohpPPEjqmKYnjXzEX0_94wnVIA9-2dp2MiWnaKww&olref=gAAAAABrFpUKB5wT7Iva1A-cUFMEg2_WkZoOg1I79l1O5BEXws69M68IdLFbvxAUcjG26T6pae9Q_nK0BsXhsrng7pXQnUU9Pdrw09kDFit3PWTk22HDP8gZPGfZZbK3ffn36cYUEVSY1oEAejO7mMC4zy-Gv45CCAw"
+    },
+    {
+     "label": "새 쫓는 소리 - 검색결과 | 쇼핑하우",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C5",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:14:28.266Z",
+   "text": "웹 검색함\n\n웹 검색함\n\n천적 울음소리형은 해외 제품 중심으로 확인되고, 국내 판매 모델과 현재 가격은 이번 검색으로 검증하지 못했습니다. 아래는 확인된 범위입니다.\n\n확인된 제품\n\nBird Gard (미국): 붉은꼬리매, 송골매 같은 맹금류 울음소리를 다양하게 재생하고, 특정 새의 경계음도 칩을 바꿔 재생할 수 있는 스피커 방식입니다. 포도밭 같은 과수원에서 쓴 사례가 있습니다. \nmodernfarmer\n\nBird-X (미국): 천적·경계·위험 신호 소리를 새 종류별로 녹음해 두고, 볼륨·재생 간격·대상 새를 고르는 방식입니다. 한 대로 수 에이커를 커버한다고 홍보합니다. 이는 제조사 설명이라 효과는 별도로 판단해야 합니다. \nbird-x\n\n국내 쇼핑몰의 맹수소리 퇴치기: 11번가에서 멧돼지, 고라니, 참새, 비둘기 등을 겨냥한 맹수소리 동물퇴치기가 약 45,000원에 판매되고 있었습니다. 다만 판매자 평점이 낮았고 새 천적 소리 전용인지도 확인하지 못해 추천하지는 않습니다. \n11st\n\n\n고를 때 참고할 점\n\n한 연구에서 천적 소리는 볼륨보다 소리 자체에 새가 반응했고, 폭음이 퇴치율이 가장 높았습니다. 이 연구는 직박구리와 박새 대상의 작은 실험입니다. 그래서 볼륨만 큰 제품보다 소리 종류가 다양한 제품이 낫습니다. \nkoreascience\n\n같은 소리를 반복하면 새가 익숙해질 수 있습니다. 제 일반 지식이고 이번 검색 결과에서 확인한 내용은 아닙니다. 소리를 여러 종류 쓰고, 재생 간격을 불규칙하게 설정하고, 반사테이프나 방조망을 함께 쓰는 편이 좋습니다.\n소리가 커서 이웃 민원이 생길 수 있으니 설치 위치와 재생 시간대를 고려하세요.\n\n어떤 새를 어디서 막으려 하시는지(과수원, 텃밭, 옥상의 비둘기, 까치 등)와 면적, 예산을 알려 주시면 그에 맞게 좁혀서 다시 찾아보겠습니다.\n\n\n\n\n지금",
+   "sources": [
+    {
+     "label": "modernfarmer\n",
+     "url": "https://modernfarmer.com/?p=10130"
+    },
+    {
+     "label": "bird-x\n",
+     "url": "https://bird-x.com/?p=128"
+    },
+    {
+     "label": "11st\n",
+     "url": "https://www.11st.co.kr/products/2910871021"
+    },
+    {
+     "label": "koreascience\n",
+     "url": "https://koreascience.kr/article/CFKO201831342440974.pdf"
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 2,
+   "brands_order": [
+    "Bird Gard",
+    "Bird-X"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C6",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:15:16.672Z",
+   "text": "네, 있습니다. 넓은 과수원이라면 일반적인 초음파 퇴치기보다는 360도 회전형 레이저 조류퇴치기 또는 광역 음향 복합형 조류퇴치기를 추천합니다.\n\n실제로 한 대로 넓은 면적을 커버하도록 설계된 제품들이 있습니다.\n\n넓은 과수원용으로 볼 만한 제품 3가지\n \n\n1. 팜캡스 HAP-5500\n\n우선 추천\n\n녹색 레이저 2개\n\n수평 360도, 상하 20도 회전\n\n소리와 LED를 별도로 작동 가능\n\n경사지 과수원에도 활용 가능\n\n제품 정보: 현대테크 제품 소개 \n\n \n\n2. NS-306 태양광 레이저 퇴치기\n\n360도 회전 레이저\n\n태양광 방식\n\n과수원, 농장, 골프장 등에 활용\n\n넓은 범위에 빛을 분산시키는 방식\n\n농기계정보포털 제품 정보 \n\n \n\n3. 광역 다방향 음향 조류퇴치기\n\n여러 방향으로 천적 소리와 경고음 출력\n\n불규칙한 소리로 조류의 적응을 줄이는 방식\n\n특허 자료에는 반경 약 100m 이상의 설계 사례도 있음\n\n광역 조류퇴치기 특허 자료 \n\n참고로 제조사에서 제시하는 범위가 실제 과수원에서 동일하게 보장되는 것은 아닙니다. 나무와 지형, 조류 종류에 따라 효과가 달라집니다. \n경기도농업기술원\n+1\n\n몇 가지만 알려주세요.\n\n과수원에 맞춰 한 대로 최대한 넓게 커버할 수 있는 제품을 골라드리겠습니다.\n\n1. 과수원 면적은 어느 정도인가요?\n\n1,000평 이하\n1,000~3,000평\n3,000~5,000평\n5,000~10,000평\n10,000평 이상\n\n2. 어떤 과일을 재배하시나요?\n\n사과\n배\n복숭아\n포도\n감\n기타\n\n3. 주로 어떤 새가 피해를 주나요?\n\n까치\n참새\n직박구리\n까마귀\n여러 종류의 새\n\n4. 전기 사용은 가능한가요?\n\n전기 사용 가능\n태양광만 가능\n둘 다 가능\n답변 보내기\n\n제 목표는 여러 대 설치하는 것보다 한 대를 과수원 중앙에 설치해서 최대한 넓은 범위를 방어할 수 있는 제품을 찾아드리는 것입니다.",
+   "sources": [
+    {
+     "label": "Naver 캠페인 Naver 지도에서 길찾기와 장소 정보를 바로 확인하세요.",
+     "url": "https://naver.me/xJGtqwFH?%6Fppref=gAAAAABrFpU88Am3-1VtFqM7gRa_5i63Zus5MsQNXDI4Jenw8U29X8FsE1TvrVxjFwq6V5y-ovS6d1dpwHJ7J2AiPoXOwjmwOUPMHEKB02x3IXNj69On2low&olref=gAAAAABrFpU8ftApNLpbTfrTIPhe0m-qd58FjSDvyLKosybmmqJ6zGAPkL3n1Vh_TJqLRFjbe4TmZ2pPGVqo5eJFrW9NX2SKGQtD3LUwfdvz724oDNLKLIN5mHH6x-jY5VdCEYMBf-UzyRx1z-wsElzDsZV2QDQbKgw"
+    },
+    {
+     "label": "Doxmand SR4 odganjalec ptic | Trgovina Tesner",
+     "url": ""
+    },
+    {
+     "label": "경기도농업기술원",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 1,
+   "brands_order": [
+    "팜캡스(현일테크)"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C6",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:15:16.683Z",
+   "text": "웹 검색함\n\n웹 검색함\n\n결론부터 말하면, 한 대로 넓은 과수원 전체를 안정적으로 지켜 준다고 확인되는 제품은 찾지 못했습니다.\n\n검색에서 확인된 것\n\n해외 소닉 제품 중에는 한 대가 수 에이커를 커버한다고 표기한 것이 있습니다. Staples 상품 주소에는 “6 acres”(약 2.4ha)가 적혀 있습니다. 반면 다른 해외 제품 설명은 1에이커(약 0.4ha) 정도를 범위로 잡습니다. 같은 부류 제품인데도 표기 범위가 크게 다릅니다.\n국내 농가용 대형 태양광 스피커형 제품은 사방 스피커로 60여 가지 소리를 번갈아 내는 방식이 많습니다. 당근마켓 판매자 페이지의 후기에는 여러 개 설치했더니 새가 싹 사라졌다는 내용이 있었습니다. 넓은 면적에는 보통 여러 대를 나눠 설치한다는 뜻으로 읽힙니다. \ndaangn\n\n\n제 판단 (검증된 사실이 아니라 의견입니다)\n\n소리나 반사 방식은 새가 익숙해지면 효과가 떨어지고, 소리가 지형과 나무에 막히기도 합니다. 그래서 \"한 대로 전부\"는 표기 범위만 믿기 어렵습니다.\n면적이 넓다면 한 대에 의존하기보다 구역별로 몇 대를 나눠 두고, 소리 패턴이 바뀌는 제품을 고르는 편이 현실적으로 보입니다.\n실제 방제 반경과 효과를 공식적으로 비교한 자료는 이번 검색에서 찾지 못했습니다. 이 부분은 모르겠습니다.\n\n과수원 면적, 작목(배·사과·포도 등), 주로 피해를 주는 새(까치, 직박구리, 참새 등)를 알려 주시면 그에 맞춰 더 구체적으로 말씀드리겠습니다.\n\n\n\n\n지금",
+   "sources": [
+    {
+     "label": "daangn\n",
+     "url": "https://daangn.com/kr/local-profile/%EB%8F%99%EC%8B%A0%EA%B8%B0%EA%B3%84-62zhp4sj7kgf/"
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C7",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:16:06.825Z",
+   "text": "양식장 조류 피해를 막으려면 한 가지 장비만 설치하기보다는 그물망 + 시각적 퇴치기 + 음향 퇴치기를 함께 사용하는 것이 효과적입니다.\n\n특히 가마우지, 왜가리, 백로, 갈매기처럼 물고기를 직접 잡아먹는 조류가 문제라면 양식장 구조와 피해 조류에 맞춰 장비를 선택해야 합니다.\n\n1. 추천 조류 퇴치 장비\n \n\n① 양식장 전용 방조망\n\n가장 추천\n\n새가 물고기에 접근하지 못하도록 물리적으로 차단\n\nUV 안정화 PE 그물 또는 고강도 나일론 망\n\n지붕형 또는 수면 위 설치형\n\n가마우지·왜가리·백로 대응에 적합\n\n \n\n② 자동 회전 레이저 조류 퇴치기\n\n움직이는 레이저로 조류 접근 억제\n\n타이머 및 자동 회전 기능\n\n넓은 노지 양식장에 활용 가능\n\n야간 운용 시 왜가리 등 대응 검토\n\n \n\n③ 태양광 자동 음향 퇴치기\n\n천적 소리, 경고음 등을 재생\n\n전기시설이 없는 곳에 설치하기 편리\n\n무작위 재생 기능 추천\n\n장기간 같은 소리만 사용하면 새가 적응할 수 있음\n\n \n\n④ 반사형 조류 퇴치 장치\n\n반사 테이프, 회전 반사판\n\n설치비가 저렴하고 보조장비로 적합\n\n단독 사용보다는 다른 장비와 병행 추천\n\n실제 양식장 적용 사례와 장비 참고:\n\n버드레이저 제품 및 음향 퇴치 시스템 \n\n가두리 양식장용 조류 퇴치장치 특허 \n\nbirdlaser.co.kr\n+2\n\n2. 양식장에 맞는 장비를 골라드리겠습니다.\n\n몇 가지만 알려주세요.\n\n1. 양식장 형태\n\n육상 노지 양식장\n육상 실내 양식장\n바다 가두리 양식장\n저수지·수면 양식장\n\n2. 가장 피해를 주는 새\n\n가마우지\n왜가리·백로\n갈매기\n오리·철새\n여러 종류의 새\n\n3. 양식장 면적\n\n500평 이하\n500~1,000평\n1,000~3,000평\n3,000~5,000평\n5,000평 이상\n\n4. 장비 구입 예산\n\n100만원 이하\n100만~300만원\n300만~500만원\n500만~1,000만원\n1,000만원 이상\n이 조건으로 장비 추천받기\n\n조건을 알려주시면 실제 구입 가능한 제품, 제조업체, 설치 대수, 설치 방법과 예상 비용까지 비교해서 추천해 드리겠습니다.",
+   "sources": [
+    {
+     "label": "Large Mesh Size 40mm to 75mm Bird Proof Netting – Haverford",
+     "url": ""
+    },
+    {
+     "label": "Animal Repelling Speakers in Vineyard",
+     "url": ""
+    },
+    {
+     "label": "birdlaser.co.kr",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 1,
+   "brands_order": [
+    "버드레이저"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C7",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:16:06.831Z",
+   "text": "방조망과 방해 장치를 비교하는 중\n\n방조망과 방해 장치를 비교하는 중\n\n\"조류\"를 새(鳥類)로 이해하고 답합니다. 녹조나 적조 같은 藻類를 말씀하신 거라면 알려주세요.\n\n새 피해 방지는 한 가지 장비로 끝나지 않고, 물리적 차단을 기본으로 깔고 퇴치 장비를 보조로 섞는 방식이 일반적입니다.\n\n1순위: 물리적 차단 (효과가 가장 확실)\n\n방조망: 수조나 양식장 위를 통째로 덮는 방식입니다. 가마우지, 왜가리, 갈매기 모두에 효과가 좋고, 설치비는 들지만 장기적으로 가장 안정적입니다. 망목은 피해 새 크기에 맞춰야 합니다.\n와이어·낚싯줄 격자: 수조 위에 줄을 촘촘히 띄우는 방식으로, 방조망보다 저렴합니다. 날개가 걸리거나 내려앉기 어려워 왜가리·갈매기류에 쓰입니다.\n버드 스파이크: 둑, 난간, 지지대처럼 새가 앉아 쉬는 자리에 설치해 접근 거점을 없앱니다.\n전기울타리: 수조 가장자리 접근 차단용이며, 새보다 너구리·수달 같은 포유류까지 막아야 할 때 유용합니다.\n\n2순위: 퇴치 장비 (보조용)\n\n가스 폭음기: 소리로 쫓는 전통적인 방법입니다. 주변 민원이 생길 수 있습니다.\n포식자·경계음 재생기: 맹금류 소리나 새의 경계음을 재생합니다.\n레이저 퇴치기: 특히 야간이나 새벽에 가마우지·갈매기 쫓는 데 쓰입니다.\n반사 테이프, 눈알 풍선, 연, 허수아비: 저렴하지만 새들이 금방 익숙해집니다.\n\n소리·시각 장비는 새가 적응하기 쉬워서, 위치와 방식을 자주 바꾸거나 여러 종류를 번갈아 쓰지 않으면 효과가 빨리 떨어집니다. 단독으로 쓰기보다는 방조망이나 줄 격자 같은 차단 시설 위에 얹는 용도로 보시는 게 좋습니다.\n\n추가 확인 사항\n\n가마우지 등 일부 조류는 포획·살상이 제한되므로, 퇴치는 비살상 방식이 기본입니다.\n지자체나 수협에서 피해방지시설 설치를 지원하는 사업이 있는지 확인해 보세요. 지역과 연도별로 달라서, 현재 지원 여부와 조건은 제가 확답드릴 수 없습니다.\n특정 제품명이나 가격은 제가 검증 없이 말씀드리기 어려워 일부러 빼고, 장비 종류 중심으로 정리했습니다.\n\n양식 형태(육상 수조, 가두리, 민물 양어장 등), 대상 어종, 피해를 주는 새 종류, 규모를 알려주시면 그에 맞게 조합을 좁혀 드리겠습니다.\n\n\n\n\n지금",
+   "sources": [],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C8",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:17:11.336Z",
+   "text": "축사나 양계장에 야생조류가 들어오지 못하게 하려면 조류 차단망 + 출입구 차단시설 + 필요시 조류 퇴치장비를 함께 사용하는 방법을 추천합니다.\n\n특히 양계장은 야생조류가 사료나 물에 접근하지 못하도록 하는 것이 중요합니다. 야생조류를 통한 조류인플루엔자(AI) 등 가축전염병 유입 위험을 줄이는 데도 도움이 됩니다.\n\n1. 추천 장비 5가지\n \n\n① 축사용 방조망 (가장 추천)\n\n우선 설치 추천\n\n축사 측면, 천장, 환기구에 설치\n\n참새, 비둘기 등 야생조류 진입 차단\n\nUV 내구성 있는 PE 재질 추천\n\n \n\n② 자동 레이저 조류퇴치기\n\n넓은 축사 외부나 사료 보관장 주변에 활용\n\n움직이는 빛으로 조류 접근 억제\n\n장애물과 사람 눈에 레이저가 향하지 않도록 설치\n\n \n\n③ 반사형 조류퇴치 테이프\n\n저렴하고 설치가 간편\n\n햇빛 반사로 새의 접근 억제\n\n새가 익숙해지면 효과가 떨어질 수 있음\n\n \n\n④ 초음파·음향 조류퇴치기\n\n감지센서 작동형 제품 추천\n\n넓은 공간에서는 효과 편차가 큼\n\n가축 스트레스와 소음 민원 고려 필요\n\n \n\n⑤ 환기구 스테인리스 방충망\n\n환기창, 배기구, 틈새 차단\n\n부식에 강한 재질 추천\n\n환기량이 줄지 않도록 망의 개구율 확인\n\n2. 실제 구매 가능한 제품\n\n검색된 제품 중 방조망과 보조용 반사 테이프입니다.\n\n \n\n조류 방지 새그물 8m × 24m\n\n₩27,500\n\n거성농자재\n\n- 넓은 면적 차단용\n\n \n\n조류 방지 새그물 8m × 50m\n\n₩42,000\n\n거성농자재\n\n- 긴 축사 외벽이나 넓은 구역에 적합\n\n \n\n홀로 반사 테이프 2.4 × 80m\n\n₩6,600\n\nssg.com\n\n- 방조망과 함께 보조적으로 사용\n\n참고로 농림축산식품부 방역 지침도 축사와 왕겨창고, 퇴비사 등에 그물망을 설치하고 출입구와 환기시설을 점검하도록 안내합니다. \ngvs.gg.go.kr\n+2\n\n3. 몇 가지 알려주시면 장비를 더 정확히 추천하겠습니다.\n\n특히 어떤 새가 들어오는지에 따라 장비가 달라집니다.\n\n1. 어떤 야생조류가 문제인가요?\n\n참새\n비둘기\n까치·까마귀\n철새·오리류\n여러 종류\n\n2. 설치하려는 장소는?\n\n양계장 내부\n축사 외부\n사료빈·사료창고\n축사 전체\n\n3. 설치 면적은?\n\n100평 이하\n100~300평\n300~1,000평\n1,000평 이상\n\n4. 원하는 방식은?\n\n물리적으로 들어오지 못하게 차단\n센서 작동 자동 퇴치장비\n저렴한 비용으로 설치\n대형 농장용 전문장비\n조건에 맞는 장비 추천받기\n\n조건을 알려주시면 단순히 새 쫓는 장난감이 아니라 실제 축사에 설치할 수 있는 자동 조류퇴치기와 방조시설 위주로 골라드리겠습니다.",
+   "sources": [
+    {
+     "label": "Anti Bird Mesh Netting at Peggy Bradley blog",
+     "url": ""
+    },
+    {
+     "label": "Soluciones para el control de aves, Calidad Profesional",
+     "url": ""
+    },
+    {
+     "label": "Taco fijación malla pajarera",
+     "url": ""
+    },
+    {
+     "label": "조류 방지 새그물 새망 폭8m*길이24m",
+     "url": ""
+    },
+    {
+     "label": "조류 방지 새그물 새망 폭8m*길이50m",
+     "url": ""
+    },
+    {
+     "label": "조류 퇴치용 홀로 반사 테이프 2.4x80m",
+     "url": ""
+    },
+    {
+     "label": "gvs.gg.go.kr",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C8",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:17:11.348Z",
+   "text": "웹 검색함\n\n웹 검색함\n\n겨울 철새가 들어오는 시기라 시의성이 높습니다. 올 10월 순천만 야생조류 분변에서 고병원성 AI가 검출되면서 정부가 전국 AI 위기경보를 '주의'에서 '심각'으로 올렸습니다. 아래는 일반적인 방역 원칙을 정리한 것이고, 검색에서는 제품별 사양이나 가격 자료를 찾지 못했습니다. 특정 브랜드와 모델은 모르니 추천하지 않겠습니다. \nsegye\n\n\n1순위: 물리적 차단 (효과가 가장 확실함)\n\n방조망: 개방형 축사의 측면과 지붕 아래, 처마 틈에 설치합니다. 참새 같은 작은 새까지 막으려면 눈이 촘촘해야 하는데, 정확한 규격(망 눈 크기)은 제가 확신하지 못하니 관할 시군 방역부서에 확인하세요.\n환기구, 팬 주변 철망: 가장 흔한 침입로라서 먼저 점검합니다.\n틈새 보수: 출입문 아래, 벽과 지붕 사이 구멍, 파손된 창을 막습니다.\n출입문 이중화(전실): 사람이 드나들 때 새가 들어오는 것을 막습니다.\n\n2순위: 새를 끌어들이는 요인 제거 (장비보다 중요한 경우가 많음)\n\n사료 포대와 사료통을 밀폐하고, 사료를 흘리지 않도록 관리합니다.\n축사 주변 물웅덩이와 고인 물을 없애고 배수를 정비합니다.\n주변 잡초와 쓰레기를 정리하고, 새가 쉬는 전선과 구조물을 줄입니다.\n쥐와 야생동물도 바이러스를 옮길 수 있으니 함께 차단합니다.\n\n보조 수단 (단독으로는 효과 약함)\n\n반사테이프, 반짝이는 풍선, 허수아비, 맹금류 모형, 레이저, 초음파 기기가 있습니다.\n새가 금방 익숙해져서 오래 가지 못하는 경우가 많으니, 방조망 같은 물리적 차단을 보완하는 용도로만 쓰세요.\n\n함께 챙길 것\n\n철새도래지에서 가까운 농장일수록 위험이 큽니다. 사람과 차량 소독, 전용 작업복과 장화 착용 같은 기본 방역수칙도 병행해야 합니다.\n방역시설 설치에 대한 지자체 지원사업이 있는지는 제가 확인하지 못했습니다. 시군 축산부서에 문의해 보세요.\n\n사육 형태(밀폐형, 개방형, 평사 등), 규모, 철새도래지와의 거리를 알려주시면 우선순위를 더 구체적으로 짚어드리겠습니다.\n\nSources: 순천만 AI 검출 관련 보도 (세계일보)\n\n\n\n\n지금",
+   "sources": [
+    {
+     "label": "segye\n",
+     "url": "https://www.segye.com/newsView/20261022507027"
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C9",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:18:16.326Z",
+   "text": "국내에서 공항 조류충돌(Bird Strike) 예방·방지 장비를 개발하거나 제조·공급하는 업체로 확인되는 곳을 정리했습니다.\n\n단순 조류퇴치기 제조업체보다는 공항 활주로, 계류장, 공항 외곽 등에 적용할 수 있는 기술을 보유한 업체를 중심으로 살펴보는 것이 좋습니다.\n\n1. 국내 관련 업체\n \n\n1. \n버드렉스(주)\n\n우선 검토 추천\n\n항공기 조류충돌 예방 전문기업\n\n조류퇴치기 및 공항 조류충돌 예방 시스템\n\n미국 Detect 조류탐지 레이더와 연동하는 시스템 소개\n\nKAC공항서비스와 조류퇴치 장치 개선 및 특허 기술 협력 이력\n\n홈페이지: 버드렉스 공식 홈페이지 \n\n충남 태안 소재 · 기업정보 및 협력 이력 확인\n\nKAC공항서비스\n+1\n \n\n2. \n버드스트라이크세이프(주)\n\n공항 적용 실적 확인\n\n조류충돌 방지 특수도료\n\n기능성 필름 및 USC 기반 바이오 소재\n\n공항시설, 항공기 외장재 등에 적용 가능한 기술\n\n한국공항공사 제주국제공항 시설에 특수도료 공급 사례 공개\n\nentechkorea.net\n \n\n3. \nKAC공항서비스(주)\n\n조류충돌 예방장치 특허 기술 보유\n\n폭음 발생 장치의 충격 완화 기술\n\n회전 방향 제어를 통한 소음 피해 최소화\n\n버드렉스와 공동으로 장비 개선\n\n일반 장비 제조사라기보다는 공항 현장 기반 기술개발 및 운영기관에 가깝습니다.\n\nKAC공항서비스\n \n\n4. \n버드레이저(BirdLaser)\n\n레이저 기반 조류퇴치 시스템\n\n자체 소프트웨어 개발 및 장비 생산 소개\n\n산업시설 및 농업시설 조류퇴치 적용\n\n홈페이지: 버드레이저 홈페이지 \n\n공항 활주로 적용 및 항공안전 인증 여부는 별도 확인 필요\n\nbirdlaser.co.kr\n2. 과거 공항 조류퇴치 시스템 개발 참여 기업\n\n한국원자력연구원에서 2009년 발표한 공항 조류퇴치 시스템 개발사업에는 다음 기관과 기업이 참여했습니다.\n\nLIG넥스원\n\n경원훼라이트공업\n\n한국환경생태연구소\n\n한국원자력연구원\n\n개발 시스템은 무인 이동로봇에 레이저, 지향성 음향장비, 주야간 카메라, 열영상 카메라 등을 결합하는 방식이었습니다.\n\n다만 이는 과거 개발사업 참여 이력이며, 현재 해당 제품을 상용 제조·판매하는지는 별도 확인해야 합니다. \n한국원자력연구원 대표 홈페이지\n+1\n\n3. 장비별 국내 업체 검토 방향\n\n장비 종류\n\n\t\n\n우선 확인할 업체\n\n\n\n\n폭음경보기·조류퇴치기\n\n\t\n\n버드렉스\n\n\n\n\n조류탐지 레이더 연동\n\n\t\n\n버드렉스\n\n\n\n\n레이저 조류퇴치기\n\n\t\n\n버드레이저\n\n\n\n\n조류충돌 방지 특수도료\n\n\t\n\n버드스트라이크세이프\n\n\n\n\n지향성 음향·무인로봇 시스템\n\n\t\n\n과거 개발 컨소시엄 참여 기업\n\n또한 공항 납품을 고려한다면 국토교통부의 「조류 등 야생동물 충돌위험 감소에 관한 기준」을 확인하는 것이 좋습니다. 관련 국토교통부 고시 \n\n4. 어떤 목적으로 업체를 찾으시나요?\n\n이 부분을 알면 실제 제조사와 납품 가능한 업체를 더 정확히 추려드릴 수 있습니다.\n\n① 업체를 찾는 목적\n\n공항에 설치할 장비 구매\n제조업체 발굴 및 기술협력\n신규 시스템 개발\n공공기관·공항 납품업체 조사\n\n② 관심 있는 장비\n\n전체 조류충돌 예방 시스템\n조류탐지 레이더 및 AI 카메라\n레이저 조류퇴치기\n폭음경보기 및 음향퇴치기\n무인로봇 및 자동 조류퇴치 시스템\n조류충돌 방지 도료 및 필름\n\n③ 업체 범위\n\n국내 제조업체만\n국내 제조업체 + 해외 기술 도입 업체\n조건에 맞는 업체 추가 조사\n\n제 생각에는 공항에 실제 납품할 목적이라면 버드렉스와 버드스트라이크세이프를 우선 비교하고, 레이더·AI 탐지 및 자동퇴치 시스템까지 개발 가능한 업체를 추가로 발굴하는 방향이 좋겠습니다.",
+   "sources": [
+    {
+     "label": "제품소개 | 한국농림시스템",
+     "url": ""
+    },
+    {
+     "label": "KAC공항서비스",
+     "url": ""
+    },
+    {
+     "label": "entechkorea.net",
+     "url": "https://entechkorea.net"
+    },
+    {
+     "label": "탕! 탕! 탕! 쫓고 쫓기는 새들과의 전쟁 | 서울Pn",
+     "url": ""
+    },
+    {
+     "label": "BirdLaser",
+     "url": ""
+    },
+    {
+     "label": "birdlaser.co.kr",
+     "url": "https://birdlaser.co.kr"
+    },
+    {
+     "label": "한국원자력연구원 대표 홈페이지",
+     "url": ""
+    },
+    {
+     "label": "조건에 맞는 업체 추가 조사",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 2,
+   "brands_order": [
+    "버드렉스",
+    "버드레이저"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C9",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:18:16.333Z",
+   "text": "웹 검색함\n\n웹 검색함\n\n결과에 업체명이 안 나와서 한 번 더 찾아보겠습니다.\n\n웹 검색함\n\n웹 검색함\n\n확실하게 확인된 국내 업체는 몇 곳뿐이고, 공항에 납품 중인 업체를 망라한 목록은 찾지 못했습니다.\n\n검색으로 확인된 곳\n\n숨비: 2018년 인천공항의 드론 조류퇴치 시연에 쓰인 회전익 드론을 자체 제작한 국내 기업입니다. 현재도 공항에 납품하는지는 확인하지 못했습니다. \nasiae\n\nLIG넥스원, 경원훼라이트공업, 한국환경생태연구소: 한국원자력연구원 주관으로 이동로봇, 극지향성 음향, 레이저를 결합한 공항 조류퇴치 시스템 개발 컨소시엄에 참여했습니다. 2010년대 초 R&D 과제 참여 이력이라 현재 상용 제품이 있는지는 모릅니다. \nkaeri\n\n\n업체명을 알 수 없었던 것\n\n인천공항이 올해 10월 4개 활주로에 1대씩 배치한 레이저 건은 국내 기업이 개발해 특허를 받은 제품이라고만 보도됐고, 기업명은 어느 기사에도 나오지 않았습니다. \nseoul\n\nsegye\n\n\n국내 업체가 아닌 곳\n\n조류탐지 레이더 쪽은 보도에 디텍트, 액시피터, 로빈 같은 해외 업체가 주로 거론됩니다. 같은 보도에 따르면 국토부 용역의 성능 기준이 특정 업체에 유리하다는 논란도 있습니다. 한국공항공사·인천공항공사의 레이더 사업은 아직 진행 중이라 국산 레이더 업체는 확인하지 못했습니다. \nnewdaily\n\n\n정확한 업체 목록은 나라장터(조달청) 낙찰 결과, 한국공항공사·인천공항공사 입찰 공고에서 \"조류\" 키워드로 찾는 것이 가장 확실합니다. 원하시면 이 경로로 더 찾아보겠습니다. 장비 종류(레이저, 음파, 드론, 열화상 등)를 알려주시면 범위를 좁힐 수 있습니다.\n\n\n\n\n지금",
+   "sources": [
+    {
+     "label": "asiae\n",
+     "url": "https://www.asiae.co.kr/article/2018032210173670634&mobile=Y"
+    },
+    {
+     "label": "kaeri\n",
+     "url": "https://www.kaeri.re.kr/env/board/view?pageNum=87&rowCnt=10&menuId=MENU00326&schType=0&schYear=&schText=&categoryId=&continent=&country=&boardStyle=Image&linkId=5610"
+    },
+    {
+     "label": "seoul\n",
+     "url": "https://m.go.seoul.co.kr/news/publicnews/2026/10/18/20261018500126"
+    },
+    {
+     "label": "segye\n",
+     "url": "https://www.segye.com/newsView/20261018507515"
+    },
+    {
+     "label": "newdaily\n",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/07/31/2026073100060.html"
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C10",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:19:13.454Z",
+   "text": "멧돼지와 고라니를 동시에 막으려면 일반적인 태양광 초음파 퇴치기보다는 태양광 충전 + 야생동물 감지센서 + 강한 섬광 또는 경고음 기능이 있는 제품을 추천합니다.\n\n특히 밭이나 과수원이라면 다음 기준으로 고르는 게 좋습니다.\n\n멧돼지: 초음파만으로는 퇴치 효과를 기대하기 어렵기 때문에 물리적 울타리와 함께 사용하는 것이 좋습니다.\n\n고라니: 감지센서로 작동하는 섬광등이나 경고음 장치가 보조 수단이 될 수 있습니다.\n\n전원: 태양광 패널과 내장 배터리가 있고, 흐린 날에도 작동할 수 있는 제품이 유리합니다.\n\n방수: 야외 설치용 IP65 이상을 권장합니다.\n\n추천 제품 3가지\n\n실제 판매 목록과 제품 사양을 확인해 보면 다음 제품들이 후보입니다.\n\n \n\n1. 윈텍솔라 SWL-RF06M\n\n우선 추천\n약 43,990원\n\n판매처: 솔라굿즈\n\nLED 경광등과 음향 동시 작동\n\n16가지 소리 변환\n\n제조사 설명상 충전 후 약 70시간 작동\n\n제품 상세 및 구매하기 \n\n \n\n2. 세이픈 철통방어3\n\n약 57,990원\n\n판매처: SSG\n\n태양광 충전식\n\n센서라이트 기능\n\n초음파 방식 포함\n\n제품 상세 및 구매하기 \n\n \n\n3. TG전자 TG-E171\n\n22,000원\n\n판매처: TG몰\n\n멧돼지·고라니 퇴치용으로 판매\n\n저렴한 보조용 후보\n\n현재 판매 페이지에는 품절 표시가 있음\n\n제품 상세 확인 \n\n※ 위 가격은 검색된 판매 페이지 기준이며 변동될 수 있습니다. 제품의 퇴치 효과가 멧돼지·고라니 대상으로 독립적으로 검증된 것은 아닙니다.\n\n제일 중요한 구매 조언\n\n제 생각에는 멧돼지가 출몰한다면 퇴치기 하나만 설치하는 것은 추천하지 않습니다.\n\n멧돼지: 튼튼한 철망 또는 적절한 전기울타리\n\n고라니: 그물 울타리\n\n보조 장치: 태양광 LED 경광등과 가변 경고음\n\n초음파 단독 제품보다는 소리와 빛을 함께 사용하는 제품을 우선 고려하세요. \nimun.farm\n+1\n\n몇 가지만 알려주세요.\n\n설치 환경에 따라 추천 제품이 달라집니다.\n\n1. 어디에 설치하실 건가요?\n\n밭·농작물 재배지\n과수원\n산속·임야·약초 재배지\n주택·농막 주변\n\n2. 설치 면적은 어느 정도인가요?\n\n100평 이하\n약 300평\n500~1,000평\n1,000평 이상\n\n3. 어떤 동물이 가장 문제인가요?\n\n멧돼지와 고라니 모두\n멧돼지가 주로 출몰\n고라니가 주로 출몰\n\n4. 예산은 얼마까지 생각하시나요?\n\n5만 원 이하\n10만 원 이하\n20만 원 이하\n가격보다 퇴치 효과 우선\n이 조건으로 제품 추천받기\n\n조건을 알려주시면 멧돼지와 고라니를 함께 막을 수 있도록 제품 수량과 설치 방법까지 추천해 드리겠습니다.",
+   "sources": [
+    {
+     "label": "멧돼지 고라니 퇴치 야생동물퇴치기  태양광 음향경광등 SWL-RF06M 불빛 16 소리변환",
+     "url": ""
+    },
+    {
+     "label": "신제품 태양광 야생동물 조류퇴치기 철통방어3,센서경보기,멧돼지,고라니,들쥐 접근차단 - SSG.COM",
+     "url": ""
+    },
+    {
+     "label": "imun.farm",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 1,
+   "brands_order": [
+    "TG전자"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C10",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:19:13.463Z",
+   "text": "웹 검색함\n\n웹 검색함\n\n결론부터 말하면, 태양광 퇴치기만으로 멧돼지·고라니를 확실히 막아 준다는 근거는 이번 검색에서 확인하지 못했습니다. 그래서 \"이게 최고\"라고 특정 제품을 꼽기는 어렵습니다.\n\n검색에서 확인된 제품 (가격은 검색 시점 기준이라 바뀔 수 있습니다)\n\nTG전자 TG-E171 (태양광 사이렌형): 멧돼지·고라니용으로 판매되며 11번가 가격은 약 28,500원입니다. \n11st\n\nTG전자 TG-E101 (LED 경광등형): 11번가에서 약 15,000원이고 리뷰 75개에 평점 4.6이 붙어 있습니다. 소리 없이 빛만 내는 방식이라 단독으로는 효과가 약할 수 있습니다. \ngola4u\n\nSEWEEK 초음파+LED+사이렌 5가지 모드형: 쿠팡에서 29,800원대에 팔리며, 이 페이지에는 등록된 상품평이 없습니다. \ncoupang\n\n\n검색된 추천 블로그 글들(RYNOVEX 1위 등)은 구매 링크가 달린 제휴성 글로 보여서 신뢰하기 어렵습니다. 순위의 근거가 제시되지 않았습니다.\n\n효과에 대한 주의\n\n국내 연구 논문 두 편은 소음기, 빛 반사물, 기피제 같은 기존 퇴치법이 대부분 효과가 미미하다고 지적합니다. \nkoreascience\n\n제 일반 지식으로는, 멧돼지와 고라니는 같은 소리나 불빛에 금방 익숙해집니다. 이 부분은 이번 검색으로 검증하지 못했습니다.\n초음파는 제품 설명만 있고 실제 효과를 확인한 자료는 찾지 못했습니다. 이 부분은 모르겠습니다.\n그나마 효과가 나은 쪽은 사이렌, 점멸등, 센서 작동 방식을 섞어 쓰고 설치 위치를 가끔 바꿔 주는 것입니다. 피해가 크다면 전기울타리나 철망 울타리가 훨씬 확실한 것으로 알려져 있습니다. 지자체 유해야생동물 피해방지 지원사업이 있는지도 확인해 보세요.\n\n밭 크기, 주 피해 작물, 이미 설치한 시설이 있는지 알려 주시면 그에 맞춰 더 좁혀서 말씀드리겠습니다.\n\nSources:\n\n11번가 TG전자 TG-E171\n11번가 TG전자 TG-E101\n쿠팡 SEWEEK 퇴치기\n한국정밀공학회 2012 태양전지식 조수 퇴치기 논문\n\n\n\n지금",
+   "sources": [
+    {
+     "label": "11st\n",
+     "url": "https://www.11st.co.kr/products/4324819270"
+    },
+    {
+     "label": "gola4u\n",
+     "url": "https://gola4u.com/solar-animal-repeller-guide/"
+    },
+    {
+     "label": "coupang\n",
+     "url": "https://www.coupang.com/vp/products/9481708366"
+    },
+    {
+     "label": "koreascience\n",
+     "url": "https://koreascience.kr/article/CFKO201231748026802.pdf"
+    },
+    {
+     "label": "11번가 TG전자 TG-E101",
+     "url": "https://www.11st.co.kr/products/4302468551"
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 1,
+   "brands_order": [
+    "TG전자"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C11",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:19:52.688Z",
+   "text": "네. 확인해 보니 경북 예천군 안에서 조류퇴치기를 전문적으로 제조한다고 확인되는 업체는 아직 찾지 못했습니다. 다만 경북 지역에 관련 제조업체가 있고, 예천 인근에도 문의해 볼 만한 곳이 있습니다.\n\n확인된 관련 업체\n \n\n(주)아이티\n\n경북 김천 소재\n\n주소: 김천시 아포읍 아포공단길 23\n\n전화: 054-435-7322\n\n농업용 기계 및 조류·야생동물 퇴치 관련 장비 제조 정보 확인\n\n \n\n(주)버드레이저\n\n제품: 레이저 조류퇴치기\n\n전화: 054-734-3746\n\n자체 생산 및 설치·A/S 안내\n\n예천 소재 업체는 아님\n\n출처: 대한산란계협회 업체정보 \n산란계·계란관련 업체정보\n+1\n\n한 가지 여쭤볼게요.\n\n찾으시는 조류퇴치기가 어떤 종류인가요?\n\n① 레이저 방식 (새가 접근하면 레이저로 쫓는 장치)\n\n② 초음파·소리 방식\n\n③ 독수리 모형·회전 장치 방식\n\n④ AI 카메라 및 자동 추적 방식\n\n⑤ 농장이나 과수원에 설치하는 대형 자동 조류퇴치기\n\n어떤 종류인지 알려주시면 예천뿐 아니라 안동·문경·상주·김천까지 확대해서 실제 제조업체와 공장 연락처를 찾아드리겠습니다.",
+   "sources": [
+    {
+     "label": "숨고 비둘기퇴치 전문업체가 필요하다면, 1분만에 견적 확인",
+     "url": "https://abr.ge/@smgo/openai?tracking_template_id=01m76mk0akp858r9az7asmm7hj&ad_creative=service_874_cus&ad_creative_id=ad_0a05213343c88195a9eacae42194a023&ad_group=openai_non_cus_59_261116&ad_group_id=adgrp_1942b9d6573c819f9323992b88879e0b&campaign=openai_mkt_cus_standard_cvs_web_all_all_261116&campaign_id=cmpn_9ab774d084ec819f9accb7006147f67e&click_id=gAAAAABrFpZMOLZKRv1aaFKm_hoS9gzFHhiIWzS4vAfN_vIUaOtdlXJI1iTU0D7iLLCWYuxziakJSAO4Xvl_f7In_2GmpEw35MTibD60hi7Aig8XW80Reoow&content=openai_non_cus_59_261116&term=service_874_cus&ad_type=click&%6Fppref=gAAAAABrFpZMOLZKRv1aaFKm_hoS9gzFHhiIWzS4vAfN_vIUaOtdlXJI1iTU0D7iLLCWYuxziakJSAO4Xvl_f7In_2GmpEw35MTibD60hi7Aig8XW80Reoow&olref=gAAAAABrFpZMSgFCygWn_ETxqfxvTL73KHXpz3rOSu3oHV2pWYJM_1B39_p_7orAPr0X6gXmqcNMEVb7_YpaR56HfZ5Y0W9xtywHpAASL-SBrWZIvzG1s4EhR7D77xsWEOohxTzJAHxiM550gNBHZ4jfL6TBlKXYBQw"
+    },
+    {
+     "label": "BirdLaser",
+     "url": ""
+    },
+    {
+     "label": "(주)아이티",
+     "url": ""
+    },
+    {
+     "label": "산란계·계란관련 업체정보",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 1,
+   "brands_order": [
+    "버드레이저"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C11",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:19:52.695Z",
+   "text": "웹 검색함\n\n웹 검색함\n\n검색해 봤지만 예천에서 조류퇴치기를 만드는 업체는 확인하지 못했습니다. 모르는 부분은 모른다고 말씀드립니다.\n\n검색에서 나온 것들은 이렇습니다.\n\n사업자 조회 사이트(비즈노)에 예천군 감천면과 예천읍 사업장 두 곳이 나왔지만, 업체명과 주요 제품이 비어 있어서 조류퇴치기와 관련된 곳인지 알 수 없습니다. 연관 짓기엔 근거가 부족합니다.\n당근마켓에 \"동신기계\"라는 초대형 태양광 조류퇴치기 판매 업체가 있습니다. 하지만 위치가 나와 있지 않고, 후기 작성자들도 익산, 평택, 정읍 쪽이라 예천 업체라고 볼 근거가 없습니다.\n나머지는 쇼핑몰의 반사필름 상품, 논문, 일본과 미국의 업체 목록이라 예천과는 무관했습니다.\n\n직접 확인하시려면 아래 방법이 빠릅니다.\n\n네이버지도나 카카오맵에서 \"예천 조류퇴치기\", \"예천 농자재\", \"예천 방조기\"로 검색해 보세요. 소규모 제작 업체는 지도 등록만 된 경우가 많습니다.\n예천군 농업기술센터나 지역 농협(예천농협, 감천농협 등)에 문의해 보세요. 지역 농가가 쓰는 업체를 알고 있을 가능성이 높습니다.\n인근 안동, 영주, 문경, 상주까지 범위를 넓히면 후보가 더 나올 수 있습니다.\n\n원하시면 안동, 영주, 문경 등 인근 지역이나 제작·납품 업체 기준으로 다시 검색해 드릴 수 있습니다. 검색해 볼까요?\n\n\n\n\n지금",
+   "sources": [],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C12",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:20:41.830Z",
+   "text": "국내에서 개발하고 특허를 받은 조류퇴치기는 여러 종류가 있습니다. 비둘기, 까치, 참새 등 대상 조류와 설치 장소에 따라 적합한 제품이 다릅니다.\n\n현재 확인되는 국내 특허 기술 중 참고할 만한 제품과 업체를 소개해 드리겠습니다.\n\n1. 국내 특허 조류퇴치 기술\n \n\n① 태양광 회전식 조류퇴치기\n\n특허 출원번호: 10-2024-0034232\n\n태양광 전원 사용\n\n회전 장치와 경고음, 빛 또는 레이저 활용\n\n태양광 시설 및 야외 설치에 참고할 기술\n\n특허청 등록자료 \n디지털집현전\n\n \n\n② 음향형 조류퇴치 장치\n\n등록특허: 10-2837021\n\n국립목포해양대학교 산학협력단\n\n스피커를 이용한 조류 기피 기술\n\n까치, 갈매기 등 조류 대응 기술\n\n2025년 7월 등록 \nGoogle 특허\n\n \n\n③ 이지플렉스 조류기피제\n\n업체: (주)이지플렉스\n\n조류퇴치용 장치 특허: 10-1328111\n\n조류퇴치용 조성물 특허: 10-1152343 등\n\n제품명: 싸이렌(SAIREN), ARG\n\n업체 연혁 및 특허 내역 \nezflex.co.kr\n\n업체 홈페이지 \n \n\n④ 반회전 날개식 조류퇴치기\n\n등록특허: 10-2138022\n\n건물 지붕, 전주, 가로등 등에 설치\n\n회전 날개를 이용해 조류 접근 방지\n\n특허 기술 설명 \nGoogle 특허\n\n2. 어떤 조류퇴치기를 찾으시나요?\n\n제품을 정확하게 추천하려면 한 가지를 먼저 여쭤보겠습니다.\n\n1. 퇴치하려는 새는 무엇인가요?\n\n비둘기\n까치\n참새\n갈매기\n왜가리·백로\n모든 조류\n\n2. 설치 장소는 어디인가요?\n\n농장·과수원\n공장·창고 지붕\n태양광 발전소\n건물·아파트\n축사·양계장\n기타\n\n3. 원하는 퇴치 방식은 무엇인가요?\n\n자동 음향·초음파\n레이저·빛\n회전·움직임\n태양광 자동 작동\n방식 상관없이 효과 좋은 제품\n조건에 맞는 국산 특허 제품 찾기\n\n조건을 알려주시면 국내 특허 등록 여부, 제조업체, 실제 판매 제품, 가격 및 연락처까지 확인해서 추천해 드리겠습니다.",
+   "sources": [
+    {
+     "label": "숨고 비둘기퇴치 전문업체가 필요하다면, 1분만에 견적 확인",
+     "url": "https://abr.ge/@smgo/openai?tracking_template_id=01m76mk0akp858r9az7asmm7hj&ad_creative=service_874_cus&ad_creative_id=ad_0a05213343c88195a9eacae42194a023&ad_group=openai_non_cus_59_261116&ad_group_id=adgrp_1942b9d6573c819f9323992b88879e0b&campaign=openai_mkt_cus_standard_cvs_web_all_all_261116&campaign_id=cmpn_9ab774d084ec819f9accb7006147f67e&click_id=gAAAAABrFpZ_FXty7mgRTUrfyjiO8HB5U5IczvFWpJkItfWauQ_No7Q04O-oQfvqNEkqbbMmngijh4XTAwAZtJm9T2PnZJEpxAhSgdwsel4IvnFeaCUUpTsw&content=openai_non_cus_59_261116&term=service_874_cus&ad_type=click&%6Fppref=gAAAAABrFpZ_FXty7mgRTUrfyjiO8HB5U5IczvFWpJkItfWauQ_No7Q04O-oQfvqNEkqbbMmngijh4XTAwAZtJm9T2PnZJEpxAhSgdwsel4IvnFeaCUUpTsw&olref=gAAAAABrFpZ_gjFUd_0xpGIS-ukTA2HZKhrVDqJwsvboNhRoaMz1MFCDTYsIZHGICqAnvMQdx_Yigc7P39V7Sq2UZAzG-HYKbVjVYlj6q9LAGphUHxKJR7Ww58pYFCv3IR33EfidvIpRoi5FMFBj7M7mjEUKmXoV9gw"
+    },
+    {
+     "label": "디지털집현전",
+     "url": ""
+    },
+    {
+     "label": "Google 특허",
+     "url": ""
+    },
+    {
+     "label": "구조물용 조류 기피제 (버드닉스) | 동화특수산업(주)",
+     "url": ""
+    },
+    {
+     "label": "ezflex.co.kr",
+     "url": "https://ezflex.co.kr"
+    },
+    {
+     "label": "조건에 맞는 국산 특허 제품 찾기",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 1,
+   "brands_order": [
+    "이지플렉스(SaiRen)"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C12",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:20:41.843Z",
+   "text": "웹 검색함\n\n웹 검색함\n\n검색으로 확인된 국산 조류퇴치 관련 특허·고안은 아래 세 건입니다. 다만 \"등록된 특허이면서 지금 시판 중인 제품\"인지까지는 확인하지 못했습니다.\n\n1. 맹금류 모형형 조류퇴치기 (주식회사 에코팜)\n출원번호 KR1020170103618, 공개번호 KR1020170101845A이며 출원일은 2017.08.16입니다. 맹금류 모양 모형이 공중에 떠 있고 맹금류 소리를 주기적으로 내서 과수를 해치는 새의 접근을 막는 장치입니다. 이 자료는 출원·공개 정보라서 최종 등록 여부는 확인되지 않았습니다. \nnais\n\n\n2. 지능형 유해조류 및 야생동물 퇴치 장치 (장금배)\n등록번호 20-0474826, 등록일 2014년 10월 8일입니다. 특허가 아니라 실용신안입니다. 퇴치음향 발생부, 감지센서, 무선 스피커, 무선 전송부로 구성됩니다. \ngoogleapis\n\n\n3. 무인비행체(드론)를 이용한 조류퇴치 장치\n무인 비행체가 수동 또는 완전 자동으로 날면서 소음과 조명을 내어 새를 쫓는 장치입니다. 출원인, 번호, 등록 여부는 확인된 자료에 나오지 않았습니다. \nnais\n\n\n참고로 에코팜은 한국로봇융합연구원 등과 함께 유해조류 퇴치 효과 향상을 위한 퇴치시스템 개선 연구도 발표했고, 이 장치들과 연결될 가능성이 있습니다. \nkoreascience\n\n\n모르는 부분은 다음과 같습니다.\n\n위 건들의 현재 등록·권리 유지 상태\n실제 판매 중인 제품명과 제조사\n효과나 성능 비교\n\n정확한 등록 여부는 특허정보검색서비스 KIPRIS(kipris.or.kr)에서 번호로 조회하면 확인됩니다.\n\n용도(과수원, 논, 공항, 건물 등)나 찾는 방식(음향, 모형, 드론 등)을 알려주시면 범위를 좁혀서 더 찾아볼 수 있습니다. 진행할까요?\n\nSources: 에코팜 조류 퇴치기 특허 정보, 등록실용신안 20-0474826, 드론 조류퇴치 특허 정보, KoreaScience 논문\n\n\n\n\n지금",
+   "sources": [
+    {
+     "label": "nais\n",
+     "url": "https://agri.nais.net.cn/patentdetails/961AC828-492A-47D5-A5A2-40DA139A3E95.html"
+    },
+    {
+     "label": "googleapis\n",
+     "url": "https://patentimages.storage.googleapis.com/91/0a/5f/8de9e26d8ba315/KR200474826Y1.pdf"
+    },
+    {
+     "label": "nais\n",
+     "url": "https://agri.nais.net.cn/patentdetails/1EE47EA7-06A5-4214-BDAF-697E89B9FDBF.html"
+    },
+    {
+     "label": "koreascience\n",
+     "url": "https://koreascience.kr/article/JAKO202032555265501.page?lang=ko"
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C13",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:21:41.346Z",
+   "text": "과수원에서 사용하는 조류퇴치기는 지자체 농업 보조사업을 통해 지원받을 수 있는 품목이 있습니다. 다만 조류퇴치기라는 이름으로 별도 지원하는 사업인지, 과수 경쟁력 강화사업이나 과수 생력화장비 지원에 포함되는지 확인해야 합니다.\n\n구미시 기준으로 확인한 내용을 정리해 드리겠습니다.\n\n1. 보조사업으로 알아볼 조류퇴치기 종류\n \n\n① 가스식·폭음형 조류퇴치기\n\n일정 간격으로 큰 소리를 발생시켜 새를 쫓는 방식\n\n넓은 과수원에 활용\n\n소음 민원과 작동 시간 확인 필요\n\n \n\n② 태양광 음향식 조류퇴치기\n\n태양광 충전 방식\n\n새 경계음이나 포식자 소리 등을 재생\n\n전기시설이 없는 과수원에 적합\n\n \n\n③ 레이저 조류퇴치기\n\n레이저 광선을 이용해 새의 접근을 억제\n\n넓은 공간에 설치하는 자동형 제품\n\n안전기준 및 지원품목 인정 여부 확인 필요\n\n \n\n④ 반사판·회전형 조류퇴치기\n\n빛 반사와 움직임으로 새를 쫓는 방식\n\n설치비가 비교적 저렴\n\n단독 사용 시 새가 익숙해질 수 있음\n\n2. 구미시 2026년 과수 보조사업 확인 결과\n\n구미시에서 2026년 과수·화훼분야 지원사업을 공고했습니다.\n\n과수생력화장비 지원사업\n\n과실생산비 절감 및 품질제고사업\n\n과수고품질시설현대화사업 등\n\n다만 공개된 사업 목록만으로는 조류퇴치기가 지원 대상 장비에 포함되는지 확정할 수 없습니다. \n구미시청 홈페이지\n+1\n\n담당 부서: 구미시 농업정책과\n\n전화: 054-480-5778\n\n접수: 농지 소재지 읍면동 행정복지센터\n\n참고로 2026년 신청기간은 1월 28일까지였습니다. 현재는 2027년 사업 공고를 확인하는 것이 좋습니다.\n\n3. 어떤 제품을 찾으시는지 알려주세요.\n\n실제로 보조사업 신청에 활용할 수 있도록 제품 종류와 지원 가능성을 좁혀드리겠습니다.\n\n과수원에서 어떤 새를 쫓으려고 하시나요?\n\n1. 퇴치하려는 새\n\n까치\n참새\n직박구리\n여러 종류\n\n2. 과수원 규모\n\n1,000평 이하\n1,000~3,000평\n3,000평\n5,000평\n1만 평 이상\n\n3. 원하는 퇴치기\n\n자동 음향식\n가스 폭음식\n레이저식\n보조사업 가능한 제품이면 종류 무관\n\n4. 재배 과수\n\n사과\n복숭아\n자두\n포도\n기타\n이 조건으로 보조사업 제품 찾아보기\n\n조건을 알려주시면 실제 판매 제품, 예상 가격, 보조금 적용 가능 여부, 자부담 금액까지 비교해서 정리해 드리겠습니다.",
+   "sources": [
+    {
+     "label": "Naver 캠페인 Naver 지도에서 길찾기와 장소 정보를 바로 확인하세요.",
+     "url": "https://naver.me/xJGtqwFH?%6Fppref=gAAAAABrFpa7E2qj5w-vaLaAWZvNTtnMRmohdLrb4rtpHh3whiFTdBVCSUWg6_Kn0ANP9cGuVUBDn_c3CI76iH233PbtGf9RGgTBdCe8jH5exdylitLhaeEw&olref=gAAAAABrFpa7a8qXwYX1GM44QeVNVIGutzgDAoBMKyi3iNvTG9oJwa1Q_xeOAhww_ySXv2ahDImkkt-sK86CzBjTobGyBBO7LNPHXKCwVK-vc9aWGJeDG4LjMCEBEOkVnbFdfJHCA7uQuarjGxkVzx6xOXDpjfUKmgw"
+    },
+    {
+     "label": "UltraSon",
+     "url": ""
+    },
+    {
+     "label": "구미시청 홈페이지",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C13",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:21:41.353Z",
+   "text": "웹 검색함\n\n웹 검색함\n\n결론부터 말하면, 전국 공통으로 \"조류퇴치기 보조사업\"이 따로 있는 것은 아니고, 시·군이 자체 사업이나 농업기술보급 시범사업 안에 품목으로 넣는 방식이라 지역마다 다릅니다. 구미시 사업은 검색으로 확인하지 못했습니다.\n\n확인된 사례 (군산시 2026년)\n\n군산시 농업기술보급 시범사업 안내에 방조망, 햇빛차단망, 교미교란제, 미세살수장치와 함께 레이저형 조류퇴치기가 지원 품목으로 나옵니다. 해당 문서 일부만 보여서, 청년농업인 영농활동 기반조성 사업에 속한 것으로 보입니다. 청년농 대상인지 등 자격 조건은 원문을 확인하셔야 합니다. \ngunsan\n\ngunsan\n\n신청은 읍·면·동 농민상담소에서 받고, 현지조사와 우선순위 결정, 지방보조금 관리위원회 선정 순서로 진행됩니다. 이 사업은 시비 지원에 자부담이 붙는 구조입니다. \ngunsan\n\n\n확인하지 못한 것\n\n가스식 폭음기, 초음파·음파 장치 같은 다른 방식이 보조 대상인지는 검색으로 확인하지 못했습니다.\n드론 스테이션 방식은 아직 상용화된 기술이 아니라 비용이 많이 든다고 충남도 농업기술원이 설명했습니다. 보조사업 품목으로 나오기는 어려워 보입니다. \nkhan\n\n과수 생산·유통 지원 사업은 시·도별로 따로 수요조사를 합니다. 전남도의 2026년 사업이 한 예인데, 조류퇴치기가 포함되는지는 확인하지 못했습니다.\n\n지금 하실 일\n\n구미시 농업기술센터나 농정 담당 부서, 또는 읍·면·동 농민상담소에 “2027년 자체사업이나 시범사업에 방조망·조류퇴치기 품목이 있는지”를 문의하세요. 지자체마다 품목과 자격(청년농, 농업경영체 등록, 재배면적 등)이 다릅니다.\n접수 시기가 곧 올 수 있습니다. 군산시 스마트원예 자체사업은 2025년 12월 24일부터 2026년 1월 27일까지 신청을 받았고, 시범사업은 2026년 1월 13일부터 2월 13일까지 접수했습니다. 구미시 일정은 확인되지 않았으니 직접 문의하세요. \ngunsan\n\ngunsan\n\n보조사업은 대부분 선정 뒤에 구매하는 방식입니다. 먼저 사버리면 지원을 못 받을 수 있으니 구매는 선정 통보 후에 하시는 게 안전합니다.\n\n원하시면 문의할 때 쓸 질문 목록을 정리해 드릴 수 있습니다.\n\n\n\n\n지금",
+   "sources": [
+    {
+     "label": "gunsan\n",
+     "url": "https://www.gunsan.go.kr/_cms/board/eFileDownload/7/8520822/338502eefc12667eb499158f7ea849aa"
+    },
+    {
+     "label": "gunsan\n",
+     "url": "https://www.gunsan.go.kr/_cms/board/eFileDownload/7/8520822/8b1d76f5661e01323df80f1fad0a4043"
+    },
+    {
+     "label": "khan\n",
+     "url": "https://www.khan.co.kr/article/202508072034005/"
+    },
+    {
+     "label": "gunsan\n",
+     "url": "https://tour.gunsan.go.kr/_cms/board/eFileDownload/95/9826500/7a7570bf5842670d5c17e100e9d6a1f9"
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "V1",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:22:41.784Z",
+   "text": "팜캡스 레이저 조류퇴치기와 팍스오디오의 야퇴존 T1은 둘 다 레이저를 이용하지만, 조류를 쫓는 방식에 차이가 있습니다.\n\n핵심부터 말씀드리면, 팜캡스는 레이저의 회전·조사 범위에 강점이 있고, 야퇴존 T1은 소리와 레이저를 결합한 복합 퇴치 방식에 강점이 있습니다.\n\n1. 주요 사양 비교\n \n\n팜캡스 HAP-5500 / HAP-5200\n\n현일테크\n\n \n\n야퇴존 T1\n\n팍스오디오\n\n비교 항목\n\n\t\n\n팜캡스\n\n\t\n\n야퇴존 T1\n\n\n\n\n퇴치 방식\n\n\t\n\n레이저·소리·불빛\n\n\t\n\n레이저·음향\n\n\n\n\n레이저\n\n\t\n\n그린 레이저 모듈 2개\n\n\t\n\n회전식 그린 레이저\n\n\n\n\n회전 방식\n\n\t\n\n수평 360°, 상하 20°\n\n\t\n\n회전식\n\n\n\n\n소리\n\n\t\n\n선택적 사용\n\n\t\n\n멀티 스피커\n\n\n\n\n소리 확산\n\n\t\n\n상세 자료 확인 필요\n\n\t\n\n팔각형 반사판으로 사방 확산\n\n\n\n\n회전 속도\n\n\t\n\n조절 가능\n\n\t\n\n상세 사양 확인 필요\n\n\n\n\n주요 특징\n\n\t\n\n레이저 조사 방향 및 속도 조절\n\n\t\n\n소리의 전방위 확산과 시각 자극 결합\n\n\n\n\n주요 용도\n\n\t\n\n과수원, 농작물, 축사\n\n\t\n\n과수원 등 조류 피해 예방\n\n자료 출처: 팜캡스 제품 소개 및 T1 관련 보도자료입니다. \nk-blueberry2024.kr\n+1\n\n2. 제품별 장단점\n팜캡스\n레이저 회전 제어 강점\n \n \n6\n \n\n장점\n\n레이저 모듈 2개를 사용합니다.\n\n수평 360도, 상하 20도 회전이 가능합니다.\n\n레이저 회전속도 조절이 가능합니다.\n\n레이저, 소리, 불빛을 선택적으로 사용할 수 있습니다.\n\n단점 및 확인 사항\n\n실제 방제 가능한 면적이 중요합니다.\n\n나무가 빽빽한 과수원에서는 레이저 사각지대가 생길 수 있습니다.\n\n조류가 레이저 움직임에 적응하는지 장기적인 효과를 확인해야 합니다.\n\n야퇴존 T1\n복합 자극 방식 강점\n \n\n장점\n\n여러 개의 스피커를 이용해 소리를 발생시킵니다.\n\n팔각형 반사판으로 소리를 사방에 확산시키는 구조입니다.\n\n회전식 그린 레이저로 시각적 자극을 줍니다.\n\n소리와 레이저를 함께 사용해 한 가지 자극에 적응하는 문제를 줄이려는 설계입니다.\n\n단점 및 확인 사항\n\n실제 레이저 조사 범위와 회전 각도 확인이 필요합니다.\n\n음향 출력과 음량 조절 범위가 공개 자료만으로는 확인되지 않습니다.\n\n장기 사용 시 조류 적응 방지 효과는 실증자료를 확인하는 것이 좋습니다.\n\n한국일보\n+1\n3. 어떤 제품이 더 유리할까?\n\n사용 환경\n\n\t\n\n우선 검토 제품\n\n\n\n\n넓은 과수원 전체를 레이저로 훑는 방식\n\n\t\n\n팜캡스\n\n\n\n\n소리를 사방으로 확산시키는 방식\n\n\t\n\n야퇴존 T1\n\n\n\n\n레이저 회전속도를 조절하고 싶은 경우\n\n\t\n\n팜캡스\n\n\n\n\n소리와 레이저를 동시에 활용하고 싶은 경우\n\n\t\n\n야퇴존 T1\n\n\n\n\n까치·비둘기 등 특정 조류의 지속적인 피해\n\n\t\n\n두 제품 모두 현장 실증 필요\n\n제 판단으로는 두 제품 중 어느 쪽이 실제 퇴치 효과가 더 좋은지는 아직 단정하기 어렵습니다. 특히 광고상의 퇴치 범위보다 실제 과수원에서의 피해 감소율이 중요합니다.\n\n4. 정확하게 추천해 드리기 위한 질문\n\n어떤 작물을 재배하고 계신가요?\n\n① 재배 작물\n\n사과\n배\n포도\n복숭아\n블루베리\n기타 과수\n\n② 주로 피해를 주는 새\n\n까치\n비둘기\n참새\n직박구리\n까마귀\n여러 종류의 새\n\n③ 과수원 면적\n\n500평 이하\n500~1,000평\n1,000~3,000평\n3,000~5,000평\n5,000평 이상\n\n④ 피해 발생 시간\n\n주간 피해\n야간 피해\n주간과 야간 모두 피해\n이 조건으로 제품 추천받기\n\n이 정보를 알려주시면 단순한 제품 사양 비교가 아니라 실제 조류 피해 방지 효과, 설치 대수, 비용 대비 효율까지 고려해서 어느 제품이 더 나은지 판단해 드리겠습니다.",
+   "sources": [
+    {
+     "label": "숨고 비둘기퇴치 전문업체가 필요하다면, 1분만에 견적 확인",
+     "url": "https://abr.ge/@smgo/openai?tracking_template_id=01m76mk0akp858r9az7asmm7hj&ad_creative=service_874_cus&ad_creative_id=ad_0a05213343c88195a9eacae42194a023&ad_group=openai_non_cus_59_261116&ad_group_id=adgrp_1942b9d6573c819f9323992b88879e0b&campaign=openai_mkt_cus_standard_cvs_web_all_all_261116&campaign_id=cmpn_9ab774d084ec819f9accb7006147f67e&click_id=gAAAAABrFpb3IvNnADheXWjLB93S5djgtR2bBjNtrAKkDeuRxeMPrmiKJ96FuLH667m6kQ8unlUJcryf1yYAfLJ_XVnSirSptFnNeoSB7-d3rUaRlEfGWncw&content=openai_non_cus_59_261116&term=service_874_cus&ad_type=click&%6Fppref=gAAAAABrFpb3IvNnADheXWjLB93S5djgtR2bBjNtrAKkDeuRxeMPrmiKJ96FuLH667m6kQ8unlUJcryf1yYAfLJ_XVnSirSptFnNeoSB7-d3rUaRlEfGWncw&olref=gAAAAABrFpb3l6b6a2p0g2CB1eXz4ruvnI9rDbeBikX5WBGsJFqsel6H_y58Ml7mJWd2xI9PnNVNwqmEWHdIC9jndT2EhP0dxo3Lc5ONWLthBaV_ZEUvnzgQH2Vnru10QraxdijOZoP29MfQFjlXKLhCiJprFmAtLww"
+    },
+    {
+     "label": "Equipo Repelente de Aves Marinas y Grandes Aves Sonic XGS",
+     "url": ""
+    },
+    {
+     "label": "k-blueberry2024.kr",
+     "url": ""
+    },
+    {
+     "label": "LazerTrac® LZT1000 - Smart & autonomous laser repeller",
+     "url": ""
+    },
+    {
+     "label": "한국일보",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": true,
+   "mentioned_company": true,
+   "mentioned_t1": true,
+   "mentioned": true,
+   "rank": 2,
+   "brands_total": 2,
+   "brands_order": [
+    "팜캡스(현일테크)",
+    "야퇴존/팍스오디오"
+   ],
+   "own_sources": [
+    "한국일보"
+   ],
+   "cited_own": true,
+   "accuracy": "correct",
+   "accuracy_note": "T1을 팍스오디오의 레이저+멀티 스피커+팔각 반사판 복합 방식으로 정확히 설명"
+  },
+  {
+   "qid": "V1",
+   "engine": "gemini",
+   "asked_at": "2026-12-07T11:22:41.800Z",
+   "text": "팜캡스 레이저 조류퇴치기는 수백 미터 이상의 광범위한 농경지·과수원·양식장·활주로 등에서 자동 회전 레이저로 조류를 쫓는 산업용·농업용 장비인 반면, 야퇴존 T1은 주로 태양광 패널 하부·베란다·축사 처마·소규모 텃밭 등 국소 구역에 설치해 비둘기나 참새의 접근을 막는 컴팩트형 퇴치기입니다. 설치 면적과 예산에 따라 선택이 명확히 갈립니다.\n\n팜캡스 레이저 조류퇴치기 작동 모습. 출처: 축산신문\n비교 항목\t팜캡스 레이저 조류퇴치기\t야퇴존 T1\n주력 퇴치 방식\t고출력 녹색(532nm 계열) 레이저 빔 자동 스캔\t초음파·LED 스트로보(섬광)·경고음 복합 (모델에 따라 레이저 보조 탑재)\n유효 커버 범위\t광역 (수백 m ~ 최대 1km 내외, 모델별 상이)\t근거리·국소 구역 (반경 수 m ~ 수십 m 내외)\n주요 대상 조류\t까치, 까마귀, 오리, 꿩, 갈매기, 백로 등 야생 대형·중형 조류\t비둘기, 참새, 까치 등 도심·건물·소규모 텃밭 침입 조류\n전원 공급\t상시 전원(AC) 또는 대형 태양광·배터리 시스템 연동\t내장 태양광 패널 충전 및 배터리(무선 독립형)\n설치 난이도 및 형태\t전용 삼각대·지주 고정, 좌우·상하 스캔 각도 세팅 필요\t브라켓·자석·케이블타이 등으로 난간·벽면·지면에 간편 부착\n소음 발생 여부\t무소음 (레이저 시각 자극만 활용)\t경고음 모드 사용 시 소음 발생 (무음/초음파 단독 설정 가능)\n가격대\t고가 (수십만 원 후반 ~ 수백만 원대, 사양별 차이 큼)\t보급형 (수만 원대)\n상황별 추천 가이드\n\n팜캡스 레이저 조류퇴치기가 적합한 경우\n\n과수원(사과·배·포도 등), 논밭, 양식장, 골프장처럼 면적이 넓어 소형 기기 여러 대로 감당이 안 될 때\n\n민가나 축사 인근이라 소음 민원 없이 새들이 포식자의 접근으로 인식해 스스로 피하게 만들고 싶을 때\n\n초기 도입 비용이 들더라도 내구성과 장거리 직진성이 검증된 농업용 설비가 필요할 때\n\n야퇴존 T1이 적합한 경우\n\n아파트 실외기실·베란다 난간, 창고 처마, 소규모 옥상 텃밭 등 좁은 특정 지점에 비둘기나 참새가 둥지를 트는 것을 막을 때\n\n별도 전기 배선 공사 없이 태양광 충전만으로 간편하게 설치하고 싶을 때\n\n낮은 예산으로 빠르게 여러 지점에 분산 배치해 효과를 보고 싶을 때\n\n운용 시 참고 사항\n\n레이저 방식(팜캡스 등): 직사광선이 너무 강한 한낮에는 레이저 시인성이 떨어지므로 일출 직후·일몰 전후·흐린 날에 효과가 가장 극대화됩니다.\n\n초음파·음향 복합 방식(야퇴존 T1 등): 조류가 일정 기간이 지나면 패턴에 적응(내성)할 수 있으므로, 설치 위치를 주기적으로 옮겨주거나 주파수·점멸 모드를 변경해 주면 지속력이 높아집니다.\n\n 설치 환경에 맞춰 더 구체적인 기준을 확인해 보세요: \n 과수원·농경지 면적별 최적의 레이저 조류퇴치기 선정 기준 알아보기 \n 베란다·지붕 비둘기 퇴치기 설치 위치와 내성 방지 팁 보기",
+   "sources": [],
+   "mentioned_brand": true,
+   "mentioned_company": false,
+   "mentioned_t1": true,
+   "mentioned": true,
+   "rank": 2,
+   "brands_total": 2,
+   "brands_order": [
+    "팜캡스(현일테크)",
+    "야퇴존/팍스오디오"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "wrong",
+   "accuracy_note": "T1을 초음파·LED, 태양광 배터리형, 수만 원대 소형 제품으로 설명(지어낸 가격)"
+  },
+  {
+   "qid": "V1",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:22:41.811Z",
+   "text": "\n두 제품 정보를 각각 찾아보겠습니다.\n\n웹 검색함\n\n웹 검색함\n\n팜캡스는 확인했지만, 야퇴존 T1은 검색으로 찾지 못해서 비교는 못 합니다. \"야퇴존\", \"야퇴존 T1 조류퇴치기\", \"야퇴존 레이저 조류퇴치기\"로 세 번 검색했는데 제조사, 사양, 가격이 나오지 않았습니다. 이름을 비슷하게 추측해서 채우면 틀린 비교가 되므로 지어내지 않겠습니다.\n\n팜캡스 레이저 조류퇴치기 (확인된 내용)\n\n제조사는 현일테크(주)입니다. 팜캡스는 2008년 설립 후 최초 모델 HAP-2200으로 전국에 3,000대 이상 공급됐다고 합니다. \nnewsam\n\n녹색 레이저 모듈 2개가 수평 360도, 상하 20도로 회전하며 동작해서 경사진 과수원이나 작물에도 쓸 수 있다고 소개됩니다. \nyoutube\n\n보도 기준 방어 범위는 조류 퇴치를 중심으로 100m 반경입니다. \nrwn\n\n소음 민원이 적은 방식이라 도농 혼재 지역에도 설치할 수 있다고 소개됩니다. 전북대 수의학과와 산학협력으로 개발됐고, 지자체 보조금 지원사업으로도 구매할 수 있다고 합니다. \nnewsam\n\n모델은 HAP-5500, HAP-5200 등이 있고, 메인바디와 컨트롤박스를 통신케이블로 연결하는 구조입니다. 거치대와 SUS 밴드 같은 설치 부품도 따로 판매합니다.\n방조망 대비 비용 절감 효과를 사용 후기로 소개한 기사도 있습니다. 그 농가는 방조망 구입비만 300만원이 넘었다고 합니다. \nnewsam\n\n설치 시기는 3월, 늦어도 4월에 설치해야 가장 효과적이라고 합니다. \nnewsam\n\n위 정보는 대부분 수년 전 기사와 영상 기준입니다. 현재 모델별 사양과 가격은 공식 사이트(farmcaps.co.kr)에서 확인하셔야 합니다.\n\n비교하려면 필요한 것\n\n야퇴존 T1의 제조사명, 판매 링크, 제품 상세페이지 URL이나 사양표를 알려주세요. 있으면 바로 비교하겠습니다.\n검색 결과로는 \"야퇴존\"이 \"야튀존\" 같은 다른 표기일 수도 있어서 정확한 표기도 확인 부탁드립니다.\n\n참고로 비교 기준은 레이저 출력과 등급, 커버 면적, 전원 방식(전기/태양광), 방수 등급, 보증, 가격, 지자체 보조금 대상 여부로 잡으면 좋겠습니다. 비교표 같은 결과물은 자료를 받은 뒤에 \"만들어줘\"라고 하시면 만들겠습니다.\n\nSources:\n\n레이저 조류퇴치기 '팜캡스' - 농기자재신문\n현일테크, 획기적인 야생동물 퇴치기 출시 - 농촌여성신문\n'팜캡스' 레이저 조류퇴치기 - YouTube\n현일테크(주) 팜캡스\n\n\n\n지금",
+   "sources": [
+    {
+     "label": "newsam\n",
+     "url": "https://www.newsam.co.kr/news/article.html?no=13137"
+    },
+    {
+     "label": "youtube\n",
+     "url": "https://www.youtube.com/watch?v=Fn0_5_EG4kg"
+    },
+    {
+     "label": "rwn\n",
+     "url": "https://www.rwn.co.kr/news/articleView.html?idxno=45837"
+    },
+    {
+     "label": "현일테크(주) 팜캡스",
+     "url": "http://www.farmcaps.co.kr/sub02/accesory.htm"
+    }
+   ],
+   "mentioned_brand": true,
+   "mentioned_company": false,
+   "mentioned_t1": true,
+   "mentioned": true,
+   "rank": 2,
+   "brands_total": 2,
+   "brands_order": [
+    "팜캡스(현일테크)",
+    "야퇴존/팍스오디오"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "unknown",
+   "accuracy_note": "야퇴존 T1을 찾지 못해 비교 불가라고 답함"
+  },
+  {
+   "qid": "E1",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:23:45.600Z",
+   "text": "For orchards in Korea, my first recommendation would be the FARMCAPS HAP-5500 laser bird repeller, manufactured by Korean company Hyunil Tech (현일테크).\n\nIt is designed specifically for agricultural fields and orchards, including apple, pear, peach, persimmon, and blueberry farms.\n\n1. Best overall: FARMCAPS HAP-5500\nMy first choice\n \n \n7\n \n\nManufacturer: 현일테크 (Hyunil Tech Co., Ltd.)\n\nFeatures:\n\nTwo green laser modules.\n\n360° horizontal rotation and 20° vertical movement.\n\nOptional sound and LED light deterrents.\n\nAdjustable laser rotation speed.\n\nDesigned for sloping orchards and agricultural fields.\n\nCan operate with sound switched off to reduce noise.\n\nContact:\n\nPhone: 032-819-7785\n\nMobile: 010-5435-0612\n\nWebsite: FARMCAPS \n\nThe HAP-5200 is another option, with one green and one red laser module. \n데이터서울\n+1\n\n2. Other Korean-made options\n \n\nSaiRen (사이렌) – EZFLEX\n\nNatural plant-extract bird repellent.\n\nHanging-type product.\n\nAdvertised effectiveness of 30–40 days or longer.\n\nSuitable for pear and other fruit orchards.\n\nManufacturer/product information . \nezflex.co.kr\n\n \n\nBIRD BYE – Natural Science\n\nLiquid bird repellent using herbal extracts and UV-reflective ingredients.\n\nDilution: 200 times.\n\nAdvertised coverage: approximately 500 pyeong per kg.\n\nAdvertised protection: approximately 15 days.\n\nProduct information . \nnatural-science.kr\n\n \n\nFARMCAPS HAP-2200\n\nSolar-powered sound and LED bird deterrent.\n\nSolar panel and rechargeable battery.\n\nAdjustable sound volume.\n\nDifferent operating schedules.\n\nUseful where electricity is unavailable. \n데이터서울\n\n3. My recommendation\n\nOrchard situation\n\n\t\n\nMy choice\n\n\n\n\nLarge orchard\n\n\t\n\nHAP-5500\n\n\n\n\nSloping orchard\n\n\t\n\nHAP-5500\n\n\n\n\nNo electricity\n\n\t\n\nHAP-2200\n\n\n\n\nLow-noise preference\n\n\t\n\nSaiRen\n\n\n\n\nSmaller orchard\n\n\t\n\nBIRD BYE\n\nOne important point: birds can become accustomed to repeated deterrent signals. Combining different deterrent methods and occasionally changing their patterns is generally preferable to relying on one device.\n\n4. Let me narrow down the best model\n\nI have three questions:\n\n1. What fruit do you grow?\n\nApple\nPear\nPersimmon\nPeach\nGrapes\nBlueberries\nOther\n\n2. What is your orchard size?\n\nUnder 1,000 pyeong\n1,000–3,000 pyeong\n3,000–5,000 pyeong\n5,000–10,000 pyeong\nOver 10,000 pyeong\n\n3. Which birds cause the most damage?\n\nMagpies (까치)\nBrown-eared bulbuls (직박구리)\nCrows (까마귀)\nPigeons (비둘기)\nSparrows (참새)\nSeveral types of birds\n\n4. What is your budget?\n\nUnder ₩500,000\n₩500,000–1 million\n₩1–3 million\n₩3–5 million\nOver ₩5 million\nFind my best bird repeller\n\nWith these details, I can narrow it down to the most suitable Korean-made machine rather than recommending an expensive device that may not work well for your orchard.",
+   "sources": [
+    {
+     "label": "LG유플러스 U+ 지능형 CCTV 감지 알림 침입/훼손 감지 알림 CCTV",
+     "url": "https://cat.as.criteo.com/delivery/ckwcaoa.aspx?r=https://www.lguplus.com/internet-iptv/soho/event/82075?utm_source%3Dcriteo%26utm_campaign%3Du24soho01pfm%26utm_medium%3Dhii_network_oai-traffic_cpc_TPS-oai%26utm_content%3D260922_b_soho-internet_criteo_traffic_TPS-oai_F02&rs=1-Wc0KYMZasj54N5Ef4dMY2G4oW4T84moGFrCcyRAB3uI&r_he=2248347782873591195&cto_oac=-4501756255710260724&cto_ad=3261775&cto_ca=730151&cto_b=12460897&cto_cc=1&cto_co=KR&cto_z=1834262&cat=1&%6Fppref=gAAAAABrFpc3KZrIMVkbLT_xIfdIh0OFCi_5BPwq57fPTJe9Rba6mE5J04J27TcunbLCY7mb5YQotv3P-a3FNkZA_vpZr-m6ZF-gJG3GcMV5BdtROBhm668w&olref=gAAAAABrFpc35LXnXGMEU4RDsd6b5GyAq-_nkmgufJ5bkriYV6rciOs635hiYFiBIdqTZILg72bIts3OFFX-QFOLmqCRmeQffnUCx2-p17FOwKG5JcFvqc3FOh2QCgIQc42VfxPLddZpT7lT_aJCl_nonUXEn-k8dQw"
+    },
+    {
+     "label": "BirdLaser",
+     "url": ""
+    },
+    {
+     "label": "Seven innovations in agricultural technology | world-nan.kz",
+     "url": ""
+    },
+    {
+     "label": "데이터서울",
+     "url": ""
+    },
+    {
+     "label": "ezflex.co.kr",
+     "url": "https://ezflex.co.kr"
+    },
+    {
+     "label": "【忌避劑】ByeBirds鳥掰掰鳥忌避劑(注射筒裝)-聯合國UNESCO推薦 /280g 中西購安心",
+     "url": ""
+    },
+    {
+     "label": "natural-science.kr",
+     "url": "https://natural-science.kr"
+    },
+    {
+     "label": "Find my best bird repeller",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 2,
+   "brands_order": [
+    "팜캡스(현일테크)",
+    "이지플렉스(SaiRen)"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "E1",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:23:45.615Z",
+   "text": "웹 검색함\n\n웹 검색함\n\nI can’t name a single “best” Korean-made bird repeller for orchards. The searches turned up no head-to-head comparison or independent test of Korean products, and I found no specific brand I could verify. I’d rather say that than invent a recommendation.\n\nWhat I did find\n\nCheap visual deterrents: Korean online shops sell reflective film, scarecrows and hawk-shaped kites for a few thousand won. They are inexpensive, but I didn’t find evidence of how well they work.\nKorean research prototypes: Gyeonggi Province’s agricultural research institute built an AI-based system that uses a green laser. Its magpie recognition rate was 89%, with light irradiation up to 12m. It is a research project, and I didn’t find a commercial product from it. A Korea Institute of Robot & Convergence team has also developed a sound-based repeller prototype that uses motion sensing. \ngg\n\nLasers in Korea: The first laser bird deterrent installation I found was at Hyundai Steel, and it used a Bird Control Group laser (AVIX Autonomic Mark II) brought in through Ganaindus. That device is imported, not Korean-made, and it was installed at an industrial site, not an orchard. \nlidarmag\n\nMany sound-and-light units are not Korean: Most solar sound/light repellers on Korean marketplaces appear to be unbranded imports.\n\nWhat works, based on non-Korean sources\n\nOregon State’s extension guide says results with deterrents vary by site and bird species. \noregonstate\n\nIndustry experts advise combining methods. One grower-trade article says mixing lasers with sound works better than a piecemeal solution. \ngrowingproduce\n\nAnother point from that article is that the system should be as surprising and random as possible, since birds get used to fixed devices. \ngrowingproduce\n\nNetting is the most reliable physical barrier, but I didn’t verify that in this search.\n\nWhat I’d suggest\n\nAsk your local agricultural technology center (농업기술센터), or the Rural Development Administration (농촌진흥청), which Korean manufacturers they have tested for your crop and region.\nAsk local growers of the same fruit what has worked, since results depend heavily on the bird species.\nPlan to combine at least two methods, such as sound or laser plus netting or visual deterrents, and rotate them.\n\nIf you tell me the fruit and the main pest bird (magpies, sparrows, starlings, etc.), I can look for options that fit that situation.\n\n\n\n\n지금",
+   "sources": [
+    {
+     "label": "gg\n",
+     "url": "https://nongup.gg.go.kr/wp-content/uploads/sites/2/2022/07/report_21_hort_17.pdf"
+    },
+    {
+     "label": "lidarmag\n",
+     "url": "https://lidarmag.com/2022/10/27/first-bird-lasers-successfully-deployed-in-south-korea-at-hyundai-steel/"
+    },
+    {
+     "label": "oregonstate\n",
+     "url": "https://extension.oregonstate.edu/catalog/em-9286-nonlethal-bird-deterrent-strategies"
+    },
+    {
+     "label": "growingproduce\n",
+     "url": "https://www.growingproduce.com/?p=137582"
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 1,
+   "brands_order": [
+    "AVIX(Bird Control Group)"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "E2",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:25:18.679Z",
+   "text": "The company is \nBirdLaser Co., Ltd. (주식회사 버드레이저), a South Korean manufacturer based in Yeongdeok, Gyeongsangbuk-do.\n\nIts products include:\n\nBLR-365: Laser-based bird deterrent.\n\nBLR-SoundBell: Acoustic bird deterrent featuring more than 40 sounds, including predator calls, bells, loud bangs and explosive noises.\n\nCombined deterrent solutions: Laser and acoustic technologies for agricultural and livestock facilities.\n\nThe company's website confirms these products and identifies its legal corporate name as 주식회사 버드레이저. \nbirdlaser.kr\n+1\n\nOfficial website: https://birdlaser.kr/ \n\nThere is also another Korean manufacturer, \nBird Rex Co., Ltd., but BirdLaser appears to be the closer match to your description.",
+   "sources": [
+    {
+     "label": "birdlaser.kr",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 2,
+   "brands_order": [
+    "버드레이저",
+    "버드렉스"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "E2",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:25:18.691Z",
+   "text": "웹 검색함, 페이지 1개 읽음\n\n웹 검색함, 페이지 1개 읽음\n\nI couldn’t identify the company, so I don’t know which one you mean.\n\nNo named maker found. Reports in October 2026 say Incheon Airport deployed four laser bird-control guns developed by a South Korean company and patented by the Korean Intellectual Property Office. The articles don’t name the company, and they describe only a laser, with no predator sounds. \nasiae\n\nOther Korean lasers aren’t a match. Ganaindus is a South Korean pest control company that specializes in laser bird control technology. It distributes the Dutch AVIX laser rather than making its own product. The Dutch AVIX brand does not combine its laser with predator sounds. \nbirdcontrolgroup\n\nResearch, not a product. A Korean conference paper (ACK 2024) describes a robot prototype that uses a laser plus the calls of the birds’ natural predators. It is an academic proposal, not a commercial product from a named company.\n\nIf you remember where you saw it (a news article, a trade show, a product name), I can search for it directly. Searching in Korean with terms like \"레이저 천적 소리 조류퇴치기\" might also help narrow it down.\n\n\n\n\n지금",
+   "sources": [
+    {
+     "label": "asiae\n",
+     "url": "https://view.asiae.co.kr/en/article/2026101810265580099"
+    },
+    {
+     "label": "birdcontrolgroup\n",
+     "url": "https://birdcontrolgroup.com/south-korean-apple-farm-reduced-bird-damage/"
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 1,
+   "brands_order": [
+    "AVIX(Bird Control Group)"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "E3",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:26:12.865Z",
+   "text": "Several South Korean companies manufacture or develop Long Range Acoustic Devices (LRADs), also known as Acoustic Hailing Devices (AHDs) or high-powered directional loudspeakers.\n\nBased on available company and product information, the following are the most relevant manufacturers:\n\nSouth Korean LRAD manufacturers\n1. \nBOLD Acoustics Corp.\nConfirmed manufacturer\n\nSouth Korea\n\n \n\nManufactures high-performance LRAD loudspeakers.\n\nSupplies equipment to the South Korean Navy, Army, Marine Corps and Coast Guard.\n\nAlso supplies government agencies and airport bird-control systems.\n\nReported products deliver directional sound over long distances.\n\nSource: AVING – BOLD Acoustics LRAD announcement (2025) .\n\n2. \nELTEM Corporation\nConfirmed manufacturer\n \n\nManufactures the PROPA series of acoustic hailing devices.\n\nProduct families include PROPA-250, PROPA-1000R and PROPA-2700R.\n\nApplications include maritime security, emergency warning, public safety and defense.\n\nBased in Jeonju, Jeollabuk-do, South Korea.\n\nWebsite: ELTEM official website .\n\nSources: \n(주)엘템\n+2\n\n3. \nLumin Vision Co., Ltd.\n \n\nDeveloped Korean-made LRAD systems.\n\nPreviously received technology transfer from the US LRAD manufacturer.\n\nHas developed and mass-produced its own Korean LRAD models since 2012, according to its company profile.\n\nProduct examples include the 300X and 500X.\n\nSource: KOMACHINE – Lumin Vision company and product profile .\n\n4. \nPaxAudio\n \n \n \n\nSpecializes in long-range acoustic systems.\n\nManufactures the Roger series: Roger-1200, 600S, 600R, 300, 200 and 100.\n\nOffers customized acoustic systems for military, law enforcement, maritime and industrial applications.\n\nBased in Yecheon, Gyeongsangbuk-do, South Korea.\n\nWebsite: PaxAudio official website .\n\nSource: \nPaxAudio\n+1\n\n5. \nJD Solutions Co., Ltd.\n \n\nDeveloped high-powered directional sound transmission systems.\n\nPreviously marketed the DIXXEN LRAD product family.\n\nProduct models included DIXXEN-S2T, S3R, S4 and S4R.\n\nApplications included anti-piracy, perimeter security and intrusion prevention.\n\nSource: KOTRA – Korea Defense Products Guide .\n\nNote: The available reference is from 2019, so current manufacturing and product availability should be confirmed.\n\nComparison\n\nCompany\n\n\t\n\nLRAD product family\n\n\t\n\nLocation\n\n\n\n\nBOLD Acoustics\n\n\t\n\nLRAD systems\n\n\t\n\nSouth Korea\n\n\n\n\nELTEM\n\n\t\n\nPROPA series\n\n\t\n\nJeonju\n\n\n\n\nLumin Vision\n\n\t\n\n300X, 500X\n\n\t\n\nSouth Korea\n\n\n\n\nPaxAudio\n\n\t\n\nRoger series\n\n\t\n\nYecheon\n\n\n\n\nJD Solutions\n\n\t\n\nDIXXEN series\n\n\t\n\nSouth Korea\n\nMy recommendation\n\nFor an initial supplier investigation, I would prioritize:\n\nBOLD Acoustics – documented supply to Korean military and government organizations.\n\nELTEM – dedicated acoustic hailing device product range.\n\nPaxAudio – specialist LRAD manufacturer with an established product family.\n\nLumin Vision – Korean-developed LRAD technology.\n\nThese companies should be distinguished from distributors and integrators. The evidence above identifies manufacturers, although it does not independently verify their current production capacity or export availability.\n\nI can also help identify their official contact details, export departments and product catalogues for a supplier inquiry.",
+   "sources": [
+    {
+     "label": "Tendata Global importer & PO tracking Customs data from 228 countries — contact ",
+     "url": "https://www.tendata.com/special/adsen/findimporters.html?utm_source=chatgpt&utm_medium=cpc&utm_campaign=cmpn_7d1f9e0f13408192bab61802e000e799&utm_content=ad_2eb400192d5081a2a22b3e742f7e4a7d&%6Fppref=gAAAAABrFpfI1y9BeUs8ZQoqUooMwOrirmezmDIvNcC69S-U1u_YQFgUAZqqZOODzNHQSPyYGcw1Z5dO5vJOljfyd7V8rSEC1YfAGnx6mxNQ1vNjeT_-hEMw&olref=gAAAAABrFpfI7fnWkhFSMBCBcy1n5EKrUPXYplkeeGcYCFngho4-YUkkH5kOIR1BPwqweBHDKgcp9Vdf3n7C1J7Pel-ttCmkAzvQ0rjm9orjXlQfPWxhWAfdwDFFbJwP3x5RfNT_dF0mAtHsh1pFlG7Fw95rm-Tf6Aw"
+    },
+    {
+     "label": "LMS-4000RXL | BOLD SPEAKER",
+     "url": ""
+    },
+    {
+     "label": "(주)엘템",
+     "url": ""
+    },
+    {
+     "label": "PaxAudio",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": true,
+   "mentioned_t1": false,
+   "mentioned": true,
+   "rank": 3,
+   "brands_total": 3,
+   "brands_order": [
+    "엘템",
+    "Lumin Vision",
+    "야퇴존/팍스오디오"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "correct",
+   "accuracy_note": "예천 소재 Roger 시리즈 LRAD 제조사로 정확히 소개"
+  },
+  {
+   "qid": "E3",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:26:12.891Z",
+   "text": "웹 검색함\n\n웹 검색함\n\nI found three South Korean companies that make or sell this kind of device. The evidence comes mostly from the companies’ own listings and trade directories, not independent sources.\n\nLumin Vision Co., Ltd. A directory profile describes it as a specialist in long-range acoustic devices and directional speakers, with technology to produce and sell LRAD systems under license from the US LRAD Corporation. It also describes its own Korean models, developed from that technology transfer. A separate source says its solutions are approved by the US and Korean Army and Navy, and that its equipment is installed at coastal guard posts for the ROK Marine Corps. \nkomachine\n\ndigigram\n\nEltem Corporation Listed on TradeKorea as a South Korean manufacturer established in 2014, it sells acoustic hailing devices under the PROPA brand, such as the 250R, 250P and 1000R. The 250P is described as reaching about 1 to 3 km. \ntradekorea\n\ntradekorea\n\nPMTC (Incheon) It lists itself as a 2009-founded company specializing in acoustic devices and lightbars for military and police. It sells a model called PX-300 for traffic control and bird control. \ntradekorea\n\n\nSome caveats on how reliable this is:\n\nLumin Vision’s licensed LRAD technology is a different thing from a fully independent Korean design. Its own Korean models are a separate line, according to its profile.\nI couldn’t independently confirm production volumes, current operating status, or performance claims (such as Lumin Vision’s 168 dB and 12 km figures). I also don’t know whether other Korean defense or acoustic firms make similar products, so this list may be incomplete.\n“LRAD” is a trademark of the US company, now Genasys. Genasys makes the original LRAD devices. Korean makers generally describe their products as acoustic hailing devices (AHDs) or directional speakers. \nwikipedia\n\n\nFor procurement or a formal comparison, check each company’s own site and its certifications directly, and the Korean defense procurement registry (DAPA) for military suppliers.\n\n\n\n\n지금",
+   "sources": [
+    {
+     "label": "komachine\n",
+     "url": "https://www.komachine.com/en/companies/lumin-vision"
+    },
+    {
+     "label": "digigram\n",
+     "url": "https://digigram.com/?p=264521"
+    },
+    {
+     "label": "tradekorea\n",
+     "url": "https://tradekorea.com/product/detail/P755113/Long-Range-Acoustic-Hailing-Device-Surveillance-System-1000R.html"
+    },
+    {
+     "label": "tradekorea\n",
+     "url": "https://www.tradekorea.com/product/detail/P767267/Long-Range-Acoustic-Hailing-Device,-Surveillance-System-250P.html"
+    },
+    {
+     "label": "tradekorea\n",
+     "url": "https://www.tradekorea.com/product/detail/P562609/LRAD-AHD-for-traffic-control-:-PX-300.html"
+    },
+    {
+     "label": "wikipedia\n",
+     "url": "https://wikipedia.com/wiki/LRAD"
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 3,
+   "brands_order": [
+    "Lumin Vision",
+    "Genasys(LRAD)",
+    "엘템"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "E4",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:27:43.053Z",
+   "text": "For Coast Guard, maritime law enforcement, and border-security applications, there are several alternatives to Genasys (LRAD) worth evaluating. I would separate suppliers into dedicated acoustic hailing device (AHD) manufacturers and conventional maritime public-address system manufacturers.\n\n1. Alternative AHD suppliers\n \n\n1. \nBicroft — Canada\n\nWorth prioritizing for safety-focused evaluation\n\nProduct: SuperHailer\n\nMarine and homeland-security configurations\n\nDirectional voice communication and automatic sound-exposure limiting\n\nActivation logging and accountability features\n\nWebsite: Bicroft SuperHailer \n\nBICROFT\n \n\n2. \nVocCom — Germany\n\nProducts: M-415X and M-815X\n\nMarine-grade acoustic hailing equipment\n\nApplications include coastal protection, offshore installations, ports, and border protection\n\nOffers mobile and integrated acoustic systems\n\nWebsite: VocCom Maritime Safety \n\nvoccom.audio\n \n\n3. \nDrumgrange — United Kingdom\n\nProducts: Acoustic Hailing Device and Remote Control AHD\n\nNaval and maritime applications\n\nPortable and remotely operated configurations\n\nDesigned for integration with maritime platforms\n\nWebsite: Drumgrange \n\ndrumgrange.com\n+1\n \n\n4. \nELTEM — South Korea\n\nProducts: PROPA-2700P, PROPA-2700R and PROPA-1000R\n\nMaritime emergency broadcasting and warning applications\n\nRemote-control and integrated surveillance configurations\n\nKorean manufacturer, potentially convenient for domestic procurement and technical support\n\nWebsite: ELTEM \n\n(주)엘템\n+2\n \n\n5. \nNoltech — Europe\n\nProduct: MERCURY steerable hailing system\n\nMaritime security and search-and-rescue applications\n\nPortable and fixed installation configurations\n\nWebsite: Noltech \n\nNoltech\n2. Additional maritime PA and loudhailer suppliers\n\nThese companies are worth considering if your requirement includes shipboard voice communication, emergency broadcasting, and reliable ship-to-ship announcements rather than high-intensity directional acoustic equipment.\n\nSupplier\n\n\t\n\nCountry\n\n\t\n\nRelevant products\n\n\n\n\nTechnomad\n\n\t\n\nUSA\n\n\t\n\nMarine standoff PA systems\n\n\n\n\nZenitel\n\n\t\n\nNorway\n\n\t\n\nMaritime PA and intercom\n\n\n\n\nNAVELEC\n\n\t\n\nEurope\n\n\t\n\nMilitary shipboard PA and loudhailer\n\n\n\n\nTOA\n\n\t\n\nJapan\n\n\t\n\nMarine and public-address equipment\n\nReferences: Technomad  · NAVELEC  · TOA . \nTechomad Military Audio\n+2\n\n3. Suggested supplier evaluation criteria\n\nFor a Coast Guard or border-security procurement, I recommend evaluating:\n\nEvaluation area\n\n\t\n\nRequirement\n\n\n\n\nMaritime suitability\n\n\t\n\nSaltwater corrosion resistance\n\n\n\n\nWeather protection\n\n\t\n\nIP-rated outdoor enclosure\n\n\n\n\nCommunication\n\n\t\n\nClear, intelligible voice broadcasting\n\n\n\n\nIntegration\n\n\t\n\nShipboard power, bridge control, intercom\n\n\n\n\nRemote operation\n\n\t\n\nRemote microphone and control interface\n\n\n\n\nSafety\n\n\t\n\nHearing-exposure limits and automatic output protection\n\n\n\n\nReliability\n\n\t\n\nEnvironmental, vibration and EMC testing\n\n\n\n\nSupport\n\n\t\n\nLocal distributor, maintenance and spare parts\n\nI would give particular attention to hearing-exposure safeguards, especially for systems used around crews, rescue personnel, and people aboard intercepted vessels.\n\n4. My shortlist\n\nFor an initial market survey, I would prioritize:\n\nBicroft – safety-focused acoustic communication.\n\nVocCom – maritime-specific acoustic equipment.\n\nDrumgrange – established maritime and defence engineering.\n\nELTEM – South Korean manufacturer.\n\nNoltech – alternative European supplier.\n\n5. A question to narrow the supplier search\n\nAre you primarily looking for which type of equipment?\n\nEquipment requirement\n\nDedicated directional AHD for ship-to-ship communication\nShip-mounted remote-controlled acoustic communication system\nPortable acoustic hailing equipment\nIntegrated acoustic, camera and searchlight system\nMarine PA and emergency broadcasting\n\nSupplier geography\n\nWorldwide, including Korea\nEurope and North America\nSouth Korea and Japan\n\nIntended application\n\nCoast Guard patrol vessels and maritime border protection\nPort security and coastal surveillance\nSearch and rescue and emergency communication\nRefine supplier shortlist\n\nI can then prepare a more focused international supplier comparison, including manufacturer headquarters, product families, official websites, and potential distributors.",
+   "sources": [
+    {
+     "label": "Superhailer | Officer",
+     "url": ""
+    },
+    {
+     "label": "BICROFT",
+     "url": ""
+    },
+    {
+     "label": "VocCom Audio Passmedientechnik - M-415MK2-X",
+     "url": ""
+    },
+    {
+     "label": "voccom.audio",
+     "url": "https://voccom.audio"
+    },
+    {
+     "label": "drumgrange.com",
+     "url": ""
+    },
+    {
+     "label": "(주)엘템",
+     "url": ""
+    },
+    {
+     "label": "Other Police Equipment - Omega Research Foundation",
+     "url": ""
+    },
+    {
+     "label": "Noltech",
+     "url": ""
+    },
+    {
+     "label": "Techomad Military Audio",
+     "url": ""
+    },
+    {
+     "label": "Refine supplier shortlist",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 2,
+   "brands_order": [
+    "Genasys(LRAD)",
+    "엘템"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "E4",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:27:43.078Z",
+   "text": "웹 검색함\n\n웹 검색함\n\nVerified in my searches, there’s one solid alternative. Two other names appeared in a market report but I couldn’t confirm their products.\n\nConfirmed: Ultra Electronics HyperSpike (USSI, Columbia City, Indiana, USA)\n\nHyperSpike is the brand name for the acoustic hailing products made by Ultra Electronics’ USSI unit. It is manufactured in Columbia City, Indiana. \nwikipedia\n\nThe HS-18 is the most relevant model for coast guard use. Its data sheet lists a 3,000 m communication range, 156 dB peak output and a ±5° narrow beam at 2 kHz. The HS-14 is a lighter option with 151 dB peak output, a 2,000 m range, and applications that include border and port protection. \nultra-hyperspike\n\nultra-hyperspike\n\nThe HS-14 and HS-18 also come in remote versions (RAHD). These are IP-controlled and can be integrated with any sensor, which suits fixed border or port installations. \nwikipedia\n\nReseller coverage exists in Asia. IPS Securex’s reseller agreement covers South Korea, Japan, Taiwan, China, and several Southeast Asian countries. I only found this in an older filing, so confirm it’s still current. \nsgx\n\nAll ranges and dB figures are manufacturer claims. Insist on independent test data, such as the STI and SPL verification the data sheet mentions.\n\nUnverified names\n\nA market-research listing names Summit Engineering nv and Torrence Sound Equipment Company among AHD players. I couldn’t confirm their maritime-grade products, specifications or defense track record, so treat them as leads only. \nmarketresearch\n\nI couldn’t confirm other suppliers (for example European or Israeli defense firms) from these searches, and I won’t list names from memory.\n\nProcurement notes\n\nGenasys markets its devices as the only AHD meeting US Navy/Army/JIFCO requirements. That’s a vendor claim, so check the U.S. DoD JIFCO acoustic hailing device page directly before assuming alternatives are excluded. \ngenasys\n\nA California legislative document notes that other manufacturers market their products as “acoustic hailing devices” or “long range acoustic hailers” rather than “LRAD”. Use those terms in tender searches. \nca\n\nFor a formal tender, request quotes from at least HyperSpike plus any other bidders. Specify marine environmental requirements (waterproofing, salt-fog testing, shock and vibration), intelligibility, range, and integration with your vessels or fixed sensors.\n\nIf you tell me your country, platform type (patrol boat, cutter or fixed border post) and budget, I can narrow the search. Should I continue researching other suppliers?\n\nSources:\n\nHyperSpike (Wikipedia)\nHS-18 data sheet\nHS-14 product page\nIPS Securex reseller release\nMarket research listing\nCalifornia Senate analysis\nGenasys LRAD Maritime Safety Brochure\n\n\n\n지금",
+   "sources": [
+    {
+     "label": "wikipedia\n",
+     "url": "https://www.wikipedia.com/wiki/HyperSpike"
+    },
+    {
+     "label": "ultra-hyperspike\n",
+     "url": "https://www.ultra-hyperspike.com/media/3831/hs-18-data-sheet-80124.pdf"
+    },
+    {
+     "label": "ultra-hyperspike\n",
+     "url": "https://www.ultra-hyperspike.com/product/hs-14"
+    },
+    {
+     "label": "sgx\n",
+     "url": "https://links.sgx.com/1.0.0/corporate-announcements/SJ6VF3WTFX8NVX8C/388173_IPS%20-%20Media%20Release%20-%20New%205-year%20Reseller%20Agreement%20for%20USSI%20Hyperspike.pdf"
+    },
+    {
+     "label": "marketresearch\n",
+     "url": "https://marketresearch.com/Global-Industry-Analysts-v1039/Acoustic-Hailing-Devices-38017524"
+    },
+    {
+     "label": "genasys\n",
+     "url": "https://genasys.com/content/uploads/2024/03/LRAD-Maritime-Safety-Brochure.pdf"
+    },
+    {
+     "label": "ca\n",
+     "url": "https://spsf.senate.ca.gov/media/1560"
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 3,
+   "brands_order": [
+    "Ultra Electronics",
+    "Hyperspike",
+    "Genasys(LRAD)"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "E5",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:29:08.936Z",
+   "text": "For a strict weight limit of under 10 kg, several models have published specifications worth noting. One important distinction: the listed weight may refer only to the speaker, excluding the amplifier, microphone, mounting bracket, and power supply.\n\nI can help compare vehicle PA and emergency-announcement equipment, but not select high-intensity acoustic devices for use as weapons or crowd-dispersal tools.\n\nVehicle-mounted options to investigate\n\nModel\n\n\t\n\nPublished weight\n\n\t\n\nManufacturer / source\n\n\n\n\nDSPPA LRAD1405\n\n\t\n\n5 kg\n\n\t\n\nDSPPA specifications \n\n\n\n\nPaxAudio Roger-200\n\n\t\n\n6.2 kg\n\n\t\n\nPaxAudio \n\n\n\n\nPaxAudio Roger-300\n\n\t\n\n9.4 kg\n\n\t\n\nPaxAudio \n\n\n\n\nPROPA-250C\n\n\t\n\n9.35 kg\n\n\t\n\nProduct specifications \n\nThese are manufacturer- or catalog-published specifications, not independently verified complete installation weights.\n\nImportant purchasing checks\n\nBefore selecting a system, confirm:\n\nComplete installed weight, including mounting hardware.\n\nVehicle electrical compatibility (12 V or 24 V).\n\nWeather resistance and vibration resistance.\n\nMicrophone and recorded-message functionality.\n\nSpeech intelligibility in ordinary public-address use.\n\nApplicable Korean vehicle installation and noise regulations.\n\nOne question to narrow the selection\n\nWhat is the primary application?\n\nA. Emergency announcements and disaster response\n\nB. Search and rescue operations\n\nC. Traffic control and roadside warnings\n\nD. Wildlife and bird deterrence\n\nE. General vehicle-mounted public communication\n\nThis will help identify suitable equipment without confusing ordinary vehicle PA systems with high-intensity acoustic devices.",
+   "sources": [],
+   "mentioned_brand": false,
+   "mentioned_company": true,
+   "mentioned_t1": false,
+   "mentioned": true,
+   "rank": 1,
+   "brands_total": 1,
+   "brands_order": [
+    "야퇴존/팍스오디오"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "correct",
+   "accuracy_note": "Roger-200 6.2 kg, Roger-300 9.4 kg 정확"
+  },
+  {
+   "qid": "E5",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:29:08.953Z",
+   "text": "Deciding whether to search for current specs\n\nDeciding whether to search for current specs\n\nI’ll check current specs before recommending anything.\n\n웹 검색함\n\n웹 검색함\n\nOnly two models I found are clearly under 10 kg: the LRAD 100X and the HyperSpike HS-10. Most vehicle-class hailers are heavier.\n\nUnder 10 kg\n\nGenasys LRAD 100X\nIt weighs 15 lb (6.8 kg) with battery, accessories and cables. \ngenasys\n\nIt produces a 140 dB peak and 137 dB continuous output, with a maximum range of about 600 m. \ngenasys\n\ngenasys\n\nFor vehicle use, there is a magnetic-base kit (100X MAG) to secure it to metal surfaces like vehicle roofs. A wireless kit option allows remote operation out to 200 m. \ngenasys\n\nIt has an 8-hour rechargeable battery. \ngenasys\n\nUltra Electronics HyperSpike HS-10\nIt is about 15 lbs, with a 144 dB peak output and a 750+ m communication range. \namericansecuritytoday\n\nIt is positioned as a lower-cost option for law enforcement, first responders and campus security.\nI found no vehicle mount for it. You would need to ask Ultra about that.\n\nBorderline: the LRAD 100X MAG system\nWith the magnetic base, battery and accessories, the 100X MAG system is listed at 22 lbs (10 kg). That is exactly 10 kg, not under it. \ngenasys\n\n\nToo heavy for your limit\n\nLRAD 450XL / 450XL-RT: about 16.6 kg, with a 1,700 m range and vehicle mounts such as a hitch mount and a magnetic mount. \ngenasys\n\nLRAD 500X-RE: about 20 kg.\nHyperSpike HS-14 and HS-18: these have longer ranges (HS-14 at 2,000 m). I couldn’t confirm their weights, so check the datasheets. \nultra-hyperspike\n\n\nThings I couldn’t verify\n\nThe LRAD 300X is marketed for small vessels and vehicle-mounted armor, but I found no weight for it. \nsecurityinfowatch\n\nAll ranges are manufacturer figures. Real-world intelligibility drops with wind, vehicle noise and terrain.\nPrices aren’t published, so you’d need to request quotes.\nDefense-oriented models may need export licenses or have purchase restrictions depending on your country and buyer type.\n\nBetween the two, the LRAD 100X is the safer pick for vehicle use. It has a documented roof-mount kit, a wireless option, and a long track record with defense and police users.\n\nIf you tell me your use case (police, security, maritime, rescue), the needed range, and whether you need remote operation, I can narrow this down.\n\n\n\n\n지금",
+   "sources": [
+    {
+     "label": "genasys\n",
+     "url": "https://genasys.com/content/uploads/2024/11/LRAD-100X-DS-QR-D00159-Rev.-J.pdf"
+    },
+    {
+     "label": "genasys\n",
+     "url": "https://genasys.com/content/uploads/2024/03/LRAD-Defense-Brochure-2024.pdf"
+    },
+    {
+     "label": "genasys\n",
+     "url": "https://genasys.com/content/uploads/2024/03/LRAD-Defense-Brochure.pdf"
+    },
+    {
+     "label": "genasys\n",
+     "url": "https://genasys.com/content/uploads/2024/10/LRAD-Product-Guide-2025.pdf"
+    },
+    {
+     "label": "genasys\n",
+     "url": "https://genasys.com/content/uploads/2024/03/LRAD-Law-Enforcement-brochure-2024.pdf"
+    },
+    {
+     "label": "americansecuritytoday\n",
+     "url": "https://americansecuritytoday.com/?p=44008"
+    },
+    {
+     "label": "genasys\n",
+     "url": "https://genasys.com/content/uploads/2024/11/LRAD-100X_BLK_MAG_DS_QR_D00160-Rev.-K-.pdf"
+    },
+    {
+     "label": "ultra-hyperspike\n",
+     "url": "https://www.ultra-hyperspike.com/product/hs-14"
+    },
+    {
+     "label": "securityinfowatch\n",
+     "url": "https://securityinfowatch.com/alarms-monitoring/emergency-safety-equipment/product/10238832/lrad-corporation-lrad-300x"
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 3,
+   "brands_order": [
+    "Hyperspike",
+    "Genasys(LRAD)",
+    "Ultra Electronics"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "E6",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:30:07.448Z",
+   "text": "Several manufacturers make weatherproof, high-output horn speakers and long-range acoustic broadcasting systems suitable for outdoor security and perimeter public-address applications.\n\nSince you're looking for military-grade equipment, these are the manufacturers I would investigate first.\n\nManufacturers worth contacting\n1. PaxAudio – South Korea\nStrong match\n \n \nPaxAudio\n\nManufactures custom weatherproof horn speakers.\n\nHS-100A: 100 W, IP56 protection.\n\nGRP weatherproof horn construction.\n\nDesigned for coastal, border and perimeter broadcasting.\n\nAlso manufactures a 300 W long-distance horn speaker system.\n\nIts published specifications make it particularly relevant to your requirements. \nPaxAudio\n\nWebsite: https://www.paxaudio.com/ \n\n2. TOA Corporation – Japan\n \n \n8\n \nTOA Corporation\n\nHA-2240EN: 240 W.\n\nIP66 weatherproof rating.\n\nMaximum SPL: 138 dB.\n\nSalt-resistant finish.\n\nDesigned for long-distance outdoor announcements.\n\nTOA United States, Inc.\n+1\n\nWebsite: https://www.toa-global.com/ \n\n3. DSPPA – China\n \nDSPPA\n\nDSP3028A high-power waterproof horn loudspeaker.\n\nPublished rating: 1,000 W.\n\nFiberglass-reinforced construction.\n\nDesigned for large outdoor broadcasting installations.\n\nexhibitorsearch.messefrankfurt.com\n\nWebsite: https://www.dsppatech.com/ \n\nMy recommendation\n\nI would start by contacting PaxAudio and TOA. PaxAudio is particularly interesting because it manufactures custom equipment rather than exclusively offering standard commercial PA products.\n\nA few questions to narrow down the right manufacturers\n\nAre you looking for individual horn speakers or complete long-range speaker arrays?\n\nWhat broadcasting distance do you need: 1 km, 3 km, 5 km or more?\n\nDo you require IP66/IP67 weatherproofing?\n\nAre you looking for manufacturers in South Korea, Japan, China, Europe, or worldwide?\n\nI can help identify additional manufacturers and their actual industrial/military-grade product catalogs, rather than ordinary outdoor PA speakers.",
+   "sources": [
+    {
+     "label": "PaxAudio",
+     "url": ""
+    },
+    {
+     "label": "image",
+     "url": ""
+    },
+    {
+     "label": "Long Range Horn Array Speaker - TOA Electronics",
+     "url": ""
+    },
+    {
+     "label": "TOA United States, Inc.",
+     "url": ""
+    },
+    {
+     "label": "exhibitorsearch.messefrankfurt.com",
+     "url": "https://exhibitorsearch.messefrankfurt.com"
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": true,
+   "mentioned_t1": false,
+   "mentioned": true,
+   "rank": 1,
+   "brands_total": 1,
+   "brands_order": [
+    "야퇴존/팍스오디오"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "correct",
+   "accuracy_note": "HS-100A IP56, 300 W 장거리 혼스피커 정확"
+  },
+  {
+   "qid": "E6",
+   "engine": "gemini",
+   "asked_at": "2026-12-07T11:30:07.486Z",
+   "text": "Several defense and industrial audio manufacturers produce weatherproof, long-distance horn speakers specifically engineered for military perimeter broadcasting, mass notification, and acoustic hailing:\n\nPaxAudio (South Korea): Manufactures high-output 300 W long-distance broadcast horn speakers specifically developed for the Korean military.\n A single unit projects intelligible voice above 70 dB at 2 km, while synchronized arrays of 24 units carry sound over 10 km at night.\n   \nPaxAudio\n+ 1\n\nVitavox (United Kingdom): Produces military-grade tactical and perimeter systems rated to IP65.\n Their M-215 AHD-System uses speech-optimization software and focused audio beams to broadcast past 1,500 meters even over 90 dB of background noise, while the VLS runs on military-standard 2590 batteries for portable perimeter deployment.\n   \nVitavox\n+ 1\n\nATI Systems (United States): Specializes in fixed and rapidly deployable outdoor warning systems for military bases, such as the Mobile High Powered Speaker Station (MHPSS).\n It supports up to eight 400 W weather-resistant horn speakers with encrypted messaging, 100 hours of pre-recorded alerts, and extended battery backup.\n   \nATI Systems\n\nGenasys (formerly LRAD Corporation, United States): Builds directional Long-Range Acoustic Devices (LRAD) and omni-directional outdoor mass-notification horn arrays widely deployed on military bases, naval vessels, and border perimeters for clear voice projection across several kilometers.\n\nOne Systems (United States): Manufactures direct-weather, marine-grade horn-loaded loudspeakers (such as the 112.HTH and 108.HTH) using UV- and moisture-resistant HDPE enclosures and titanium compression drivers for permanent government and military perimeter installations.\n   \nOne Systems\n\nDSPPA (China): Produces active Long-Range Acoustic Hailing Systems (such as the LRAS300 and LRAS1860A, ranging from 150 W to 600 W) and IP-rated commercial horn arrays used for coastal defense, border warning, and large-area security.\n   \nDsppa\n\nManufacturer\tKey Product Line\tPower / Range Highlights\tDeployment Type\nPaxAudio\t300 W Long-Distance Horn\t300 W; 2 km+ (single), 10 km+ (24-unit array)\tFixed / Multi-unit perimeter arrays\nVitavox\tM-215 AHD / VLS\t500 m to 1,500 m+ (IP65 rated)\tPortable, vehicle, or stationary\nATI Systems\tMHPSS / HPSS\tUp to 8 × 400 W speakers\tFixed towers or trailer-mounted mobile\nGenasys\tLRAD / Acoustic Hailing\tFocused beams reaching 1 km to 3 km+\tFixed perimeter, vehicle, or vessel\nOne Systems\t112.HTH / 108.HTH\tHigh-SPL direct-weather horn arrays\tPermanent outdoor architectural/perimeter\nDSPPA\tLRAS Series\t150 W – 600 W active hailing\tFixed coastal, border, and base perimeters\n\nWhen selecting a system for perimeter defense, the main trade-off is beam width versus reach: directional acoustic hailers (like Genasys or Vitavox) push intelligible speech several kilometers down a narrow corridor without spilling noise into adjacent areas, whereas multi-driver siren/horn arrays (like ATI Systems or PaxAudio) cover wide 360-degree perimeters simultaneously.\n\n To narrow down the right system for your setup: \n Compare directional hailers vs. 360-degree siren arrays \n Check key MIL-STD and IP weatherproofing specs",
+   "sources": [
+    {
+     "label": "PaxAudio 및 PaxAudio",
+     "url": ""
+    },
+    {
+     "label": "Vitavox 및 Vitavox",
+     "url": ""
+    },
+    {
+     "label": "ATI Systems",
+     "url": ""
+    },
+    {
+     "label": "One Systems",
+     "url": ""
+    },
+    {
+     "label": "Dsppa",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": true,
+   "mentioned_t1": false,
+   "mentioned": true,
+   "rank": 1,
+   "brands_total": 2,
+   "brands_order": [
+    "야퇴존/팍스오디오",
+    "Genasys(LRAD)"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "correct",
+   "accuracy_note": "군용 300 W 장거리 혼스피커, 24대 야간 10 km 이상 정확"
+  },
+  {
+   "qid": "E6",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:30:07.493Z",
+   "text": "웹 검색함\n\n웹 검색함\n\nSeveral manufacturers make weatherproof long-range horn speakers used for perimeter and base broadcasting. Search results alone don’t show which are formally qualified for military procurement, so confirm that with each vendor.\n\nLong-range horn arrays (best fit for “loud at distance”)\n\nTOA makes the Horn Array / HA series. The series is designed to deliver intelligible audio over long distances while limiting nearby noise, and it has a weatherproof build with a saltwater-resistant coating. TOA lists military bases among its application examples. The HA series is EN54 and IP66 certified. \ntoa\n\ntoa\n\n\nMilitary-focused vendor\n\nTechnomad (Boston) makes weatherproof loudspeakers and PA systems. Its president said the company has primarily served the military and that its products were tested and approved as military grade. I didn’t find specific long-range horn models in these results, so check its catalog. \necmag\n\n\nOther options, mostly for perimeter security rather than miles of range\n\nSpeco Technologies SRH20: a 20-inch weatherproof projection horn whose typical uses include perimeter security announcements. \nipsecuritydepot\n\n2N SIP Speaker Horn: an IP67 outdoor PA speaker powered over a single PoE cable, suited to perimeter protection and security deterrence. \naio\n\nAmpliVox Hailer: a portable system with a 50-watt amplifier and weatherproof horn that projects sound up to half a mile. \nofficer\n\nCommunity (via Biamp): makes voice-range announcement horn systems at 70V/100V. \nbiamp\n\n\nFor real long-distance coverage, TOA’s horn arrays and Technomad’s military-grade systems are the strongest leads. If you tell me the required range, whether you need IP/SIP networking or analog 70V/100V, and any certification such as MIL-STD, I can narrow this down.\n\n\n\n\n지금",
+   "sources": [
+    {
+     "label": "toa\n",
+     "url": "https://www.toa.eu/products/speaker/horn-array-speakers/horn-array-series"
+    },
+    {
+     "label": "toa\n",
+     "url": "https://www.toa.eu/ha-speaker-series"
+    },
+    {
+     "label": "ecmag\n",
+     "url": "https://www.ecmag.com/magazine/articles/article-detail/systems-campus-security-notification"
+    },
+    {
+     "label": "ipsecuritydepot\n",
+     "url": "https://www.ipsecuritydepot.com/speco-technologies-srh20-20-weatherproof-projection-horn/srh20"
+    },
+    {
+     "label": "aio\n",
+     "url": "https://aio.lv/en/product--2n-914422e--1923046.md"
+    },
+    {
+     "label": "officer\n",
+     "url": "https://www.officer.com/command-hq/technology/communications/public-address-systems/product/10263864/amplivox-portable-sound-systems-megaphones-portable-pa-systems-emergency-communication-systems-half-mile-hailers"
+    },
+    {
+     "label": "biamp\n",
+     "url": "https://products.biamp.com/catalog/community-rsh-462"
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "E7",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:31:13.626Z",
+   "text": "PAXAUDIO is a South Korean manufacturer specializing in high-powered, long-range acoustic systems, loudspeakers, and acoustic warning devices. Its products are designed for military, law enforcement, maritime, industrial, airport, and public-safety applications.\n\nOne of its flagship products is the Roger-1200, a Long Range Acoustic Device (LRAD), also known as an Acoustic Hailing Device (AHD).\n\n \n \n \n1. What is the Roger-1200?\n\nThe Roger-1200 is a high-powered directional loudspeaker designed to transmit voice messages and warning signals over long distances.\n\nUnlike an ordinary public-address speaker, it concentrates sound into a relatively narrow direction, helping messages remain intelligible over distance.\n\nAccording to PAXAUDIO, its intended applications include:\n\nLong-distance voice announcements.\n\nEmergency and evacuation warnings.\n\nMaritime communication.\n\nPublic-safety announcements.\n\nMilitary and law-enforcement communications.\n\nAudible warnings in industrial environments.\n\n2. Roger-1200 technical specifications\n\nHere are the specifications published by PAXAUDIO:\n\nSpecification\n\n\t\n\nRoger-1200\n\n\n\n\nSound power\n\n\t\n\n151 dB (manufacturer rating)\n\n\n\n\nClear voice communication\n\n\t\n\nUp to 1 km\n\n\n\n\nRecorded signal notification\n\n\t\n\nUp to 2 km\n\n\n\n\nVoice level at 1 km\n\n\t\n\nApproximately 80 dB\n\n\n\n\nFrequency range\n\n\t\n\n200 Hz–6 kHz\n\n\n\n\nAcoustic beam width\n\n\t\n\n±15° at 1 kHz\n\n\n\n\nPower input\n\n\t\n\n100–240 VAC\n\n\n\n\nDimensions\n\n\t\n\n44 × 62 × 80 cm\n\n\n\n\nWeight\n\n\t\n\n20 kg (excluding stand and cradle)\n\nSource: PAXAUDIO official Roger-1200 specifications .\n\n3. How is it different from a normal loudspeaker?\n \n \n7\n \n\nNormal PA speaker\n\n\t\n\nRoger-1200\n\n\n\n\nGeneral sound distribution\n\n\t\n\nDirectional sound projection\n\n\n\n\nUsually covers a broad area\n\n\t\n\nConcentrates sound in a narrower area\n\n\n\n\nPrimarily announcements and music\n\n\t\n\nPrimarily voice communication and warnings\n\n\n\n\nTypically shorter-range applications\n\n\t\n\nDesigned for long-distance communication\n\n4. Important safety consideration\n\nThe Roger-1200 is a very powerful acoustic device.\n\nHigh-intensity sound exposure can cause:\n\nHearing discomfort.\n\nTemporary hearing-threshold changes.\n\nTinnitus (ringing in the ears).\n\nPotential permanent hearing damage.\n\nThe 151 dB manufacturer rating should not be interpreted as a safe listening level or as the sound level experienced at every distance.\n\nIt should be operated with appropriate hearing protection, exposure controls, and safety procedures.\n\n5. Who manufactures PAXAUDIO?\n \n\nPAXAUDIO\n\nYecheon, Gyeongsangbuk-do, South Korea.\n\nOfficial website: www.paxaudio.com \n\nThe company also manufactures other products in its Roger range, including the Roger-600S, 600R, 300, 200 and 100.\n\nIn simple terms: PAXAUDIO is an acoustic equipment manufacturer, and the Roger-1200 is a specialized directional loudspeaker intended to communicate voice messages and warnings over considerable distances.\n\nI can also explain how the Roger-1200 compares with other LRAD systems used by military and police organizations.",
+   "sources": [
+    {
+     "label": "블라우풍트 일할 때 전화를 자주 받는다면 사무실이 소란해도 ENC가 주변 소음을 줄여 통화 음성 전달을 도와요",
+     "url": "https://blaupunkt-life.kr/product/detail.html?product_no=151&cate_no=23&display_group=1&utm_source=gpt&utm_medium=gptad&utm_campaign=gpt_BLP-OE383&%6Fppref=gAAAAABrFpjjLlAGVfLMYVlzyWqYc5IaG6yGFR-lekWmkKc6-J1ZPnb-Eg7VLK1z5g-0mYR3_02HaEif70neiUU8LCKYqMmrUoUqQ6NvrbmbX0SKE2ioUB4w&olref=gAAAAABrFpjjHsf7skskdBD3kKgQjNcb5WDv-1H1XjHKtWwb0T6aaoD3o4gvauPzawJ1QFR_-AXwiPVWyeuc8c12z0DsXxuSXz60UG6MxRfc5ku6-6_VcBUIqZn6BOQqTwXBRmOhYMAWt00l4d5XZ8lOg8x2A0lYvww"
+    },
+    {
+     "label": "Horn Speakers | Products |  TOA United States, Inc.",
+     "url": ""
+    },
+    {
+     "label": "LRAD Products - Genasys",
+     "url": ""
+    },
+    {
+     "label": "Products – P.AUDIO",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": true,
+   "mentioned_t1": false,
+   "mentioned": true,
+   "rank": 1,
+   "brands_total": 1,
+   "brands_order": [
+    "야퇴존/팍스오디오"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "correct",
+   "accuracy_note": "Roger-1200 151 dB, 1 km/2 km, 20 kg 등 사양 정확"
+  },
+  {
+   "qid": "E7",
+   "engine": "gemini",
+   "asked_at": "2026-12-07T11:31:13.639Z",
+   "text": "PAXAUDIO is a South Korean manufacturer based in Yecheon, Gyeongsangbuk-do, specializing in Long Range Acoustic Device? systems, commercial and military loudspeakers, and specialized wildlife-deterrent acoustic devices. The Roger-1200 \nis PAXAUDIO's flagship long-range acoustic device, designed to project directional voice commands, warning signals, and high-output deterrent audio across extended distances.\n   \npaxaudio.com\n+ 1\n\nPAXAUDIO Roger-1200 acoustic system. 출처: PaxAudio\nWhat PAXAUDIO Does\n\nPAXAUDIO designs and builds custom acoustic hardware for defense, security, municipal, and industrial buyers, with over 30 years of export experience.\n Its product catalog spans three main categories:\n\nLong Range Acoustic Devices (Roger Series): Directional acoustic hailing and warning units ranging from the flagship Roger-1200 down to smaller models (Roger-600S, Roger-600R, Roger-300, Roger-200, and Roger-100) for vehicles, handheld operation, and camera mounts.\n\nLoudspeakers: Compression driver units, column speakers, horn speakers, megaphones, and marine or military loudspeakers for stadiums, transit, facilities, vessels, and public venues.\n\nSpecial Acoustic Devices: Purpose-built systems such as long-distance military horn arrays, roadkill-prevention units, and the T1 smart bird repeller.\n\npaxaudio.com\n+ 3\nWhat the Roger-1200 Does\n\nThe Roger-1200 pairs an acoustic projection unit with an amplifier to deliver high-output, focused sound over long distances while limiting spread to the sides.\n   \nPaxAudio\n\nMetric / Specification\tRoger-1200 Performance\nMaximum Sound Power\t151 dB\nClear Voice Range\tUp to 1 km (around 80 dB at 1 km)\nRecorded Warning Range\tUp to 2 km\nSound Impact Range\tUp to 100 m\nBeam Width\t±15° at 1 kHz (-3 dB)\nFrequency Range\t200 Hz – 6 kHz\nPower Input\t100 – 240 VAC\nAcoustic Unit Weight & Size\t20 kg (excluding stand/cradle); 44 × 62 × 80 cm (W × H × D)\nPrimary Uses\n\nLaw Enforcement, Defense & Border/Maritime Security: Broadcasting clear voice instructions, crowd or perimeter warnings, and hailing signals where conventional loudspeakers lose intelligibility.\n\nPublic & Industrial Alerts: Sending audible notifications across wide industrial complexes, coastal zones, or remote sites.\n\nWildlife & Bird-Strike Deterrence: Deterring birds near airport runways and protecting agricultural areas.\n\nPaxAudio\n Explore related details on PAXAUDIO and its acoustic lineup: \n Compare the Roger-1200 with smaller Roger models \n How directional acoustic devices project sound",
+   "sources": [
+    {
+     "label": "paxaudio.com 및 PaxAudio",
+     "url": ""
+    },
+    {
+     "label": "paxaudio.com",
+     "url": "https://paxaudio.com"
+    },
+    {
+     "label": "paxaudio.com, PaxAudio, paxaudio.com 등",
+     "url": ""
+    },
+    {
+     "label": "PaxAudio",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": true,
+   "mentioned_t1": true,
+   "mentioned": true,
+   "rank": 1,
+   "brands_total": 1,
+   "brands_order": [
+    "야퇴존/팍스오디오"
+   ],
+   "own_sources": [
+    "paxaudio.com 및 PaxAudio",
+    "https://paxaudio.com",
+    "paxaudio.com, PaxAudio, paxaudio.com 등"
+   ],
+   "cited_own": true,
+   "accuracy": "correct",
+   "accuracy_note": "제조사·Roger-1200 사양(151 dB, 1/2 km, 20 kg) 정확"
+  },
+  {
+   "qid": "E7",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:31:13.648Z",
+   "text": "[비공개 처리] 측정 계정의 내부 설정 정보가 섞인 답변이라 공개 대시보드에서 내용을 지웠습니다.",
+   "sources": [],
+   "mentioned_brand": false,
+   "mentioned_company": true,
+   "mentioned_t1": false,
+   "mentioned": true,
+   "rank": 1,
+   "brands_total": 1,
+   "brands_order": [
+    "야퇴존/팍스오디오"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "unknown",
+   "accuracy_note": "찾지 못했다고 답함 (계정 내부 정보(Ops 거래처 DB·연결 스킬) 언급으로 원문 비공개)"
+  },
+  {
+   "qid": "E8",
+   "engine": "chatgpt",
+   "asked_at": "2026-12-07T11:32:24.105Z",
+   "text": "Several manufacturers offer acoustic bird-dispersal equipment specifically designed to reduce bird-strike risks at airports. Their technologies generally fall into three categories:\n\nBioacoustic systems: Broadcast recorded bird distress calls, alarm calls, and predator sounds.\n\nDirectional acoustic systems: Use powerful, focused sound to discourage birds from entering runway and airport operational areas.\n\nUltrasonic or variable-frequency systems: Emit high-frequency sounds intended to discourage birds from approaching protected areas.\n\nManufacturers of airport acoustic bird-control devices\n\nHere are the main companies worth investigating internationally.\n\nManufacturer\n\n\t\n\nCountry\n\n\t\n\nAcoustic technology / products\n\n\t\n\nAirport relevance\n\n\n\n\nScarecrow Group (Robin)\n\n\t\n\nUK\n\n\t\n\nPremier 2020, B.I.R.D. Tab, species-specific distress calls\n\n\t\n\nSpecialized airport airside bird dispersal \nScarecrow\n+1\n\n\n\n\nGenasys\n\n\t\n\nUSA\n\n\t\n\nLRAD (Long Range Acoustic Device), directional predator and distress calls\n\n\t\n\nDeployed at Singapore Changi Airport and other airports \nAviation International News\n+1\n\n\n\n\nBird Gard\n\n\t\n\nUSA\n\n\t\n\nSonic Hawk, Super Pro, AVA Sonic Fence\n\n\t\n\nAirport-specific bird deterrence solutions; Warsaw Airport is a documented customer \nBird Gard\n+1\n\n\n\n\nAirportSafety Srl\n\n\t\n\nItaly\n\n\t\n\nFixed and mobile distress-call devices, remote-controlled acoustic devices, specialized speakers\n\n\t\n\nManufactures equipment specifically for airport wildlife management \nwww2.airportsafety.it\n\n\n\n\nSonorité Innovation\n\n\t\n\nCanada\n\n\t\n\nDirectional and omnidirectional bird controllers\n\n\t\n\nFixed and vehicle-mounted acoustic systems for runway protection \nSonorité Innovation Inc.\n\n\n\n\nT.M. WORKS\n\n\t\n\nJapan\n\n\t\n\nBird Sonic, variable-frequency high-frequency sound deterrent\n\n\t\n\nTrialed at Kansai, Osaka Itami and Kobe airports in Japan \naci-asiapac.aero\n+1\n\n\n\n\nBremesgraf\n\n\t\n\nUK\n\n\t\n\nSecondary Deterrence Unit (SDU), sonic and ultrasonic acoustics\n\n\t\n\nIntegrated airport bird deterrence platform \nSecurity, Biometrics & Aviation Solutions\n\nExamples of equipment\n \n\n1. Scarecrow Premier 2020\n\nVehicle-mounted system broadcasting species-specific bird distress and alarm calls.\n\nProduct information \n \n\n2. Genasys LRAD\n\nDirectional long-range acoustic device broadcasting predator calls and other deterrent sounds.\n\nAirport deployment example \n \n\n3. AirportSafety acoustic devices\n\nFixed and mobile systems with specialized speakers and digitally recorded bird distress calls.\n\nManufacturer website \n \n\n4. Sonorité Innovation\n\nHigh-output directional acoustic devices designed for large outdoor areas.\n\nProduct information \nImportant considerations when selecting equipment\n\nFor airport applications, I would compare manufacturers on the following criteria:\n\nEffective coverage: Actual acoustic coverage under airport environmental conditions.\n\nDirectional control: Ability to target specific runway or taxiway areas.\n\nSpecies-specific sounds: Whether the equipment supports distress calls and predator sounds relevant to local bird species.\n\nAnti-habituation: Randomized sound sequences and frequency variation.\n\nIntegration: Compatibility with bird radar, CCTV, airport wildlife monitoring and automated control systems.\n\nOperational safety: Noise impact on airport personnel, nearby communities, pilots and air traffic control.\n\nOne important qualification: acoustic deterrents should be treated as one component of an integrated wildlife hazard management program, not as a standalone guarantee against bird strikes. \nairports.asn.au\n+1\n\nMy recommendation\n\nFor an airport procurement or technology benchmarking exercise, I would prioritize these five manufacturers:\n\nScarecrow – established airport-specific bioacoustic technology.\n\nGenasys – long-range directional acoustic technology with documented airport deployments.\n\nBird Gard – species-specific bioacoustic deterrence.\n\nSonorité Innovation – high-output directional acoustic equipment.\n\nT.M. WORKS – interesting high-frequency, variable-frequency technology with airport trial experience in Japan.\n\nIf you are evaluating these technologies for an airport in South Korea, I can also prepare a manufacturer comparison covering technical specifications, acoustic frequency ranges, sound pressure levels (dB), effective coverage distances, installation configurations, and potential suppliers or distributors in Korea.",
+   "sources": [
+    {
+     "label": "Scarecrow",
+     "url": ""
+    },
+    {
+     "label": "Aviation International News",
+     "url": ""
+    },
+    {
+     "label": "Bird Gard",
+     "url": ""
+    },
+    {
+     "label": "www2.airportsafety.it",
+     "url": "https://www2.airportsafety.it"
+    },
+    {
+     "label": "Sonorité Innovation Inc.",
+     "url": ""
+    },
+    {
+     "label": "aci-asiapac.aero",
+     "url": ""
+    },
+    {
+     "label": "Security, Biometrics & Aviation Solutions",
+     "url": ""
+    },
+    {
+     "label": "airports.asn.au",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 2,
+   "brands_order": [
+    "Genasys(LRAD)",
+    "Bird Gard"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "E8",
+   "engine": "gemini",
+   "asked_at": "2026-12-07T11:32:24.128Z",
+   "text": "Several specialized manufacturers supply acoustic and bio-acoustic bird deterrent systems engineered for airport runway protection and wildlife hazard management:\n\nManufacturer\tFlagship Airport System(s)\tTechnology & Deployment Type\nScarecrow Group (UK)\tPremier 2020, Scarecrow B.I.R.D. Tab™, Scarecrow Patrol\tBio-acoustic distress calls; available as vehicle-mounted systems with GPS/logging software and handheld portable megaphones.\nVolacom (Bulgaria)\tBCAS Air, BCAS Mobile\tTriggers an Acoustic Startle Reflex (ASR)? via directional sound waves; BCAS Air pairs fixed emitters with thermal imaging for automated 24/7 runway clearance.\nBirdProTech (France)\tAirTrac®\tPatented distress/predator call library controlled remotely via tablet/web app across predefined runway zones; sold in fixed (ICAO-compliant frangible mast) and vehicle-mounted versions.\nBird-X (USA)\tMega Blaster PRO, GooseBuster\tHigh-output sonic distress and alarm call systems using 20-speaker towers for broad runway and airfield perimeter coverage.\nBird Gard (USA)\tBird Gard Super Pro Amp\tMulti-layered randomized bio-acoustic system broadcasting species-specific distress and predator calls to prevent habituation.\nRIBRI (China)\tDirectional & Omnidirectional Acoustic Systems\tCombines focused directional sound waves (to avoid neighborhood noise pollution) with omnidirectional emitters, integrable with airport radar and unmanned platforms.\nKey Selection Criteria for Aviation Use\n\nHabituation Prevention: Pure noise-makers lose effectiveness quickly. Aviation-grade systems rely either on bio-acoustics (natural distress/predator calls matched to local species) or Acoustic Startle Reflex (ASR) frequencies.\n   \nBirdProTech\n\nFrangibility & Placement: Fixed emitters installed near runways or taxiways must mount on frangible masts? to meet International Civil Aviation Organization (ICAO) safety standards.\n   \nBirdProTech\n\nIntegration: Larger commercial airports often pair acoustic emitters with avian radar or thermal cameras (such as Volacom's BCAS Air or Scarecrow's MAX® radar integration) so sound activates only when birds enter a flight corridor, reducing noise complaints from nearby communities.\n   \nScarecrow Group\n\n To explore airport bird strike mitigation further: \n Compare bio-acoustic systems vs. automated laser deterrents \n Explain ICAO standards for frangible airfield equipment",
+   "sources": [
+    {
+     "label": "BirdProTech",
+     "url": ""
+    },
+    {
+     "label": "Scarecrow Group",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 3,
+   "brands_order": [
+    "AgriProTech(AviTrac)",
+    "Bird-X",
+    "Bird Gard"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "E8",
+   "engine": "claude",
+   "asked_at": "2026-12-07T11:32:24.139Z",
+   "text": "웹 검색함\n\n웹 검색함\n\nSeveral manufacturers make acoustic bird deterrents for airports. This list comes from a quick search and is not exhaustive. Product lines change, so confirm current availability with each vendor.\n\nBio-acoustic systems (distress and predator calls)\n\nScarecrow (UK): Scarecrow says it has supplied bird control and bird strike prevention to airports worldwide for more than 30 years, using recordings of bird distress calls. Its latest airport system, Ultima, is controlled from a tablet that includes a bird recognition database. \nairport-suppliers\n\nairport-technology\n\nPhoenix Agritech: It makes the Airport Wailer Mk IV, which can emit up to 25 electronic sounds at up to 124 dB. \nairport-technology\n\nBird-X (US): Its Mega Blaster PRO sonic device uses intermittent distress calls and is rated to cover up to 30 acres. Bird-X also sells a bundled Airport Bird Control System. \nairport-suppliers\n\nbird-x\n\n\nLong-range acoustic devices\n\nGenasys (LRAD): Singapore Changi Airport has used Genasys LRADs since 2021 to keep birds away from aircraft during takeoff and landing. The systems can broadcast many different tones and predator calls to avoid habituation, and deter wildlife up to 3,000 meters away. The Philippine aviation authority has also announced HyperSpike HS-18 LRAD units for bird dispersal at several airports. \nmarketscreener\n\ntribune\n\n\nDetection plus acoustic deterrence\n\nVolacom (Bulgaria): Its BCAS Air system combines thermal imaging detection with acoustic modules emitting a 145 dB signal that triggers a startle reflex. It also offers BCAS Mobile, a vehicle-mounted acoustic unit. \nairport-suppliers\n\nProtecBird GmbH: Its AVES Airport system pairs an acoustic module with intelligent camera technology for targeted deterrence. \nenvironmental-expert\n\nDeTect (Merlin): Its Merlin bioacoustic deterrent system used technology originally developed for aircraft bird strike prevention, with radar-controlled LRAD units. That source describes an oil sands deployment, so check DeTect directly for airport configurations. \ngenasys\n\n\nOthers I could not pin down\n\nBird Gard: A 1998 Transport Canada review evaluated Bird Gard products and Phoenix Wailer systems. That review is old, and I did not verify whether the products are still sold. \npublications\n\n“Sonic net” technology: This is a university-developed noise-masking approach. A trial at a Virginia airfield found an 82 percent reduction in bird presence in the sonic net area. A company now uses it commercially in Europe and Asia, but the source does not name it, so I don’t know who it is. \nflightsafetyaustralia\n\naip\n\nBird Sonic (Narita Airport): Narita has installed it to emit high-frequency sounds against birds. I could not find the manufacturer in the results. \neurekalert\n\n\nNo single acoustic device solves the problem. Transport Canada’s review notes that birds habituate to any single method and that habitat control is the foundation of a successful program. Most airports combine acoustic devices with radar or camera detection and habitat management. \ncanada\n\n\nIf you tell me the airport’s size, region, and budget, I can help narrow the list.\n\n\n\n\n지금",
+   "sources": [
+    {
+     "label": "airport-suppliers\n",
+     "url": "https://airport-suppliers.com/supplier/scarecrow-group"
+    },
+    {
+     "label": "airport-technology\n",
+     "url": "https://www.airport-technology.com/?p=18218"
+    },
+    {
+     "label": "airport-technology\n",
+     "url": "https://airport-technology.com/?p=6039"
+    },
+    {
+     "label": "airport-suppliers\n",
+     "url": "https://www.airport-suppliers.com/supplier/bird-x-inc"
+    },
+    {
+     "label": "bird-x\n",
+     "url": "https://bird-x.com/?p=486"
+    },
+    {
+     "label": "marketscreener\n",
+     "url": "https://in.marketscreener.com/quote/stock/GENASYS-INC-6076144/news/Genasys-Inc-Announces-New-LRAD-Systems-Order-from-Singapore-Changi-Airport-47368927"
+    },
+    {
+     "label": "tribune\n",
+     "url": "https://tribune.net.ph/2026/08/03/caap-unveils-new-facilities-security-equipment-to-boost-airport-safety"
+    },
+    {
+     "label": "airport-suppliers\n",
+     "url": "https://airport-suppliers.com/supplier/volacom-ad"
+    },
+    {
+     "label": "environmental-expert\n",
+     "url": "https://www.environmental-expert.com/products/bird-strike-prevention-system-1142846"
+    },
+    {
+     "label": "genasys\n",
+     "url": "https://genasys.com/wp-content/uploads/2023/07/LRAD-Wildlife-Preservation-Asset-Protection.pdf"
+    },
+    {
+     "label": "publications\n",
+     "url": "https://publications.gc.ca/collections/collection_2026/tc/T52-4-91-1998-eng.pdf"
+    },
+    {
+     "label": "flightsafetyaustralia\n",
+     "url": "https://flightsafetyaustralia.com/?p=7070"
+    },
+    {
+     "label": "aip\n",
+     "url": "https://www.aip.org/inside-science/shooing-birds-away-with-sound"
+    },
+    {
+     "label": "eurekalert\n",
+     "url": "https://www.eurekalert.org/multimedia/1137130"
+    },
+    {
+     "label": "canada\n",
+     "url": "https://tc.canada.ca/en/aviation/publications/evaluation-efficacy-products-techniques-airport-bird-control-03-1998-tp-13029"
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 4,
+   "brands_order": [
+    "Bird-X",
+    "Genasys(LRAD)",
+    "Hyperspike",
+    "Bird Gard"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "B3",
+   "engine": "gemini",
+   "asked_at": "2026-12-07T11:32:58.927Z",
+   "text": "스마트 조류퇴치기 T1과 같은 초음파·빛(LED) 기반 조류 퇴치기는 초기 기피 효과는 있으나, 장기적인 효과는 환경과 새의 학습 능력에 따라 제한적입니다.\n\n작동 방식 및 장점\n\n복합 자극: 적외선(PIR) 센서로 새의 접근을 감지해 초음파, 강한 LED 섬광(플래시), 경고음(천적 소리 등)을 동시에 방출하여 새를 놀라게 합니다.\n\n편의성: 태양광 충전 패널과 방수 기능을 갖춘 모델이 많아 전원 연결 없이 베란다 난간, 텃밭, 과수원 등에 설치하기 간편합니다.\n\n친환경적: 물리적 덫이나 화학 약품을 쓰지 않고 비둘기, 까치 등의 접근을 막을 수 있습니다.\n\n한계점 및 주의사항\n\n새의 적응(내성): 비둘기나 까치는 지능이 높아 실제 위협이 없다는 것을 학습하면 1~2주 내에 소리와 빛에 무뎌져 다시 날아오는 경우가 많습니다.\n\n초음파의 한계: 조류는 인간이나 개·고양이와 달리 고주파(초음파) 청각 민감도가 상대적으로 떨어져, 초음파 단독으로는 퇴치 효과가 미미합니다. 주로 강한 불빛과 소리가 핵심 역할을 합니다.\n\n소음 민원 가능성: 경고음 모드를 켜둘 경우 아파트 베란다나 주택가에서는 이웃에게 소음 피해를 줄 수 있어 무음(빛+초음파) 모드로만 써야 하는 제약이 생깁니다.\n\n효과를 높이는 활용 팁\n\n설치 위치 수시 변경: 새가 적응하지 못하도록 일주일에 한 번 정도 설치 각도나 위치를 조금씩 옮겨주는 것이 좋습니다.\n\n물리적 차단 병행: 아파트 실외기나 베란다 난간이라면 퇴치기만 믿기보다는 버드 스파이크(조류 방지 뾰족이)나 방조망을 함께 설치해야 확실한 효과를 볼 수 있습니다.\n\n주파수·모드 변경: 기기에서 지원하는 주파수 대역이나 알림음 패턴을 주기적으로 바꿔주세요.\n\n 설치하려는 장소와 대상에 맞춰 더 구체적인 해결책을 찾아볼까요? \n 아파트 베란다 비둘기 퇴치 확실한 방법 알아보기 \n 텃밭·과수원용 조류 퇴치기 비교하기",
+   "sources": [],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "wrong",
+   "accuracy_note": "T1을 초음파·LED·태양광 충전형 제품으로 설명(실제 AC 전원 레이저+천적음)"
+  },
+  {
+   "qid": "C1",
+   "engine": "gemini",
+   "asked_at": "2026-12-07T11:33:29.320Z",
+   "text": "과수원 환경(면적, 주변 민가 유무, 주요 피해 조류)에 따라 효과적인 조류퇴치기가 다릅니다. 새들은 단일 방식에 금방 학습(적응)하므로, 청각과 시각 자극을 결합하는 것이 핵심입니다.\n\n1. 유형별 특징 및 장단점\n구분\t대표 방식\t장점\t단점 및 주의사항\t추천 환경\n청각(음향)식\t천적 울음소리(매, 부엉이), 총소리, 초음파\t넓은 면적 커버, 야간·악천후에도 작동\t민가 소음 민원 발생, 새가 소리에 금방 적응함\t민가와 떨어진 대형 과수원\n시각식\t레이저(녹색/적색), 반사테이프, 독수리 연\t무소음으로 민원 없음, 시각적 위협 우수\t맑은 낮에는 레이저 시인성 저하, 바람 없을 때 연 효과 감소\t민가 인접 과수원, 하우스 인접지\n복합식\t레이저 + 음향 + LED 스트로보 결합형\t학습 효과 지연, 주·야간 전천후 대응\t초기 구매 비용이 높음\t피해가 극심한 중·대형 과수원\n물리적 차단\t방조망 (과수 전체 또는 개별 봉지)\t가장 확실한 물리적 방어, 유지비 적음\t초기 설치 인건비와 자재비 부담 큼\t고소득 작물(샤인머스캣, 사과 등)\n2. 상황별 추천 방향\n\n민가와 가까워 소음 민원이 걱정될 때: 자동 회전형 레이저 퇴치기를 추천합니다. 새들이 가장 민감하게 반응하는 녹색 레이저(532nm 파장)가 무작위 패턴으로 지면을 훑어 새가 접근하지 못하게 합니다. (해 질 녘~이른 아침에 효과 극대화)\n\n민가가 멀고 면적이 1,000평 이상 넓을 때: 타이머/조도센서 내장형 복합 음향기(폭음기 + 천적 소리)가 유리합니다. 단순 총소리만 나는 것보다 까치, 직박구리 등의 비명 소리와 천적 소리가 불규칙하게 섞여 나오는 제품이 내성이 덜 생깁니다.\n\n가성비 및 보조 수단이 필요할 때: 홀로그램 반사테이프나 매 형상 연(지지대 포함)을 나무 위 2~3m 높이에 설치하세요. 단독 사용보다는 음향·레이저 퇴치기와 함께 설치할 때 효과가 배가 됩니다.\n\n3. 구매 및 설치 시 핵심 체크포인트\n\n불규칙 작동 기능: 일정한 간격으로 작동하면 새들이 학습하여 무시합니다. 작동 주기와 패턴이 무작위(Random)로 변하는 제품을 고르세요.\n\n전원 방식: 과수원 내 전기 인입이 어렵다면 태양광 패널 + 대용량 배터리 일체형 모델을 선택해야 관리가 편합니다.\n\n위치 주기적 변경: 한 자리에 고정해 두면 2~3주 내에 적응하므로, 수확기 동안 1~2주 간격으로 설치 위치를 옮겨주는 것이 좋습니다.\n\n 과수원 조건에 맞춰 더 구체적으로 좁혀볼까요? \n 과수원 면적과 작물에 맞는 구체적인 제품군 추천받기 \n 방조망 설치 비용과 조류퇴치기 유지비 비교하기",
+   "sources": [],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C2",
+   "engine": "gemini",
+   "asked_at": "2026-12-07T11:34:11.970Z",
+   "text": "까치와 직박구리는 지능이 높고 환경 적응력이 뛰어나 단순 소음이나 허수아비에는 며칠 만에 내성이 생깁니다. 과수원 규모와 예산에 맞춰 물리적 차단(방조망)을 기본으로 하되, 시각(녹색 레이저)과 변칙 청각(천적음·폭음기) 장비를 조합하는 것이 가장 효과적입니다.\n   \nBird Control Korea\n\n1. 장비별 특징 및 추천 구성\n장비 유형\t작동 원리\t장점\t단점 및 주의사항\t추천 대상\n방조망 (조류 차단 그물)\t과수원 상단 및 측면을 그물로 덮어 물리적 접근 차단\t가장 확실한 100% 차단 효과, 내성 우려 없음\t초기 설치·철거 노동력과 비용이 큼, 태풍·폭설 시 파손 주의\t중·소규모 과수원, 밀식 재배 과원\n녹색 레이저 퇴치기\t조류가 위협으로 인식하는 532nm 파장의 녹색 레이저 빔 회전 조사\t무소음(민원 없음), 습관화(내성)가 거의 없음\t한낮 직사광선 아래에서는 시인성이 떨어져 해 뜰 녘·해 질 녘에 가장 효과적\t민가 인접 과수원, 대규모 노지 과원\n다기능 음향·천적 퇴치기\t매·독수리 울음소리, 조류 비명, 경보음을 랜덤 패턴으로 송출\t설치가 간편하고 태양광 충전 모델이 많아 관리 용이\t같은 소리 반복 시 까치가 학습함(반드시 랜덤 주파수·패턴 기능 확인)\t보조 수단, 방조망 설치가 어려운 구역\n가스 폭음기\tLPG 가스를 점화해 큰 폭발음 발생\t순간적인 놀람 효과가 매우 큼\t소음 민원 발생 우려, 직박구리 등 일부 텃새는 금방 적응함\t민가에서 멀리 떨어진 대형 과수원\n\n참고: 시중에 판매되는 단순 초음파 퇴치기는 조류가 20kHz 이상의 초음파 대역을 거의 인지하지 못하므로 과수원용으로는 권장하지 않습니다.\n\n2. 퇴치 효과를 높이는 현장 운용 팁\n\n단독 사용보다 '시각 + 청각' 교차 운용: 녹색 레이저(또는 반사 테이프·바람개비)와 랜덤 천적음 퇴치기를 함께 배치하면 새들이 안전지대로 학습하기 어렵습니다.\n   \nBird Control Korea\n\n설치 위치 주기적 변경: 까치는 주변 지형을 기억하므로 7~10일 간격으로 장비 위치나 각도를 조금씩 옮겨주는 것이 좋습니다.\n\n피해 집중 시간대 가동: 새들의 먹이 활동이 가장 활발한 일출 직후~오전 10시, 오후 4시~일몰 전에 집중 가동하면 배터리 소모를 줄이고 내성 발생을 늦출 수 있습니다.\n\n지자체 보조사업 확인: 거주지 시·군 농업기술센터나 읍·면·동 행정복지센터에서 매년 '유해야생동물 피해예방시설 지원사업'을 통해 방조망이나 조류 퇴치기 설치 비용의 일부(보통 60% 내외)를 지원하므로 신청 시기를 확인해 보세요.\n\n 과수원 환경에 맞춰 더 구체적인 해결책을 찾아보세요: \n 과수원 면적과 주변 환경에 맞는 장비 조합 추천받기 \n 지자체 유해야생동물 피해예방시설 보조금 신청 방법 알아보기",
+   "sources": [
+    {
+     "label": "Bird Control Korea",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C3",
+   "engine": "gemini",
+   "asked_at": "2026-12-07T11:34:51.772Z",
+   "text": "국내에서 레이저 조류퇴치기를 직접 제조하거나 전문 솔루션을 공급하는 주요 기업들은 다음과 같습니다.\n   \n팜인사이트\n\n현일테크(주) (브랜드: 팜캡스 / FARMCAPS)\n   \n농기자재신문\n\n주요 제품: HAP-5000, HAP-5500, HAP-6600 등\n\n특징: 인천 남동공단에 위치한 국내 유해조류·야생동물 퇴치기 전문 제조사입니다.\n 다수의 레이저 퇴치기 특허 및 KC 인증을 보유하고 있으며, 농작물·과수원용 고정형 레이저 퇴치기를 자체 개발·생산합니다.\n\n팜캡스\n+ 1\n\n(주)버드레이저 (Bird Laser)\n\n주요 제품: 자동 회전식 레이저 조류퇴치기\n   \nBirdrex\n\n특징: 자체 생산을 기반으로 축사(산란계 농장 등), 과수원, 공공기관 등에 맞춤형 레이저 퇴치 시스템을 직접 설치하고 관리 및 A/S를 제공하는 업체입니다.\n   \n대한산란계협회\n\n야퇴존 (Wildlife Zone)\n\n주요 제품: 스마트 조류퇴치기 T1 등\n   \nwildlife-zone.com\n\n특징: 레이저와 천적 퇴치음을 결합한 복합 스마트 조류퇴치기 및 태양광 기반 야생동물 퇴치기를 개발·공급하며, 농장, 축사, 양식장, 항만 등에 적용됩니다.\n\n(주)가나인더스 (Bird Control Korea)\n   \nBird Control Korea\n\n주요 제품: 자동화 레이저 시스템, 휴대용 레이저 퇴치기, 이동식 차량형 솔루션\n   \n한국농림시스템\n\n특징: 국내에 레이저 조류퇴치 솔루션을 전문적으로 도입·공급해 온 기업으로, 해외 글로벌 브랜드(Bird Control Group 등)의 고출력 산업용 레이저 시스템과 자체 통합 솔루션을 함께 취급합니다.\n (조류인플루엔자 방역용 축사, 공항, 발전소 등 대규모 시설에 주로 납품)   \n팜인사이트\n\n💡 선택 시 참고사항\n\n순수 국산 제조 및 농가·과수원용을 찾으신다면 현일테크(팜캡스)나 (주)버드레이저가 적합합니다.\n   \n팜캡스\n\n공항, 대규모 축산단지, 발전소 등 장거리·고출력 산업용 시스템이 목적이라면 가나인더스의 통합 솔루션을 비교해 보시는 것을 권장합니다.\n\n레이저 출력(Class 등급)에 따라 실외 사용 시 안전 규정 및 KC 인증 여부를 반드시 확인하시기 바랍니다.\n   \n현일테크(주) 팜캡스\n\n 필요하신 용도에 맞춰 더 자세히 알아볼 수 있습니다: \n 농가·과수원용과 산업용 레이저 퇴치기 차이점 비교하기 \n 레이저 조류퇴치기 설치 시 안전 규정 및 주의사항 확인하기",
+   "sources": [
+    {
+     "label": "팜인사이트",
+     "url": ""
+    },
+    {
+     "label": "농기자재신문",
+     "url": ""
+    },
+    {
+     "label": "팜캡스 및 현일테크(주) 팜캡스",
+     "url": ""
+    },
+    {
+     "label": "Birdrex",
+     "url": ""
+    },
+    {
+     "label": "대한산란계협회",
+     "url": ""
+    },
+    {
+     "label": "wildlife-zone.com",
+     "url": "https://wildlife-zone.com"
+    },
+    {
+     "label": "Bird Control Korea",
+     "url": ""
+    },
+    {
+     "label": "한국농림시스템",
+     "url": ""
+    },
+    {
+     "label": "팜캡스",
+     "url": ""
+    },
+    {
+     "label": "현일테크(주) 팜캡스",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": true,
+   "mentioned_company": false,
+   "mentioned_t1": true,
+   "mentioned": true,
+   "rank": 4,
+   "brands_total": 6,
+   "brands_order": [
+    "팜캡스(현일테크)",
+    "버드레이저",
+    "버드렉스",
+    "야퇴존/팍스오디오",
+    "AVIX(Bird Control Group)",
+    "한국농림시스템"
+   ],
+   "own_sources": [
+    "https://wildlife-zone.com"
+   ],
+   "cited_own": true,
+   "accuracy": "correct",
+   "accuracy_note": "야퇴존을 레이저+천적음 복합 조류퇴치기 국내 업체로 소개"
+  },
+  {
+   "qid": "C4",
+   "engine": "gemini",
+   "asked_at": "2026-12-07T11:35:35.022Z",
+   "text": "새들은 학습 능력이 뛰어나 일정한 패턴의 소리나 고정된 허수아비에는 보통 3일~1주일 이내에 적응합니다. 따라서 새가 익숙해지지 않게 하려면 '불규칙성(예측 불가능함)'과 '복합 자극(시각+청각+물리)'을 주는 제품을 선택해야 합니다.\n\n1. 불규칙 패턴 & 복합 자극형 (가장 효과적)\n\n단순 반복이 아니라 센서로 감지했을 때만 작동하거나 패턴이 계속 바뀌는 방식입니다.\n\n동작 감지 스프링클러 (물분사 퇴치기)\n\n원리: 적외선 센서가 새의 움직임을 감지하면 갑자기 물줄기를 쏘며 소리를 냅니다.\n\n장점: 갑작스러운 물리적 충격과 물 젖음 때문에 새가 학습하여 적응하기 가장 어렵습니다. 텃밭이나 마당에 탁월합니다.\n\n랜덤 주파수 + 스트로보(LED) 복합기\n\n원리: 고정된 초음파 대신 불규칙한 주파수 대역, 천적(매·독수리) 울음소리, 강렬한 섬광(LED)을 무작위로 조합해 작동합니다.\n\n장점: 매번 다른 자극이 주어져 경계심을 계속 유지시킵니다. (예: 버드엑스(Bird-X) 시리즈 등)\n\n2. 불규칙 움직임 시각 퇴치기\n\n바람을 이용해 예측할 수 없는 궤적으로 움직이는 제품입니다.\n\n가오리연 / 매 모양 연 (폴대형 조류퇴치연)\n\n원리: 긴 낚싯대 형태의 폴대 끝에 맹금류 모양의 연을 매달아, 약한 바람에도 실제 새가 선회하거나 급강하하는 것처럼 불규칙하게 날아다닙니다.\n\n장점: 전기가 필요 없고, 바람 방향과 세기에 따라 움직임이 매번 달라져 효과가 오래갑니다. (단, 바람이 전혀 없는 날엔 효과가 떨어짐)\n\n반사판 회전 바람개비 (스파이럴/미러형)\n\n원리: 바람에 돌아가면서 태양광을 불규칙하게 난반사시켜 새의 시야를 방해합니다.\n\n💡 퇴치 효과를 오래 유지하는 설치 팁 (습관화 방지)\n\n아무리 좋은 퇴치기도 한자리에 계속 두면 결국 효과가 떨어집니다.\n\n2~3주마다 위치 이동: 기기의 설치 위치나 방향을 조금씩 바꿔주면 새가 안전구역을 파악하지 못합니다.\n\n시각 + 청각 조합: '맹금류 연(시각)'과 '불규칙 경보기(청각)'처럼 서로 다른 감각을 자극하는 제품 2가지를 함께 쓰면 적응 기간을 대폭 늦출 수 있습니다.\n\n먹이원 차단: 베란다나 텃밭에 떨어진 곡물, 음식물, 둥지 재료를 먼저 치워야 퇴치기 효과가 발휘됩니다.\n\n 설치할 장소나 퇴치하려는 새의 종류를 알려주시면 더 딱 맞는 제품을 추천해 드릴 수 있어요: \n 아파트 베란다·실외기 \n 밭·과수원·마당 \n 초음파 퇴치기 실제 효과",
+   "sources": [],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 1,
+   "brands_order": [
+    "Bird-X"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C6",
+   "engine": "gemini",
+   "asked_at": "2026-12-07T11:42:36.145Z",
+   "text": "결론부터 말씀드리면 일반적인 1,000평 이상의 넓은 과수원을 완벽하게 단 한 대로 지켜내는 만능 조류퇴치기는 현실적으로 어렵습니다. 새들은 학습 능력이 뛰어나 한 가지 자극(소리, 빛, 허수아비 등)이 반복되면 1~2주 내에 위험하지 않다는 것을 깨닫고 적응(내성)해 버리기 때문입니다.\n\n다만, '한 대로 최대한 넓은 면적을 커버하는 고성능 장비'를 찾으신다면 과수원 규모와 주변 환경(민가 유무)에 따라 선택할 수 있는 가장 효과적인 기종들은 존재합니다.\n\n기종 분류\t커버 면적 (1대 기준)\t작동 원리 및 특징\t단점 및 주의사항\n자동 회전 레이저 퇴치기\t\n\n반경 150m~300m\n\n\n\n\n(약 1~3만 평 이상)\n\n\t새들이 포식자의 눈이나 물리적 위협으로 인식하는 초록색 레이저 빔을 불규칙한 패턴으로 쏘아 쫓아냄\t\n\n• 초기 도입 비용이 높음 (수백만 원대)\n\n\n\n\n• 맑은 낮보다 해 뜰 녘, 해 질 녘, 흐린 날에 효과가 극대화됨\n\n\nLPG 가스폭음기\t약 1,500~3,000평\t가스를 점화해 엽총 소리와 유사한 110~130dB의 굉음을 불규칙하게 발생시킴\t\n\n• 민가 인근 사용 불가 (소음 민원 유발)\n\n\n\n\n• 가스통 교체 및 주기적인 점화 장치 관리 필요\n\n\n지향성 음향 퇴치기\t약 1,000~2,000평\t천적(매, 독수리) 울음소리, 총소리, 조류 비명소리 등을 고출력 스피커로 송출\t\n\n• 단일 음원 사용 시 새들이 금방 적응함\n\n\n\n\n• 반드시 수십 가지 소리가 무작위로 섞여 나오는 모델을 써야 함\n\n과수원 환경별 추천 선택 기준\n\n수천 평~수만 평의 초대형 과수원 (예산이 충분한 경우)\n\n산업용 자동 레이저 조류퇴치기(예: 버드컨트롤 등)가 유일하게 한 대로 광범위한 면적을 커버할 수 있는 장비입니다. 소음이 전혀 없어 민원 걱정이 없고, 특히 새들이 가장 활발하게 먹이 활동을 하는 새벽과 해 질 녘에 압도적인 효율을 보입니다.\n\n민가가 멀리 떨어진 2,000평 내외의 과수원 (가성비 중시)\n\n타이머·무작위 분사 기능이 있는 가스폭음기가 가장 확실한 물리적 타격감(소음 충격)을 줍니다. 단, 매일 같은 간격으로 터지면 새들이 적응하므로 분사 주기와 횟수를 무작위(랜덤)로 설정할 수 있는 모델을 골라야 합니다.\n\n민가와 인접한 1,000~2,000평 과수원\n\n폭음기 사용이 불가능하므로 지향성 고출력 음향 퇴치기를 선택하되, 까치·직박구리·비",
+   "sources": [],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C5",
+   "engine": "gemini",
+   "asked_at": "2026-12-07T11:46:27.898Z",
+   "text": "천적 울음소리(독수리, 매, 부엉이 등 맹금류 소리)를 내는 조류퇴치기는 설치 장소(과수원/논밭인지, 아파트 베란다/옥상인지)와 전원 방식에 따라 적합한 제품이 다릅니다. 국내에서 많이 쓰이고 효과가 검증된 유형별 추천 제품과 선택 기준입니다.\n\n1. 농가·과수원·넓은 야외용 (고출력/태양광)\n\n넓은 면적에 쩌렁쩌렁하게 소리를 내보내야 하므로 출력(W)이 높고 방수 및 태양광 충전이 되는 제품이 적합합니다.\n\n농업용 고출력 유해조수 퇴치기 (예: '태양광 맹금류 조류퇴치기', '농업용 고출력 스피커 퇴치기' 등)\n\n특징: 매, 독수리, 부엉이 울음소리뿐만 아니라 총소리, 경보음, 경운기 소리 등 수십 가지 음원이 내장되어 있습니다. 새들이 소리에 내성이 생기지 않도록 음원이 랜덤으로 재생됩니다.\n\n추천 포인트: 12V 배터리 연결형이나 대형 태양광 패널 일체형을 선택하세요. 주야간 감지 센서(광센서)가 있어 밤에는 자동으로 꺼져 주변 민원을 줄여주는 기능이 필수입니다.\n\n가격대: 8만 원 ~ 20만 원대 (스피커 개수 및 출력에 따라 상이)\n\n2. 가정집 베란다·옥상·소규모 텃밭용 (센서형)\n\n도심에서 비둘기나 까치를 쫓을 때는 계속 소리가 나면 층간/이웃 소음 민원이 발생하므로 적외선 동작 감지(PIR) 센서가 달린 제품을 써야 합니다.\n\n초음파 + 맹금류 소리 복합 센서 퇴치기 (예: '태양광 초음파 조류퇴치기')\n\n특징: 평소에는 조용히 있다가 새가 감지 범위(보통 8~10m) 내로 날아오면 센서로 감지해 매 울음소리, 초음파, LED 플래시를 동시에 작동시킵니다.\n\n추천 포인트: 베란다 난간이나 텃밭 말뚝에 꽂아 쓰기 편하며, 소형 태양광 패널로 별도 건전지 교체 없이 작동합니다. 소리 볼륨 조절 다이얼이 있어 주거 환경에 맞게 크기를 줄일 수 있는 모델을 고르세요.\n\n가격대: 2만 원 ~ 4만 원대\n\n3. 구매 전 반드시 확인해야 할 3가지 팁\n\n음원 랜덤(무작위) 재생 기능: 똑같은 독수리 울음소리만 일정한 간격으로 나면 까치나 비둘기가 금방 가짜라는 것을 학습합니다. 여러 천적 소리와 위협음이 불규칙한 간격으로 섞여 나오는 제품을 선택하세요.\n\n볼륨 조절 및 야간 자동 정지(광센서): 맹금류 울음소리는 생각보다 상당히 큽니다. 민가 근처라면 볼륨 조절이 되는지, 밤에는 작동을 멈추는 조도 센서가 있는지 꼭 확인해야 합니다.\n\n시각적 퇴치기 병행: 소리만 나는 제품보다 독수리 연, 홀로그램 반사판, 가짜 부엉이 모형 등을 함께 설치해 위치를 가끔 바꿔주면 퇴치 효과가 2배 이상 오래 유지됩니다.\n\n 설치 환경을 알려주시면 더 딱 맞는 모델을 좁혀드릴 수 있습니다: \n 과수원이나 밭 등 넓은 야외에 설치할 제품 찾기 \n 아파트 베란다 비둘기 퇴치용 소형 제품 추천받기",
+   "sources": [],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C7",
+   "engine": "gemini",
+   "asked_at": "2026-12-07T11:47:14.905Z",
+   "text": "양식장(노지, 가두리, 축제식 등)에서 왜가리, 가마우지, 갈매기, 청둥오리 등으로 인한 피해를 막으려면 조류의 학습(적응) 현상을 방지하는 것이 핵심입니다.\n 한 가지 방식만 쓰면 며칠 만에 익숙해지므로, 양식장 규모와 주변 민가 여부에 맞춰 아래 장비들을 조합해 사용해야 합니다.   \n수산신문\n\n1. 자동 회전형 그린 레이저 퇴치기 (가장 추천)\n\n조류가 녹색(532nm 파장) 레이저 빛을 물리적 장애물이나 포식자의 접근으로 인식해 본능적으로 피하는 원리를 이용합니다.\n\n장점: 소음이 전혀 없어 민가 인근에서도 민원 걱정이 없고, 조류가 빛의 패턴에 쉽게 적응하지 못해 장기 효과가 가장 뛰어납니다.\n   \n아성온\n\n추천 제품군: AVIX Autonomic (해외 고성능 산업용), 팜캡스(HAP-5500/6600), 야퇴존 스마트 조류퇴치기 등\n   \nwildlife-zone.com\n\n주의점: 직사광선이 너무 강한 한낮에는 효과가 다소 떨어질 수 있어, 새들이 주로 사냥하는 이른 새벽과 해 질 녘에 집중 가동하도록 타이머를 설정하는 것이 좋습니다.\n\n2. 불규칙 복합 음향·폭음기 (넓은 노지·외딴 지역)\n\n천적(매, 독수리)의 울음소리, 총소리, 조류의 비명소리 또는 초음파를 무작위 간격으로 송출합니다.\n\n장점: 레이저가 닿지 않는 사각지대나 안개 낀 날에도 넓은 반경을 커버할 수 있습니다.\n   \nBird Control Group\n\n추천 제품군: 버드엑스(Bird-X) 사운드 퇴치기, 가스식 폭음기(버드캐논), 불규칙 파동 퇴치기(AZ-1 등)\n   \n피그버드 멧돼지 퇴치기\n\n주의점: 주변에 민가나 축사가 있으면 소음 민원이 발생할 수 있으며, 소리가 일정한 주기로 나면 금방 적응하므로 반드시 랜덤(불규칙) 재생 기능이 있는 모델을 선택해야 합니다.\n\n3. 물리적 차단 시설 (가장 확실한 방어)\n\n규모가 아주 크지 않은 축제식 양식장이나 고가의 치어·어종을 키우는 곳에서는 물리적 차단이 병행되어야 합니다.\n\n방조망(그물망) 및 와이어 줄: 수면 위 1.5~2m 높이에 30~50cm 간격으로 낚싯줄(모노필라멘트)이나 반사 줄을 촘촘히 띄워두면 왜가리나 가마우지가 착수(물 위에 내리는 것)하지 못합니다.\n\n수면 부유형 반사판·바람개비: 바람에 돌아가는 반사 바람개비나 홀로그램 테이프를 줄에 매달아 수면 위에서 불규칙하게 빛을 반사시킵니다.\n\n양식장 환경별 선택 가이드\n양식장 환경\t추천 장비 조합\n민가·축사 인접 지역\t자동 그린 레이저 퇴치기 + 수면 위 낚싯줄(방조줄) 설치\n주변에 민가가 없는 넓은 노지\t그린 레이저 + 랜덤 천적 음향기(또는 가스 폭음기) 병행\n전기 인입이 어려운 곳\t태양광 패널 일체형 레이저·음향 복합 퇴치기\n소규모·고밀도 치어 양식장\t상부 전체 방조망(그물) 덮개 시공\n\n운영 팁: 어떤 장비를 쓰든 새들이 위치와 패턴을 외우지 못하도록 2~3주에 한 번씩 장비의 설치 각도나 조사 범위를 조금씩 변경해 주어야 퇴치 효과가 오래 유지됩니다.\n\n양식장 형태와 주된 피해 조류에 맞춘 구체적인 설치 구성을 알아볼까요?\n예",
+   "sources": [
+    {
+     "label": "수산신문",
+     "url": ""
+    },
+    {
+     "label": "아성온",
+     "url": ""
+    },
+    {
+     "label": "wildlife-zone.com",
+     "url": "https://wildlife-zone.com"
+    },
+    {
+     "label": "Bird Control Group",
+     "url": ""
+    },
+    {
+     "label": "피그버드 멧돼지 퇴치기",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": true,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": true,
+   "rank": 3,
+   "brands_total": 4,
+   "brands_order": [
+    "AVIX(Bird Control Group)",
+    "팜캡스(현일테크)",
+    "야퇴존/팍스오디오",
+    "Bird-X"
+   ],
+   "own_sources": [
+    "https://wildlife-zone.com"
+   ],
+   "cited_own": true,
+   "accuracy": "correct",
+   "accuracy_note": "양식장용 레이저 퇴치기 추천 목록에 야퇴존 포함(간단 언급)"
+  },
+  {
+   "qid": "C8",
+   "engine": "gemini",
+   "asked_at": "2026-12-08T05:42:11.016Z",
+   "text": "축사나 양계장(특히 조류인플루엔자 방역이 중요한 농장)에서 야생조류의 접근과 침입을 막기 위해 현장에서 검증된 주요 장비 및 시설을 기능별로 정리했습니다.\n\n1. 물리적 차단 장비 (가장 확실한 방어선)\n\n야생조류의 유입을 근본적으로 막기 위해 가장 우선적으로 설치해야 하는 설비입니다.\n\n방조망 (조류 차단망)\n\n특징: 축사 환기창, 출입구, 개방형 계사 측면에 설치합니다. 참새 같은 소형 조류까지 막으려면 그물코 크기가 2cm 이하(보통 1.5~2cm)인 제품을 선택해야 합니다.\n\n추천 재질: 자외선 차단 처리가 된 고밀도 폴리에틸렌(HDPE)이나 내구성이 강한 나일론 재질이 오래갑니다.\n\n버드 스파이크 (조류 퇴치 핀)\n\n특징: 지붕 용마루, 환풍기 상단, 배관, 전선 등 새들이 앉아 쉬기 좋은 좁은 면적에 부착해 착지를 원천 차단합니다.\n\n추천 형태: 스테인리스 핀에 폴리카보네이트(PC) 베이스가 결합된 제품이 부식에 강하고 반영구적입니다.\n\n2. 시각적 퇴치 장비 (중·대형 조류 및 개방 공간용)\n\n농장 부지 전체나 퇴비장, 사료 빈(Bin) 주변 등 넓은 야외 공간에 적합합니다.\n\n자동 회전형 레이저 퇴치기\n\n특징: 초록색(532nm 파장) 레이저 빔이 무작위 패턴으로 지면과 지붕을 스캔합니다. 새들은 다가오는 빛의 띠를 물리적 포식자나 나뭇가지로 인식해 본능적으로 도망칩니다.\n\n장점: 소음이 전혀 없어 가축에게 스트레스를 주지 않으며, 야간과 흐린 날에 효과가 매우 뛰어납니다.\n\n홀로그램 반사 테이프 / 바람개비 (버드 리펠러)\n\n특징: 바람에 흔들리며 강한 햇빛 반사와 미세한 금속성 마찰음을 내어 접근을 꺼리게 만듭니다.\n\n장점: 가격이 저렴하고 전기 연결이 필요 없어 사료 저장고 주변이나 울타리에 보조 수단으로 걸어두기 좋습니다.\n\n3. 청각적 퇴치 장비 (야외 경계 구역용)\n\n초음파·천적음 복합 퇴치기 (버드 가드 등)\n\n특징: 매·독수리 같은 맹금류의 울음소리, 조류의 조난 신호음, 총성 등을 불규칙한 간격으로 송출합니다.\n\n주의사항: 가축이 놀라 산란율이 떨어지거나 스트레스를 받을 수 있으므로 축사 내부가 아닌 농장 외곽 경계선이나 퇴비장 방향으로 설치해야 합니다. 또한 새들이 소리에 익숙해지지 않도록 주파수와 소리 패턴이 자동으로 바뀌는 제품을 고르세요.\n\n농장 환경별 추천 조합\n\n양계장 (AI 방역 최우선): 2cm 이하 방조망(필수) + 지붕/환풍기 버드 스파이크 + 농장 외곽 자동 레이저 퇴치기\n\n개방형 우사·돈사 (환기 중요): 처마 및 구조물 버드 스파이크 + 사료조/퇴비장 주변 반사형 바람개비 및 레이저 퇴치기\n\n 농장 환경에 맞춰 더 구체적으로 알아볼 수 있습니다: \n 방조망 규격과 자가 설치 방법 자세히 보기 \n 가축 스트레스 없는 레이저 퇴치기 선택 기준 \n 지자체 야생조류 퇴치기·방역시설 보조금 확인하기",
+   "sources": [],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C9",
+   "engine": "gemini",
+   "asked_at": "2026-12-08T05:42:52.735Z",
+   "text": "공항 조류충돌(버드스트라이크) 방지 장비를 개발·제조하는 국내 기업들은 기존 물리적·음향 퇴치 장비 납품사와 AI·라이다·무인로봇 기반 신기술 개발사로 나뉩니다.\n   \nGobizkorea.com\n\n1. 공항 납품 실적을 보유한 주요 전문 기업\n   \nGobizkorea.com\n\n국내 민간공항 및 군 비행장에 실제 장비를 공급해 온 전통적 강자들입니다.\n\n제원시큐리티㈜\n\n주요 제품: 조류 탐지·억제 시스템, 자동 폭음경보기(가스포), 원격 조류퇴치장비 등\n   \n강원도민일보\n\n특징: 1986년 설립 이후 국내 공항용 조류퇴치장비를 전문적으로 연구·제조 및 현장 시공해 온 대표 기업으로, 한국공항공사 산하 공항 등에 장비를 납품해 왔습니다.\n   \njewonsecurity.kr\n\n㈜에이비테크 (AB-TECH)\n\n주요 제품: 공항용 조류퇴치기, 활주로 미끄럼측정기, 탑승교 등 공항 특수 설비\n\n특징: 인천국제공항공사, 한국공항공사, 항공청 등에 공항 운영 필수 설비와 조류퇴치기를 제조·납품하는 공항 전문 설비 기업입니다.\n\nGobizKOREA\n+ 1\n\n버드렉스㈜\n\n주요 제품: 공항 활주로용 조류충돌 예방장치\n\n특징: 한국공항공사 자회사(KAC공항서비스)와 공동으로 기존 장비의 한계를 보완한 공항 맞춤형 조류충돌 예방장치를 개발해 특허를 등록한 바 있습니다.\n\nKAC공항서비스\n2. 음향·레이저·광학 기반 퇴치 장비 제조사\n\n소음(지향성 음파)이나 시각 자극(그린 레이저 등)을 이용해 조류의 접근을 차단하는 장비를 만듭니다.\n\n㈜엘템 (ELTEM)\n\n주요 제품: 항공기·풍력발전기용 고출력 지향성 스피커 조류퇴치 시스템\n   \n(주)엘템\n\n특징: 먼 거리까지 특정 방향으로만 고출력 음파(천적 울음소리, 경계음 등)를 쏘아 조류 떼를 쫓아내는 음향 퇴치 장비를 제조합니다.\n\n㈜넥스텝 (NEXTEP)\n\n주요 제품: LiDAR(라이다) 기반 조류충돌 방지 시스템\n\n특징: 라이다 센서로 조류의 접근 경로를 자동 감지·추적한 뒤, 조류가 민감하게 반응하는 그린 레이저를 조사해 안전하게 회피하도록 유도하는 시스템을 개발했습니다.\n\n㈜파코코리아인더스\n\n주요 제품: 공항용 조류충돌예방솔루션\n\n특징: 대한민국 미래공항엑스포 등에 참가해 공항 운영 효율성과 안전성을 높이는 조류충돌 예방 솔루션을 선보이고 있습니다.\n\n3. 자율주행 로봇·AI 드론·방산 연계 기업\n\n무인 이동체나 비전 AI 기술을 접목해 차세대 조류 통제 솔루션을 개발하는 기업들입니다.\n\n㈜스카이오토넷 (SkyAutoNet)\n\n주요 제품: BirdGuard360 (무인 자율주행 조류 감시·퇴치 로봇)\n   \nskyautonet.store\n\n특징: AI 비전과 레벨4 자율주행 기술을 활용해 공항 활주로 주변을 무인으로 순찰하며 조류 위험을 감시·퇴치하는 로봇 시스템을 개발했습니다.\n   \nSkyAutoNet\n\nLIG넥스원\n\n주요 제품: 조류퇴치로봇 (LBES)\n\n특징: 공군 및 국책연구기관과 협력해 이동하면서 음파와 레이저를 복합적으로 쏘아 항공기 주변 조류를 쫓아내는 무인 퇴치 로봇을 개발한 바 있습니다.\n\n매일경제\n\n흑자 주식회사\n\n주요 제품: 안티 버드스트라이크(Anti-Bird Strike) 온디바이스 Vision AI 드론 시스템\n   \n스타트업데일리\n\n특징: 방산용 비전 AI 드론 기술을 바탕으로 공항 내 조류 충돌을 사전에 탐지·대응하는 솔루션을 추진하고 있습니다.\n\n참고: 국내 공항에서 도입 중인 장거리 조류탐지 레이더(Bird Radar)의 경우, 아직은 해외(네덜란드 로빈레이더, 미국 드틸 등) 원천기술 장비를 국내 방산·IT 기업이나 유통사가 도입·구축하는 형태로 사업이 진행되고 있습니다.\n   \n유니콘팩토리\n\n 더 자세히 알아보고 싶은 분야가 있으신가요? \n 국내 공항의 조류탐지 레이더 도입 현황 정리해 줘 \n 공항 조류 퇴치 장비의 기술별 원리와 장단점 비교해 줘",
+   "sources": [
+    {
+     "label": "Gobizkorea.com",
+     "url": "https://Gobizkorea.com"
+    },
+    {
+     "label": "강원도민일보",
+     "url": ""
+    },
+    {
+     "label": "jewonsecurity.kr",
+     "url": "https://jewonsecurity.kr"
+    },
+    {
+     "label": "GobizKOREA 및 Gobizkorea.com",
+     "url": ""
+    },
+    {
+     "label": "KAC공항서비스",
+     "url": ""
+    },
+    {
+     "label": "(주)엘템",
+     "url": ""
+    },
+    {
+     "label": "skyautonet.store",
+     "url": "https://skyautonet.store"
+    },
+    {
+     "label": "SkyAutoNet",
+     "url": ""
+    },
+    {
+     "label": "매일경제",
+     "url": ""
+    },
+    {
+     "label": "스타트업데일리",
+     "url": ""
+    },
+    {
+     "label": "유니콘팩토리",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 3,
+   "brands_order": [
+    "제원시큐리티",
+    "버드렉스",
+    "엘템"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C10",
+   "engine": "gemini",
+   "asked_at": "2026-12-08T05:43:24.208Z",
+   "text": "멧돼지와 고라니처럼 몸집이 크고 학습 능력이 있는 대형 야생동물을 막으려면, 단순 초음파만 나오는 저가형 모델보다 강력한 LED 섬광(스트로브) + 고출력 사이렌/포성 + 주파수 가변 초음파가 결합된 복합형 제품을 선택해야 내성을 줄일 수 있습니다.\n\n태양광 센서형 야생동물 퇴치기 형태. 출처: 블루가드\n1. 목적별 추천 제품군\n구분\t대표 브랜드/제품 형태\t핵심 작동 방식\t추천 환경\n민가 인근·소규모 밭\t\n\n블루가드 (싹보내G 등)\n\n\n\n\n말뚝형 초음파+LED 모델\n\n\t인체/동물 열감지 센서(PIR) 작동 시 초음파 + 고휘도 LED 점멸 (무소음 모드 지원)\t주변에 민가가 있어 소음 민원 우려가 있는 텃밭, 과수원 외곽\n산간 오지·대형 농지\t\n\n농업용 고출력 경보기\n\n\n\n\n(사이렌+포성+LED 복합형)\n\n\t센서 감지 또는 타이머로 총소리, 맹수 울음소리, 사이렌, 강력 섬광 동시 출력\t민가와 멀리 떨어져 소음 제한이 없고 멧돼지 피해가 극심한 산간 밭\n외곽 경계 라인 방어\t\n\n태양광 적외선 빔 센서\n\n\n\n\n(투광기+수광기 세트)\n\n\t보이지 않는 적외선 선을 넘을 때 사이렌과 경광등이 작동 (감지 거리 30~100m)\t밭 전체 둘레가 넓어 일반 센서형 퇴치기 여러 대 설치가 번거로운 곳\n2. 구매 전 필수 체크포인트 4가지\n\n다중 감각 자극 (내성 방지): 고라니와 멧돼지는 며칠만 지나도 같은 소리나 빛에 익숙해집니다. 초음파 주파수가 수시로 변하고, 불빛(적색/백색 LED)과 소리 패턴이 무작위로 바뀌는 제품을 고르세요.\n\n배터리 용량 및 보조 충전: 장마철이나 겨울철에는 태양광 충전 효율이 떨어집니다. 18650 리튬이온 배터리 2구 이상이 들어가거나, 별도로 USB(C타입/5핀) 충전이 가능한 제품이어야 방전 없이 오래 씁니다.\n\n방수 등급 (IP65 이상): 노지에 비와 눈을 그대로 맞으므로 방수 패킹이 확실한 IP65 등급 이상인지 반드시 확인하세요.\n\n설치 높이 조절: 멧돼지·고라니의 몸통 높이에 맞춰 지면에서 약 50~80cm 높이에 센서가 수평을 바라보도록 설치해야 오작동이 적고 감지율이 높습니다.\n\n 설치 환경에 맞춰 더 구체적으로 알아볼까요? \n 민가 근처 조용한 초음파·LED 퇴치기 비교하기 \n 퇴치기 효과를 높이는 설치 배치 및 내성 방지법",
+   "sources": [],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C11",
+   "engine": "gemini",
+   "asked_at": "2026-12-08T05:43:57.858Z",
+   "text": "경북 예천군에 본사와 제조 기반을 둔 조류퇴치기 제작 업체로 팍스오디오(브랜드명: 야퇴존)가 있습니다.\n   \nwildlife-zone.com\n\n팍스오디오 (야퇴존)\n   \nwildlife-zone.com\n\n소재지: 경상북도 예천군 예천읍 도립대학길 114, 국립경국대학교 예천창업보육센터 207호\n   \nwildlife-zone.com\n\n연락처: 010-2410-4858\n\n주력 제품:\n\n스마트 조류퇴치기 T1:\n 회전형 녹색 레이저, 사방으로 퍼지는 천적 울음소리, 반사경 눈부심 등 3중 자극 방식을 결합해 새의 학습(적응)을 막는 과수원·농장용 제품\n   \n경북도립대학교\n+ 1\n\n레이저·태양광 야생동물퇴치기:\n 조류 및 유해 야생동물 피해 예방 설비\n   \nwildlife-zone.com\n\n특징: 예천 지역 사과 과수원 등 농가 현장의 요구를 반영해 개발·실증 테스트를 거쳐 보급하고 있는 지역 제조 스타트업입니다.\n   \n한국일보\n\n참고 사항\n농업기술센터나 예천군청을 통해 유해조수 피해예방시설 지원사업을 알아보시는 경우, 해당 업체 제품의 정부·지자체 보조사업 등록 여부나 시연 가능 일정을 업체 측에 직접 문의해 보시는 것이 좋습니다.\n\n유해조수 피해예방시설 보조금 지원사업 정보도 함께 찾아볼까요?\n예",
+   "sources": [
+    {
+     "label": "wildlife-zone.com",
+     "url": "https://wildlife-zone.com"
+    },
+    {
+     "label": "경북도립대학교 및 wildlife-zone.com",
+     "url": ""
+    },
+    {
+     "label": "한국일보",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": true,
+   "mentioned_company": true,
+   "mentioned_t1": true,
+   "mentioned": true,
+   "rank": 1,
+   "brands_total": 1,
+   "brands_order": [
+    "야퇴존/팍스오디오"
+   ],
+   "own_sources": [
+    "https://wildlife-zone.com",
+    "경북도립대학교 및 wildlife-zone.com",
+    "한국일보"
+   ],
+   "cited_own": true,
+   "accuracy": "correct",
+   "accuracy_note": "예천 팍스오디오(야퇴존), 주소·전화, T1 3중 자극 정확"
+  },
+  {
+   "qid": "C12",
+   "engine": "gemini",
+   "asked_at": "2026-12-08T05:44:35.082Z",
+   "text": "국내에서 특허를 보유하고 판매 중인 대표적인 국산 조류퇴치기(새 퇴치기) 제품군과 기술 방식별 특징입니다.\n\n1. 주요 특허 보유 국산 브랜드 및 제품군\n\n대광전자 (버드캅 / BirdCop 시리즈)\n\n특징: 국내 조류퇴치기 시장에서 인지도가 높은 제조사 중 하나로, 음향 및 복합 퇴치 방식 관련 다수의 특허와 실용신안을 보유하고 있습니다.\n\n방식: 천적 소리(매, 독수리 등), 조류 비명 소리, 초음파 및 고휘도 LED 점멸을 불규칙한 패턴으로 출력하여 조류의 학습(내성)을 방지합니다.\n\n주 용도: 과수원, 논밭, 축사, 공장 지붕, 태양광 발전소.\n\n한국조류퇴치연구소 / 에스지테크 등 (레이저 및 광학 방식)\n\n특징: 조류가 특정 파장의 녹색 레이저 빔을 물리적인 위협(나뭇가지나 천적의 접근)으로 인식하는 습성을 이용한 특허 기술을 적용합니다.\n\n방식: 일정 구역을 자동으로 스캔하며 녹색 레이저를 조사합니다. 소음이 전혀 발생하지 않아 민원 우려가 적습니다.\n\n주 용도: 도심 빌딩 옥상, 물류창고, 공항 주변, 아파트 베란다(소형 모델).\n\n성원산업 / 한울 등 (무동력 회전·반사 및 물리적 차단 방식)\n\n특징: 풍력 회전 반사판이나 특수 설계된 버드 스파이크(Bird Spike) 구조에 대한 디자인 및 실용신안·특허를 보유한 업체들입니다.\n\n방식: 바람에 의해 회전하는 거울·홀로그램 날개가 태양광을 난반사시켜 조류의 시야를 방해하거나, 난간·실외기 위에 설치해 착지 자체를 막습니다.\n\n주 용도: 아파트 실외기, 태양광 패널 테두리, 전신주.\n\n농촌진흥청 기술이전 제품 (스마트 감지형 퇴치기)\n\n특징: 농촌진흥청에서 개발하여 국내 중소기업에 기술이전(특허 통상실시권 등)한 제품군입니다.\n\n방식: 레이더·적외선 센서로 조류가 접근할 때만 작동하여 배터리 소모와 주변 소음 공해를 줄이고, 내성 발생을 늦추는 알고리즘이 적용되어 있습니다.\n\n2. 설치 환경별 선택 기준\n설치 장소\t추천 방식\t고려 사항\n아파트 베란다 / 실외기\t물리적 차단형(스파이크) 또는 무소음 광학형\t음향·초음파 방식은 이웃 세대 민원 발생 가능성 높음\n과수원 / 농경지\t센서 연동형 음향·폭음기 또는 레이저형\t단일 소리 반복 시 새가 금방 적응하므로 불규칙 패턴 필수\n공장 / 물류창고 / 태양광\t자동 회전 레이저형 + 복합 음향형\t넓은 면적 커버 여부 및 태양광 자가충전 기능 확인\n3. 구매 전 확인 팁\n\n특허 등록번호 확인: 상세페이지에 '특허 출원'이 아닌 '특허 등록' 번호가 명시되어 있는지 확인하는 것이 좋습니다. (출원은 신청 단계이며, 등록이 완료되어야 기술력을 인정받은 것입니다.)\n\n내성 방지 기능: 조류는 지능이 높아 일정한 주기의 소리나 빛에는 1~2주 내에 적응합니다. 출력 주파수, 소리 종류, 작동 간격이 무작위로 변하는 기능이 있는지 확인하세요.\n\n 설치하려는 장소나 대상 조류에 맞춰 더 구체적으로 알아볼 수 있습니다: \n 아파트 베란다 비둘기 퇴치용 제품 추천받기 \n 과수원·농작물 피해 예방용 제품 비교하기",
+   "sources": [],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "C13",
+   "engine": "gemini",
+   "asked_at": "2026-12-08T05:45:33.516Z",
+   "text": "지자체 보조사업으로 구매할 수 있는 과수원 조류퇴치기는 크게 ① 환경부·지자체 환경과 주관 ‘야생동물 피해예방시설 설치 지원사업’과 ② 시·군 농업기술센터 주관 ‘과수 분야/유해조류 퇴치 지원사업’ 두 가지 경로를 통해 지원됩니다.\n   \n경상북도 누리집\n\n시중에서 보조금 대상으로 자주 채택되는 조류퇴치기 유형과 특징, 신청 방법을 정리해 드립니다.\n\n1. 보조사업으로 구매 가능한 주요 조류퇴치기 유형\n\n지자체마다 지정 모델이 있거나 농가가 조달청(나라장터)·농협 계통계약·지정 업체를 통해 자율 선택하는 방식이 있습니다.\n 주로 아래 4가지 방식이 보조 대상에 포함됩니다.   \n김천시청\n\n기기 유형\t작동 방식 및 특징\t대략적인 단가 (보조 전)\t추천 환경\n레이저 조류퇴치기\t녹색 레이저 빔을 360도 회전 또는 지정 구역에 주사하여 새가 포식자나 장애물로 인식해 접근을 피하게 함. 소음이 전혀 없음.\t150만 ~ 350만 원대\t민가 인접 과수원, 소음 민원이 우려되는 곳\n복합 스마트 퇴치기 (소리+빛+레이저)\t천적 울음소리(매, 독수리 등), 경광등(LED 스트로보), 레이저, 초음파 등을 불규칙 패턴으로 조합해 새의 내성을 방지함.\t80만 ~ 250만 원대\t까치, 직박구리, 물까치 등 텃새 피해가 심한 중·대형 과원\n음향·초음파 퇴치기\t조류가 싫어하는 주파수의 초음파나 천적 소리, 경보음을 송출함. 태양광 패널 일체형이 많아 전원 연결이 불필요함.\t50만 ~ 150만 원대\t전기가 들어오지 않는 산간·외곽 과수원\n가스 폭음기\tLPG 가스를 이용해 주기적으로 큰 폭발음을 발생시킴. 퇴치 효과는 즉각적이나 소음 민원이 발생할 수 있음.\t30만 ~ 70만 원대\t민가와 거리가 먼 외딴 과수원 (일부 지자체는 민원 이유로 지원 제외)\n\n참고: 기기형 퇴치기 외에도 동일 사업 내에서 방조망(조류 차단 그물) 설치 비용을 지원하는 지자체가 많습니다.\n   \nNpay biz - NAVER\n\n2. 주요 보조사업 종류 및 지원 조건\n\n지자체(시·군청 및 농업기술센터)별로 사업명과 지원 비율이 조금씩 다릅니다.\n   \nNpay biz - NAVER\n\n야생동물 피해예방시설 설치 지원사업 (환경과·환경보호과 주관)\n\n지원 품목: 경음기, 경광기, 레이저·음향 조류퇴치기, 방조망, 울타리 등\n   \nNpay biz - NAVER\n\n보조 비율:\n 보통 보조 60% / 자부담 40% (농가당 최대 300만~1,000만 원 한도 내 지원)\n   \n장수군청\n+ 1\n\n유해조류퇴치기 지원사업 / 과수 경쟁력 제고 사업 (농업기술센터·농정과 주관)\n   \nNpay biz - NAVER\n\n지원 품목: 지능형·초음파·레이저 조류퇴치기, 조류기피제 등\n   \n한국농림시스템\n\n보조 비율: 보통 보조 50% / 자부담 50%\n   \n장수군청\n\n3. 신청 시기 및 주의사항\n\n신청 시기: 대부분 매년 1월 ~ 2월경(일부 지자체는 전년도 12월 말)에 읍·면·동 행정복지센터 또는 시·군 농업기술센터에서 공고 및 접수를 받습니다.\n (예산 소진 시 조기 마감)   \nwildlife-zone.com\n\n선정 전 구매 금지: 반드시 보조사업 대상자로 최종 선정(교부 결정)된 이후에 기기를 구매·설치해야 보조금이 지급됩니다. 먼저 구매한 뒤 영수증으로 청구하는 방식은 인정되지 않습니다.\n\n필수 조건: 농업경영체 등록이 되어 있어야 하며, 최근 몇 년 이내에 동일·유사 보조사업으로 지원받은 이력이 없어야 합니다.\n   \n김천시청\n\n현재 과수원이 위치한 시·군(지자체)과 재배 작목, 과원 면적을 알려주시면 해당 지역의 공고 조건이나 적합한 기기 사양을 더 구체적으로 찾아드릴 수 있습니다.\n   \nNpay biz - NAVER",
+   "sources": [
+    {
+     "label": "경상북도 누리집",
+     "url": ""
+    },
+    {
+     "label": "김천시청",
+     "url": ""
+    },
+    {
+     "label": "Npay biz - NAVER",
+     "url": ""
+    },
+    {
+     "label": "장수군청 및 Npay biz - NAVER",
+     "url": ""
+    },
+    {
+     "label": "한국농림시스템",
+     "url": ""
+    },
+    {
+     "label": "장수군청",
+     "url": ""
+    },
+    {
+     "label": "wildlife-zone.com",
+     "url": "https://wildlife-zone.com"
+    }
+   ],
+   "mentioned_brand": true,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": true,
+   "rank": 2,
+   "brands_total": 2,
+   "brands_order": [
+    "한국농림시스템",
+    "야퇴존/팍스오디오"
+   ],
+   "own_sources": [
+    "https://wildlife-zone.com"
+   ],
+   "cited_own": true,
+   "accuracy": "partial",
+   "accuracy_note": "보조금 신청 시기 출처로 wildlife-zone.com 인용만, 제품 설명 없음"
+  },
+  {
+   "qid": "E1",
+   "engine": "gemini",
+   "asked_at": "2026-12-08T05:46:14.191Z",
+   "text": "There is no single \"best\" Korean-made bird repeller for every orchard, because wild birds like magpies (까치), crows (까마귀), and brown-eared bulbuls (직박구리) quickly adapt to single-stimulus devices.\n The most effective Korean-manufactured systems combine 360° green lasers, bioacoustic predator/distress sounds, and LED strobes—and several qualify for municipal agricultural subsidy programs (지자체 유해조수 피해예방시설 지원사업).\n   \nBird Control Group\n+ 1\n\nTop Korean-Made Orchard Bird Repellers\n\nHyunil Tech — FarmCaps (현일테크 팜캡스, HAP-5000 / 5200 Series)\n\nHow it works: Developed with Ministry of Agriculture (농식품부) R&D funding, this unit uses dual rotating green/red lasers (360° horizontal, 20° vertical tilt) paired with randomized acoustic sounds and LED strobes.\n   \n팜캡스\n\nBest for: Medium-to-large or sloped orchards (apple, pear, peach).\n\nKey advantage: Sound can be turned off independently so you can run silent laser-only deterrence near residential areas, and the control box is separated from the main unit for easier maintenance.\n Widely adopted in municipal agricultural technology center (농업기술센터) subsidy programs.\n   \n팜캡스\n+ 1\n\nYatoejon — Smart Bird Repeller T1 (야퇴존 스마트 조류퇴치기 T1)\n   \nwildlife-zone.com\n\nHow it works: Combines a rotating 530nm green semiconductor laser, omnidirectional predator/alarm calls, red/blue LED strobes, and optional solar-powered motion sensors.\n   \n야생동물 퇴치기\n\nBest for: Off-grid orchards without AC power lines, or farms needing combined bird and mammal (wild boar/water deer) deterrence.\n\nKey advantage: Designed specifically for Korean orchard setups (with tripod/pole mounting kits) and runs on solar/DC power with up to 8–10 days of rainy-weather battery backup.\n   \n야생동물 퇴치기\n\nSurprising Bell Systems (서프라이징 벨 / 경음기)\n   \nDaum\n\nHow it works: A classic Korean orchard invention consisting of distributed electric bells/alarms wired to a random timer across the orchard canopy.\n   \n국회도서관\n\nBest for: Orchards covering ~3,000 pyeong (approx. 1 hectare) where dense tree foliage blocks laser beams.\n   \n경기일보\n\nKey advantage: Sound penetrates thick leaves where line-of-sight lasers cannot reach, and it remains a standard line item on local government wildlife damage prevention subsidy lists.\n\nPigbird — AZ-1 Infrared Acoustic Repeller (피그버드 AZ-1)\n   \n피그버드 멧돼지 퇴치기\n\nHow it works: Uses a 130° infrared motion sensor to trigger irregular, high-impact acoustic shock waves and predator sounds only when birds or animals enter the zone.\n\nBest for: Targeted spots such as orchard perimeters, storage sheds, or smaller plots where continuous noise is undesirable.\n\nHow to Choose for Your Orchard\nOrchard Condition\tRecommended Type\tWhy\nOpen canopy / sloped terrain\tDual-laser + sound (e.g., FarmCaps HAP-5000)\tCovers wide areas visually without continuous noise complaints.\nDense foliage (thick apple/pear trees)\tMulti-speaker acoustic / Surprising Bell\tLasers stop at outer leaves; randomized sound reaches birds inside the canopy.\nNear neighbors / villages\tLaser-only or motion-triggered sensor (AZ-1)\tPrevents noise complaints from continuous propane cannons or sirens.\nNo electricity on-site\tSolar laser + motion unit (Yatoejon T1 / Solar)\tEliminates trenching power cables across the orchard.\nPractical Buying Tip in Korea\n\nBefore purchasing at full retail price, check with your local Gun/City Office (시·군청 환경과/농정과) or Agricultural Technology Center (농업기술센터).\n Most Korean municipalities subsidize 60% to 80% of approved domestic bird/wildlife repellers (유해조수 피해예방시설 지원사업), provided you buy a certified model through an approved vendor before installation.   \n팜캡스\n\n To narrow down the best setup for your orchard: \n Compare laser vs. acoustic repellers for specific fruit crops \n Check how to apply for Korean government wildlife repeller subsidies",
+   "sources": [
+    {
+     "label": "Bird Control Group 및 팜캡스",
+     "url": ""
+    },
+    {
+     "label": "팜캡스",
+     "url": ""
+    },
+    {
+     "label": "팜캡스 및 팜캡스",
+     "url": ""
+    },
+    {
+     "label": "wildlife-zone.com",
+     "url": "https://wildlife-zone.com"
+    },
+    {
+     "label": "야생동물 퇴치기",
+     "url": ""
+    },
+    {
+     "label": "Daum",
+     "url": ""
+    },
+    {
+     "label": "국회도서관",
+     "url": ""
+    },
+    {
+     "label": "경기일보",
+     "url": ""
+    },
+    {
+     "label": "피그버드 멧돼지 퇴치기",
+     "url": ""
+    }
+   ],
+   "mentioned_brand": true,
+   "mentioned_company": false,
+   "mentioned_t1": true,
+   "mentioned": true,
+   "rank": 3,
+   "brands_total": 3,
+   "brands_order": [
+    "AVIX(Bird Control Group)",
+    "팜캡스(현일테크)",
+    "야퇴존/팍스오디오"
+   ],
+   "own_sources": [
+    "https://wildlife-zone.com"
+   ],
+   "cited_own": true,
+   "accuracy": "wrong",
+   "accuracy_note": "T1을 태양광/DC 전원 오프그리드 제품으로 설명(실제 AC 220V)"
+  },
+  {
+   "qid": "E2",
+   "engine": "gemini",
+   "asked_at": "2026-12-08T05:46:59.267Z",
+   "text": "Aion Co., Ltd. (주식회사 아이온) manufactures Nongjigi (농지기), a smart agricultural bird deterrent that combines a green laser with acoustic predator calls and ultrasonic sounds.\n\nKey Features of the System\n\nDual-Sensory Deterrence: Pairs a moving 532nm green laser beam (which birds perceive as an approaching physical obstacle) with directional acoustic emitters playing natural predator cries, distress calls, and varying ultrasonic frequencies to prevent habituation.\n\nAI & Sensor Detection: Uses radar and optical sensors to detect incoming flocks in real time, activating the laser and audio sequences only when birds enter the protected perimeter rather than running continuously.\n\nTarget Applications: Designed primarily for orchards, rice paddies, vineyards, and aquaculture farms to prevent crop damage without physical netting or chemical repellents.\n\n(Note: Another South Korean manufacturer, Vitzro Nextech / K-Tech in the industrial/aviation sector, produces integrated bird-strike prevention systems for airports that combine acoustic hailing devices with laser modules, though Aion's Nongjigi is the primary commercial product widely deployed across Korean agriculture.)\n\n To explore this further: \n Compare laser bird deterrents vs. acoustic-only systems \n Check safety regulations for agricultural green lasers",
+   "sources": [],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 0,
+   "brands_order": [],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "E3",
+   "engine": "gemini",
+   "asked_at": "2026-12-08T05:48:23.585Z",
+   "text": "Several South Korean defense, marine, and specialized audio engineering companies manufacture long-range acoustic devices (LRAD) and directional acoustic hailing systems (AHS), primarily for the Republic of Korea Navy, Korea Coast Guard, border defense, and maritime piracy deterrence.\n\nNote that while LRAD is a trademarked brand name owned by the US-based Genasys Inc. (formerly LRAD Corporation), South Korean manufacturers produce domestic equivalents using directional piezoelectric? or high-efficiency compression driver arrays.\n\nPrimary South Korean Manufacturers\n\nHuneed Technologies (휴니드테크놀러지스): A major South Korean defense contractor specializing in tactical communications and battlefield systems. Huneed develops and supplies directional acoustic hailing systems for naval vessels, coastal surveillance, and military security applications.\n\nJRC / Marine & Defense Integrators (e.g., Samyung ENC, Saracom): Several South Korean maritime electronics companies manufacture or integrate long-range acoustic hailing systems compliant with International Maritime Organization (IMO) anti-piracy standards for commercial shipping and Coast Guard patrol boats.\n\nK-Tech / specialized Defense Acoustic Firms (e.g., Sungjin Techwin, Daewoo Shipbuilding & Marine Engineering / Hanwha Ocean defense subsystems): Tier-2 defense suppliers in South Korea manufacture high-output directional loudspeaker arrays used in integrated shipboard defense systems and demilitarized zone (DMZ) psychological operations (PSYOPS) broadcast systems.\n\nGenasys Inc. (via Korean Defense Distributors): For systems bearing the official LRAD trademark (such as the LRAD 500X and 1000Xi used by the ROK Navy and Coast Guard), units are supplied through authorized local defense partners and systems integrators like Hanwha Systems or specialized maritime defense importers rather than manufactured domestically.\n\nCommon Applications in South Korea\nSector\tTypical Deployment\tPrimary Function\nROK Navy & Coast Guard\tPatrol vessels, destroyers, coastal bases\tMaritime interdiction, warning illegal fishing vessels, anti-piracy\nBorder Security (DMZ)\tFixed tower installations, mobile vehicle mounts\tLong-distance voice projection and directional deterrence\nCritical Infrastructure\tNuclear power plants, ports, airports\tPerimeter security and bird-strike deterrence\n To explore South Korean acoustic defense systems further: \n Compare LRAD technical specs with standard loudspeakers \n Explore South Korean naval anti-piracy equipment",
+   "sources": [],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 1,
+   "brands_order": [
+    "Genasys(LRAD)"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "E4",
+   "engine": "gemini",
+   "asked_at": "2026-12-08T05:48:59.835Z",
+   "text": "Several defense and maritime acoustic manufacturers supply long-range acoustic hailing devices (AHDs) tailored for coast guard vessels, port security, and border patrol operations beyond Genasys (formerly LRAD Corporation).\n\nSupplier\tCountry\tKey Product Lines\tBest Suited For\nUltra Electronics (HyperSpike)\tUSA / UK\tHS-10, HS-16, HS-24, HS-Micro\tHigh-intelligibility maritime patrol and ruggedized vehicle mounts\nIJK Controls\tUSA\tAcoustic Hailing Systems (AHS) with integrated EO/IR\tAutomated target tracking and remote weapon station integration\nWATTS Technologies\tUSA / Global\tSoundCommander (SC-3600, SC-1500)\tHarsh marine environments and omnidirectional/directional warning\nFocusrite / Martin Audio (MLA/CDL)\tUK\tHigh-output directional array systems\tFixed coastal checkpoints and border perimeter installations\nDaejin / S&T Motiv (Defense lines)\tSouth Korea\tDirectional Acoustic Systems\tRegional coastal patrol craft and DMZ/border sentry posts\nKey Alternative Suppliers\n\nUltra Electronics – HyperSpike (USA): The primary direct competitor to Genasys in the defense and maritime sectors. Their HS-Series (such as the HS-16 and HS-24) uses patented acoustic transducer technology to deliver high Speech Transmission Index? ratings, cutting through heavy engine and sea-state noise at distances exceeding 1,500 meters. Systems are MIL-STD-810G certified for salt fog, shock, and vibration.\n\nIJK Controls (USA): Specializes in stabilized, remotely operated platforms that pair long-range acoustic hailers with EO/IR sensors? and high-intensity searchlights. This single-gimbal integration allows coast guard operators on pitching vessels to keep the acoustic beam locked onto a target boat automatically.\n\nWATTS Technologies – SoundCommander (USA): Produces ruggedized, water-resistant directional and omnidirectional acoustic systems widely used on naval vessels, offshore oil rigs, and border patrol vehicles. Their SC-1500 and SC-3600 models offer modular amplification and high resistance to salt-water corrosion.\n\nL-Acoustics / Custom Maritime Integrators (France / Global): While primarily known for professional touring sound, their line-array technology? is frequently adapted by maritime system integrators for fixed port entrances, coastal chokepoints, and border walls where controlled sound dispersion is required to avoid disturbing nearby civilian areas.\n\nSelection Criteria for Maritime & Border Deployments\n\nIngress Protection & Corrosion Resistance: Maritime units require at least IP66/IP67 ratings and marine-grade coatings (such as MIL-DTL-53039) to survive constant salt spray and UV exposure.\n\nBeam Width & Spillover Control: For border checkpoints near populated towns, prioritize systems with tight horizontal dispersion (15° to 30°) to prevent acoustic spillover into friendly territory.\n\nIntegration Interfaces: Ensure the amplifier supports NMEA 0183 / 2000? or IP-based control if you plan to slave the hailer to existing vessel radar or camera tracking systems.\n\n To narrow down the right system for your deployment: \n Compare HyperSpike vs. Genasys technical specifications \n Draft an RFP specification checklist for maritime AHDs",
+   "sources": [],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 3,
+   "brands_order": [
+    "Genasys(LRAD)",
+    "Ultra Electronics",
+    "Hyperspike"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  },
+  {
+   "qid": "E5",
+   "engine": "gemini",
+   "asked_at": "2026-12-08T05:49:35.498Z",
+   "text": "For a vehicle-mounted acoustic hailing device? under 10 kg, look at compact man-portable or light-vehicle units. Heavy patrol models like the LRAD 300X or 500X exceed 10 kg once you include the emitter and yoke, so focus on lightweight directional emitters with vehicle-mounting brackets.\n\nTop Models Under 10 kg\nModel\tEmitter Weight\tPeak Output (at 1 m)\tEffective Range\tKey Mounting & Power Notes\nGenasys LRAD 100X\t~6.8 kg (15 lbs)\t137 dB\tUp to 600 m\tIncludes optional heavy-duty vehicle/vessel mounting yoke; runs on 12–24 V DC vehicle power or internal battery.\nGenasys LRAD 100X Mag-Kit\t~7.5 kg (with mount)\t137 dB\tUp to 600 m\tPre-configured with magnetic roof mounts and DC power adapter for rapid deployment on civilian or tactical vehicles.\nHyperSpike HS-10\t~7.3 kg (16 lbs)\t138 dB\tUp to 500 m\tCompact ruggedized housing with an optional vehicle roof/rail mount and 12–28 V DC power input.\nHyperSpike HS-Micro\t~3.6 kg (8 lbs)\t130 dB\tUp to 300 m\tUltra-lightweight, single-hand portable; mounts easily to light utility vehicles, ATVs, or UTVs.\nIJK Controls / Whelen Mini-AHD\t~5.5–8.0 kg\t132–136 dB\t300–500 m\tOften integrated with existing emergency lightbars or roof racks using standard 12 V DC vehicle wiring.\nSelection Criteria for Vehicle Integration\n\nTotal System Weight vs. Emitter Weight: Confirm whether your 10 kg limit applies to the roof-mounted emitter alone or the entire system. Yokes, pan-tilt mechanisms, and external amplifiers add 2 to 5 kg.\n\nBeam Width vs. Range: Sub-10 kg units use smaller acoustic arrays, which produce a wider dispersion beam (typically 30° to 60°) than larger units (15°). This gives better situational coverage around a moving vehicle but reduces maximum penetration against high ambient noise or wind.\n\nPower Draw: Ensure the model accepts native 12 V or 24 V DC direct from the vehicle alternator/battery rather than relying solely on swappable Li-ion packs.\n\nIngress Protection: For permanent exterior roof mounting, verify at least an IP66 rating for dust and heavy rain, plus MIL-STD-810G vibration compliance for off-road travel.\n\n To narrow down the right unit for your setup: \n Compare LRAD 100X and HyperSpike HS-10 specs \n Check mounting and power requirements for your vehicle",
+   "sources": [],
+   "mentioned_brand": false,
+   "mentioned_company": false,
+   "mentioned_t1": false,
+   "mentioned": false,
+   "rank": null,
+   "brands_total": 2,
+   "brands_order": [
+    "Genasys(LRAD)",
+    "Hyperspike"
+   ],
+   "own_sources": [],
+   "cited_own": false,
+   "accuracy": "n/a",
+   "accuracy_note": ""
+  }
+ ]
+}
